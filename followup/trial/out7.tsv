@@ -1,0 +1,9 @@
+id	implied	confidence	reason
+337fc73676f8	1	100	For positive integer T, E[T²] = ∑_{n≥0}(2n+1)P(T>n). The terms eventually exceed n^(-1/2)/5, so the second moment diverges. The finite mean then gives infinite variance.
+df3e5aab4458	1	100	For an interval centered at t, symmetry gives P(|X−t|<r) = P(|X+tE|<r) ≤ 1/2 for r = sqrt((1+t²)/7). Since r ≥ 1/sqrt(7) > 3/8, the open interval contains the entire closed interval.
+2a80a5b5a368	1	100	The bounds give AK²/R² ≥ 1+log K ≥ 1, hence K ≥ R/sqrt(A). Thus log K ≥ (log R)/2 eventually, and substitution gives K ≥ R sqrt(log R)/sqrt(2A).
+3a5e9134022d	0	100	Set D(n,k) = 1 for 2k<n<3k and 0 otherwise. Every prescribed rational slope gives 1 for all admissible positive k, while D(3k,k) always vanishes.
+f1bfc5c855c1	0	100	On the residues modulo 17, take three copies of each of the 17 translates of {0,1,2,3,4}. This gives 51 entries and every point lies in exactly 3×5 = 15 entries.
+2e55c468a7d8	0	100	For n=6 take {1,2,3}, {1,2,4}, {1,3,4}. These meet the size bound of 3 and no pair occurs more than twice. Only the six pairs on {1,2,3,4} are covered, leaving 15−6 = 9 > 6.
+694a155c3220	1	100	All terms at x=1/6 are nonnegative, so a_n/6^n ≤ ∑_{j≥1} a_j/6^j = 1/3. Multiplication by 6^n gives the bound.
+2d04b1bf3e87	0	100	Set u_n = max(1, floor(log₄ n)). It is positive, nondecreasing and unbounded, yet u_(4^j) = j for j≥1, so each estimate holds with equality.
