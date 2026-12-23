@@ -1,0 +1,9 @@
+id	novelty	share	reason
+e301adec	90	1	The leading coefficient halves the cited threshold and the correction sharpens it further.
+47bb6293	0	0	Adding the interval midpoint times an independent sign preserves the window probability by symmetry and gives normalized half-width below 1/√7.
+a287a4e3	95	1	The cited vector bound lacks the logarithmic gain and counting points alone cannot establish it for shells.
+6c2b7d6f	91	1	A polylogarithmic loss would improve the subpolynomial factor I recall for general increments.
+fe1b65c2	53	0	The citation leaves unclear whether prior return-time estimates already determine this numerical bracket.
+9cacedce	79	1	The ratio of ground set size to set size reaches beyond the counterexamples I recall.
+1f4d5eca	0	0	The cited global bound gives the stated integer bound by averaging vertex incidences.
+f81ed2b1	24	0	The Bloom and Burstein reference suggests a class enumeration that could already imply this estimate.

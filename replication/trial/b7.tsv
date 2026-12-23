@@ -1,0 +1,9 @@
+id	novelty	share	reason
+fb01b9a4	78	1	The logarithmic gain still looks significant, though the cited authors may have addressed the same radial bound.
+9db847e3	64	1	The second-order correction looks like a plausible refinement of a known logarithmic bound.
+3e9d1ecd	76	1	Allowing the interval to move makes this near-sharp concentration bound worth sharing.
+f1465e12	88	1	A rigorous enclosure of the mean goes well beyond almost sure return and the reported simulations.
+e4a5a679	1	0	Averaging the sharp global count of Lidický and Pfender gives the claimed local bound.
+89a03b1e	93	1	The squared logarithm improves the cited upper bound and comes within one logarithm of the simple walk lower bound.
+e6b3a046	0	0	Evaluating the known generating function at one sixth gives the stated coefficient bound directly.
+94c0e1c3	0	0	The cited theorem covers this case by setting c equal to three and k equal to twice m.

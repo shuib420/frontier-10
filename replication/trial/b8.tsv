@@ -1,0 +1,9 @@
+id	novelty	share	reason
+52e2d182	28	0	An enumeration for avoiding just the two shorter patterns could already imply the exponential bound.
+fe517de0	0	0	Multiplying the known maximum by five and dividing by the vertex count gives the stated bound by averaging.
+154fe3b8	75	1	The three-to-one ratio still looks significant because the citation alone gives no range for earlier counterexamples.
+7f8aa139	0	0	The extra independent sign reduces translated intervals directly to the known absolute-value bound.
+58697d7d	87	1	The squared logarithm appears to improve the subpolynomial factor I recall from Angel, Balka and Peres.
+38400fb2	84	1	The leading coefficient is half the limiting coefficient of the quoted bound and there is also a second-order gain.
+565b79d5	90	1	The result extends the logarithmic gain to higher-dimensional radii where the cited lower bound is only linear.
+5bde1b21	43	0	I would want to check whether a known return-time formula already gives the numerical interval.

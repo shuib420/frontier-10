@@ -1,0 +1,9 @@
+id	novelty	share	reason
+bde4de89	58	1	The uniform bound for shifted intervals looks stronger than familiar estimates for centered sign sums.
+0669f69d	0	0	Setting c = 3 and k = 2m in the cited theorem gives the claim because the sum counts the star's differences.
+e02bb94f	94	1	The squared logarithm improves the cited upper estimate to within one logarithm of the simple walk lower bound.
+5bff850e	3	0	I recall Lidický and Pfender's extremal result giving the total pentagon bound needed for averaging.
+ac0c9f0a	0	0	The known generating function at one sixth directly bounds each positive-degree term by one third.
+481ac3f9	79	1	The extra logarithmic factor looks significant although the citation leaves the previous lower bound unclear.
+b071be6b	80	1	The smaller leading constant and explicit second term suggest a real improvement for arbitrary planes.
+b079ae10	88	1	A rigorous narrow interval establishes finiteness of the mean and controls a tail that simulations could miss.

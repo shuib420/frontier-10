@@ -1,0 +1,9 @@
+id	novelty	share	reason
+1930e2a1	92	1	The estimate extends the one-dimensional logarithmic gain to the vector case where the cited bound is linear.
+6125dc80	91	1	The leading constant is half the cited threshold for arbitrary planes and the second-order term improves it further.
+bfe4ef3d	90	1	The polylogarithmic loss improves on the larger subpolynomial factor I recall from Angel, Balka and Peres.
+42e4129b	24	0	Known enumeration methods for permutation classes may already give a smaller exponential base.
+182549ba	0	0	Counting each pentagon at its five vertices and averaging the cited maximum gives the stated bound.
+28fdbec3	0	0	The independent sign reduces the shifted interval to the cited theorem with a strictly larger radius.
+4acd8814	36	0	The narrow numerical bracket may refine an expectation already computed for the Friedman urn.
+3f44c9a1	74	1	The ratio three seems beyond the counterexamples near ratio two I recall from the cited authors.

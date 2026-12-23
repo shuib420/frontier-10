@@ -1,0 +1,9 @@
+id	novelty	share	reason
+1faf9c6d	84	1	The rigorous interval gives far more information about the mean than almost sure return and simulations provide.
+9425b6dc	66	1	The negative log-log term still looks like a refinement, though the citation alone leaves the earlier bound unclear.
+64eeeffd	0	0	The cited result covers c = 3 and its comparison sum is exactly the star count.
+159823a1	0	0	At x = 1/6 the nonempty generating function sums to 1/3, bounding every nonnegative term.
+d38f557d	3	0	Averaging the known sharp total bound for pentagons gives this vertex bound directly.
+0f43d4f5	94	1	The squared logarithm gives a strictly smaller upper bound than the cited estimate while remaining above the simple-walk lower bound.
+4eb18371	82	1	Forcing a superlinear number of occupied radii in higher dimensions looks like a significant new lower bound.
+ec39871a	60	1	The citation leaves open whether the earlier concentration bound handles intervals away from the origin.

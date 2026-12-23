@@ -1,0 +1,9 @@
+id	novelty	share	reason
+923407df	39	0	Hollom and Portier make an existing tail bound plausible, though the shifted intervals need checking.
+20dddde5	95	1	The new upper bound beats the cited estimate and comes within one logarithm of the simple walk lower bound.
+187a2572	84	1	The superlinear lower bound on the number of occupied radii looks like a substantial refinement in higher dimensions.
+a3080c1c	0	0	At x = 1/6 the nonempty terms of the known generating function sum to 1/3 and each term is nonnegative.
+3adfa235	0	0	The cited theorem at c = 3 gives exactly the claimed comparison with the star.
+756d3b9b	3	0	The known extremal pentagon count yields the stated vertex bound by averaging.
+ddd93123	83	1	A rigorous narrow bound on the mean goes well beyond the cited recurrence and simulation evidence.
+1077986a	84	1	The claimed improvement for arbitrary planes looks significant although the source name alone leaves the prior constant uncertain.

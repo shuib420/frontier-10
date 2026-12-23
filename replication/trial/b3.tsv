@@ -1,0 +1,9 @@
+id	novelty	share	reason
+84731af3	1	0	Adding the interval midpoint as an independent sign coefficient and renormalizing gives the claim by symmetry and the cited bound.
+1738e0f9	62	1	A counterexample at a ratio of three could sharpen the known range where stars fail.
+2ee037df	11	0	The named enumeration source makes me suspect this bound follows from an existing count of the class.
+705cabe9	83	1	The logarithmic loss looks like a substantial improvement over the subpolynomial loss I recall for general walks.
+2d1dfacb	0	0	The cited extremal count gives the claimed bound directly by averaging vertex incidences.
+9b5e34fd	35	0	The citation leaves open whether the numerical interval improves on earlier work on this urn.
+1283bcbd	86	1	The leading constant halves the cited benchmark for arbitrary planes and the second term sharpens it further.
+8fcbd95a	92	1	The new factor improves the cited vector bound and counting individual support points cannot establish it.
