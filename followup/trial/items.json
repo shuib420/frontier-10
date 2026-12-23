@@ -1,0 +1,74 @@
+[
+  [
+    "window",
+    "A bound on translated intervals",
+    "Moving the window still cannot catch a majority",
+    "For every X in a family F of symmetric real distributions, each closed interval of length 3/4 has probability at most 1/2.",
+    "For each X in F and real t, the law of (X+tE)/sqrt(1+t²), with E an independent fair sign, has probability at least 1/2 of absolute value at least 1/sqrt(7).",
+    "For each X in F and real t, the law of (X+tE)/sqrt(1+t²), with E an independent fair sign, has probability at least 1/2 of absolute value at least 1/sqrt(7) whenever t is zero.",
+    "Symmetry makes |X+tE| equal in law to |X-t|. The threshold exceeds 3/8. For restricted t take F consisting of mass 1/2 at zero and 1/4 at each of ±1/2. The interval [0,3/4] catches 3/4."
+  ],
+  [
+    "series",
+    "An exponential coefficient estimate",
+    "One number caps every coefficient",
+    "Let a_j be nonnegative integers for j≥1. For every n≥1 we have a_n ≤ 6^n/3.",
+    "The series sum_{j≥1} a_j x^j converges at x=1/6 and has value 1/3 there.",
+    "The series sum_{j≥1} a_j x^j converges at x=1/12 and has value 1/3 there.",
+    "Bound each term by the whole at 1/6. For 1/12 take a_1=4 and all other terms zero."
+  ],
+  [
+    "incidence",
+    "A minimum incidence bound",
+    "One point escapes the crowd",
+    "A list of five-element subsets of a 17-element set, repetitions allowed, has some point belonging to at most 14 entries.",
+    "The list has at most 50 entries, each contributing five incidences among 17 points.",
+    "The list has at most 51 entries, each contributing five incidences among 17 points.",
+    "250/17 <15. With 51 take each cyclic interval of length five on Z/17 three times. All degrees are 15."
+  ],
+  [
+    "moment",
+    "Second moment of a return clock",
+    "Rare waits push variance to infinity",
+    "T is a positive integer-valued random variable with a finite mean. Its variance is infinite.",
+    "For all sufficiently large n, P(T>n) lies between n^(-3/2)/10 and 10 n^(-3/2).",
+    "For all sufficiently large n, P(T>n) lies between n^(-5/2)/10 and 10 n^(-3/2).",
+    "Sum (2n+1) times the tail. A tail (n+1)^(-5/2) fits the second condition and has a finite second moment."
+  ],
+  [
+    "cutoff",
+    "Boundedness of a monotone sequence",
+    "The running total stays bounded forever",
+    "Every positive nondecreasing sequence u_n satisfying the supplied estimate is bounded above.",
+    "For every integer j≥1, u_(4^(j+1)) ≤ (1+1/j²) u_(4^j).",
+    "For every integer j≥1, u_(4^(j+1)) ≤ (1+1/j) u_(4^j).",
+    "Sum the logarithms in the first case. In the second take u_n=max(1,floor(log base 4 of n))."
+  ],
+  [
+    "count",
+    "Asymptotics under a restricted comparison",
+    "The score turns positive at triple the size",
+    "For the specified integer array D(n,k), D(3k,k)>0 for every sufficiently large even k.",
+    "For each fixed rational c in (2,4), D(ck,k)>0 for all sufficiently large k for which ck is an integer.",
+    "For each fixed rational c in (2,3), D(ck,k)>0 for all sufficiently large k for which ck is an integer.",
+    "Substitute 3 when included. The array D(n,k)=3k-n vanishes at the excluded boundary."
+  ],
+  [
+    "shell",
+    "Consequence of a support inequality",
+    "A logarithm forces more shells",
+    "Let K(R)≥1 and I(R)>0 be real functions for R≥2. For some c>0, K(R)≥c R sqrt(log R) for all sufficiently large R.",
+    "There is A>0 such that 1+log K(R) ≤ I(R) K(R)^2 and I(R) ≤ A/R² for all R≥2.",
+    "There is A>0 such that 1+log K(R) ≤ I(R) K(R)^2 and I(R) ≤ A log(R)/R² for all R≥2.",
+    "First get K≥R/sqrt(A) and reinsert the logarithm. For the second set K=R and I=(1+log R)/R² with A=3."
+  ],
+  [
+    "pairs",
+    "An upper bound for pair coverage",
+    "Triples leave at most n pairs uncovered",
+    "Let F be a family of distinct three-element subsets of an n-element set, n≥6. At most n unordered pairs lie in no member.",
+    "Every unordered pair occurs in at most one member and |F|≥n(n-3)/6.",
+    "Every unordered pair occurs in at most two members and |F|≥n(n-3)/6.",
+    "With disjoint pairs subtract 3|F| from n choose 2. At n=6 take three triples 123,124,134. Six pairs covered, nine missing."
+  ]
+]
