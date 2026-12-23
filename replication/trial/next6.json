@@ -1,0 +1,46 @@
+{
+  "bde4de89": {
+    "title": "A half-mass bound for intervals of length three quarters in a normalized sign sum",
+    "claim": "For any integer n ≥ 1 and real a₁,…,aₙ with ∑ᵢ aᵢ² = 1, every closed interval of length 3/4 contains ∑ᵢ aᵢεᵢ for at most 2^(n−1) of the 2^n sign vectors ε ∈ {−1,1}ⁿ."
+  },
+  "0669f69d": {
+    "title": "A difference count comparison at a ground set to set size ratio of three",
+    "claim": "For every sufficiently large integer m there is a pairwise intersecting family of 2m-element subsets of {1,…,6m} with more distinct differences A ∖ B between ordered members, allowing A = B, than the family of all 2m-element sets containing 1.",
+    "source": "Frankl, Kiselev and Kupavskii",
+    "statement": "For fixed 2<c<4 and sufficiently large k with n=ck there is an intersecting k-uniform family with strictly more than ∑(i=0..k−1) binom(n−1,i) differences."
+  },
+  "e02bb94f": {
+    "title": "See the whole walk. Pick the best rising subsequence. There is still a ceiling.",
+    "claim": "With independent identically distributed real increments of mean zero and finite positive variance, the expected longest weakly increasing subsequence among the first n positions is O(√n log²(2n)).",
+    "source": "Angel, Balka and Peres",
+    "statement": "An upper estimate has scale √n times exp(O(√(log n log log n))). A simple walk admits a lower estimate of order √n log n."
+  },
+  "5bff850e": {
+    "title": "No triangle-free graph on 5q+2 vertices can pack every vertex with pentagons beyond this bound",
+    "claim": "For each integer q ≥ 1, every simple undirected triangle-free graph on 5q+2 vertices has a vertex belonging to at most ⌊5q³(q+1)²/(5q+2)⌋ distinct cycles of length five, counted up to rotation and reversal.",
+    "source": "Lidický and Pfender"
+  },
+  "ac0c9f0a": {
+    "title": "Three forbidden patterns cut factorial growth down to at most exponential",
+    "claim": "For every integer n ≥ 1, at most 6^n/3 permutations of {1,…,n} avoid all three relative orders 2143, 3142 and 263514 as subsequences, with gaps allowed.",
+    "source": "Bloom and Burstein",
+    "statement": "The exact generating function, including the empty permutation, is (3−x−√(1−6x+x²))/2.",
+    "bridge": "The proved generating function converges at x = 1/6 because the smaller root 3−2√2 of its radicand exceeds 1/6. Its value there is 4/3. After removing the constant term 1, each nonnegative term aₙ/6^n is at most 1/3."
+  },
+  "481ac3f9": {
+    "title": "Occupied radii in bounded Gaussian mean estimation",
+    "claim": "In fixed dimension d≥2, observing a mean vector in a radius-R ball with independent standard Gaussian noise, a least favorable prior for squared error must occupy at least order R√log R distinct radii as R grows.",
+    "source": "Barletta and Dytso"
+  },
+  "b071be6b": {
+    "title": "Hit every line in the plane and halve the old leading constant",
+    "claim": "Every finite projective plane of order q has a point set meeting each line in at least one and at most e log q − (log log q)/2 + O(1) points, with natural logarithms."
+  },
+  "b079ae10": {
+    "title": "Mean time to a tie in a two-color urn",
+    "claim": "Start with one white ball. Replace each uniformly drawn ball and add one of the opposite color. The mean first positive time when white and blue draw counts tie lies strictly between 10.32025 and 10.32029.",
+    "source": "Balaji and Mahmoud",
+    "statement": "The process returns almost surely. Reported simulation averages ranged between eight and twelve.",
+    "bridge": "Almost sure return concerns probability one. The expectation sums the survival probabilities over all times, including the tail beyond every finite run."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "1faf9c6d": {
+    "title": "Half the walks end on draw two. The average takes more than ten.",
+    "claim": "Start with one white ball. Replace each uniformly drawn ball and add one of the opposite color. The mean first positive time when white and blue draw counts tie lies strictly between 10.32025 and 10.32029.",
+    "source": "Balaji and Mahmoud",
+    "statement": "The process returns almost surely. Reported simulation averages ranged between eight and twelve."
+  },
+  "9425b6dc": {
+    "title": "A bound on the size of line intersections in finite planes",
+    "claim": "Every finite projective plane of order q has a point set meeting each line in at least one and at most e log q − (log log q)/2 + O(1) points, with natural logarithms.",
+    "source": "Erdős, Silverman and Stein"
+  },
+  "64eeeffd": {
+    "title": "The full star loses the race for the most distinct set differences",
+    "claim": "For every sufficiently large integer m there is a pairwise intersecting family of 2m-element subsets of {1,…,6m} with more distinct differences A ∖ B between ordered members, allowing A = B, than the family of all 2m-element sets containing 1.",
+    "source": "Frankl, Kiselev and Kupavskii",
+    "statement": "For fixed 2<c<4 and sufficiently large k with n=ck there is an intersecting k-uniform family with strictly more than ∑(i=0..k−1) binom(n−1,i) differences.",
+    "bridge": "Use Theorem 6 with k = 2m and n = 3k. Differences in the comparison family avoid 1 and have size at most k−1. Every such D occurs by extending D ∪ {1} to a k-set A and taking B to be A ∖ D together with |D| elements outside A. Thus its count is exactly the sum in (3)."
+  },
+  "159823a1": {
+    "title": "An exponential upper bound on the count of permutations avoiding three specified patterns",
+    "claim": "For every integer n ≥ 1, at most 6^n/3 permutations of {1,…,n} avoid all three relative orders 2143, 3142 and 263514 as subsequences, with gaps allowed.",
+    "source": "Bloom and Burstein",
+    "statement": "The exact generating function, including the empty permutation, is (3−x−√(1−6x+x²))/2."
+  },
+  "d38f557d": {
+    "title": "A local upper bound on five-cycle counts in a triangle-free graph on 5q+2 vertices",
+    "claim": "For each integer q ≥ 1, every simple undirected triangle-free graph on 5q+2 vertices has a vertex belonging to at most ⌊5q³(q+1)²/(5q+2)⌋ distinct cycles of length five, counted up to rotation and reversal."
+  },
+  "0f43d4f5": {
+    "title": "An upper bound for increasing subsequences of random walks",
+    "claim": "With independent identically distributed real increments of mean zero and finite positive variance, the expected longest weakly increasing subsequence among the first n positions is O(√n log²(2n)).",
+    "source": "Angel, Balka and Peres",
+    "statement": "An upper estimate has scale √n times exp(O(√(log n log log n))). A simple walk admits a lower estimate of order √n log n.",
+    "bridge": "For each fixed c>0, exp(c√(log n log log n)) / log² n tends to infinity. A lower estimate restricts the size of a possible upper estimate from below."
+  },
+  "4eb18371": {
+    "title": "Count the shells instead of the points and a logarithm appears",
+    "claim": "In fixed dimension d≥2, observing a mean vector in a radius-R ball with independent standard Gaussian noise, a least favorable prior for squared error must occupy at least order R√log R distinct radii as R grows."
+  },
+  "ec39871a": {
+    "title": "No sliding window of width 0.75 can capture a majority of normalized sign sums",
+    "claim": "For any integer n ≥ 1 and real a₁,…,aₙ with ∑ᵢ aᵢ² = 1, every closed interval of length 3/4 contains ∑ᵢ aᵢεᵢ for at most 2^(n−1) of the 2^n sign vectors ε ∈ {−1,1}ⁿ.",
+    "source": "Hollom and Portier"
+  }
+}

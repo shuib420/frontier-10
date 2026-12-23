@@ -1,0 +1,34 @@
+{
+  "1930e2a1": {
+    "title": "Occupied radii in bounded Gaussian mean estimation",
+    "claim": "In fixed dimension d≥2, observing a mean vector in a radius-R ball with independent standard Gaussian noise, a least favorable prior for squared error must occupy at least order R√log R distinct radii as R grows."
+  },
+  "6125dc80": {
+    "title": "Hit every line in the plane and halve the old leading constant",
+    "claim": "Every finite projective plane of order q has a point set meeting each line in at least one and at most e log q − (log log q)/2 + O(1) points, with natural logarithms."
+  },
+  "bfe4ef3d": {
+    "title": "See the whole walk. Pick the best rising subsequence. There is still a ceiling.",
+    "claim": "With independent identically distributed real increments of mean zero and finite positive variance, the expected longest weakly increasing subsequence among the first n positions is O(√n log²(2n))."
+  },
+  "42e4129b": {
+    "title": "Three forbidden patterns cut factorial growth down to at most exponential",
+    "claim": "For every integer n ≥ 1, at most 6^n/3 permutations of {1,…,n} avoid all three relative orders 2143, 3142 and 263514 as subsequences, with gaps allowed."
+  },
+  "182549ba": {
+    "title": "No triangle-free graph on 5q+2 vertices can pack every vertex with pentagons beyond this bound",
+    "claim": "For each integer q ≥ 1, every simple undirected triangle-free graph on 5q+2 vertices has a vertex belonging to at most ⌊5q³(q+1)²/(5q+2)⌋ distinct cycles of length five, counted up to rotation and reversal."
+  },
+  "28fdbec3": {
+    "title": "A half-mass bound for intervals of length three quarters in a normalized sign sum",
+    "claim": "For any integer n ≥ 1 and real a₁,…,aₙ with ∑ᵢ aᵢ² = 1, every closed interval of length 3/4 contains ∑ᵢ aᵢεᵢ for at most 2^(n−1) of the 2^n sign vectors ε ∈ {−1,1}ⁿ."
+  },
+  "4acd8814": {
+    "title": "Mean time to a tie in a two-color urn",
+    "claim": "Start with one white ball. Replace each uniformly drawn ball and add one of the opposite color. The mean first positive time when white and blue draw counts tie lies strictly between 10.32025 and 10.32029."
+  },
+  "3f44c9a1": {
+    "title": "A difference count comparison at a ground set to set size ratio of three",
+    "claim": "For every sufficiently large integer m there is a pairwise intersecting family of 2m-element subsets of {1,…,6m} with more distinct differences A ∖ B between ordered members, allowing A = B, than the family of all 2m-element sets containing 1."
+  }
+}

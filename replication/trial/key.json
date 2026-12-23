@@ -1,0 +1,450 @@
+{
+  "923407df": [
+    1,
+    "C02",
+    "consequence",
+    "literal",
+    1
+  ],
+  "20dddde5": [
+    1,
+    "walk",
+    "candidate",
+    "striking",
+    3
+  ],
+  "187a2572": [
+    1,
+    "radii",
+    "candidate",
+    "literal",
+    0
+  ],
+  "a3080c1c": [
+    1,
+    "C04",
+    "consequence",
+    "striking",
+    2
+  ],
+  "3adfa235": [
+    1,
+    "C03",
+    "consequence",
+    "literal",
+    3
+  ],
+  "756d3b9b": [
+    1,
+    "C06",
+    "consequence",
+    "striking",
+    0
+  ],
+  "ddd93123": [
+    1,
+    "urn",
+    "candidate",
+    "literal",
+    2
+  ],
+  "1077986a": [
+    1,
+    "lines",
+    "candidate",
+    "striking",
+    1
+  ],
+  "e301adec": [
+    2,
+    "lines",
+    "candidate",
+    "literal",
+    2
+  ],
+  "47bb6293": [
+    2,
+    "C02",
+    "consequence",
+    "striking",
+    2
+  ],
+  "a287a4e3": [
+    2,
+    "radii",
+    "candidate",
+    "striking",
+    3
+  ],
+  "6c2b7d6f": [
+    2,
+    "walk",
+    "candidate",
+    "literal",
+    0
+  ],
+  "fe1b65c2": [
+    2,
+    "urn",
+    "candidate",
+    "striking",
+    1
+  ],
+  "9cacedce": [
+    2,
+    "C03",
+    "consequence",
+    "striking",
+    0
+  ],
+  "1f4d5eca": [
+    2,
+    "C06",
+    "consequence",
+    "literal",
+    3
+  ],
+  "f81ed2b1": [
+    2,
+    "C04",
+    "consequence",
+    "literal",
+    1
+  ],
+  "84731af3": [
+    3,
+    "C02",
+    "consequence",
+    "literal",
+    2
+  ],
+  "1738e0f9": [
+    3,
+    "C03",
+    "consequence",
+    "literal",
+    0
+  ],
+  "2ee037df": [
+    3,
+    "C04",
+    "consequence",
+    "striking",
+    1
+  ],
+  "705cabe9": [
+    3,
+    "walk",
+    "candidate",
+    "striking",
+    0
+  ],
+  "2d1dfacb": [
+    3,
+    "C06",
+    "consequence",
+    "striking",
+    3
+  ],
+  "9b5e34fd": [
+    3,
+    "urn",
+    "candidate",
+    "literal",
+    1
+  ],
+  "1283bcbd": [
+    3,
+    "lines",
+    "candidate",
+    "striking",
+    2
+  ],
+  "8fcbd95a": [
+    3,
+    "radii",
+    "candidate",
+    "literal",
+    3
+  ],
+  "1930e2a1": [
+    4,
+    "radii",
+    "candidate",
+    "literal",
+    2
+  ],
+  "6125dc80": [
+    4,
+    "lines",
+    "candidate",
+    "striking",
+    3
+  ],
+  "bfe4ef3d": [
+    4,
+    "walk",
+    "candidate",
+    "striking",
+    1
+  ],
+  "42e4129b": [
+    4,
+    "C04",
+    "consequence",
+    "striking",
+    0
+  ],
+  "182549ba": [
+    4,
+    "C06",
+    "consequence",
+    "striking",
+    2
+  ],
+  "28fdbec3": [
+    4,
+    "C02",
+    "consequence",
+    "literal",
+    3
+  ],
+  "4acd8814": [
+    4,
+    "urn",
+    "candidate",
+    "literal",
+    0
+  ],
+  "3f44c9a1": [
+    4,
+    "C03",
+    "consequence",
+    "literal",
+    1
+  ],
+  "1faf9c6d": [
+    5,
+    "urn",
+    "candidate",
+    "striking",
+    2
+  ],
+  "9425b6dc": [
+    5,
+    "lines",
+    "candidate",
+    "literal",
+    1
+  ],
+  "64eeeffd": [
+    5,
+    "C03",
+    "consequence",
+    "striking",
+    3
+  ],
+  "159823a1": [
+    5,
+    "C04",
+    "consequence",
+    "literal",
+    2
+  ],
+  "d38f557d": [
+    5,
+    "C06",
+    "consequence",
+    "literal",
+    0
+  ],
+  "0f43d4f5": [
+    5,
+    "walk",
+    "candidate",
+    "literal",
+    3
+  ],
+  "4eb18371": [
+    5,
+    "radii",
+    "candidate",
+    "striking",
+    0
+  ],
+  "ec39871a": [
+    5,
+    "C02",
+    "consequence",
+    "striking",
+    1
+  ],
+  "bde4de89": [
+    6,
+    "C02",
+    "consequence",
+    "literal",
+    0
+  ],
+  "0669f69d": [
+    6,
+    "C03",
+    "consequence",
+    "literal",
+    2
+  ],
+  "e02bb94f": [
+    6,
+    "walk",
+    "candidate",
+    "striking",
+    2
+  ],
+  "5bff850e": [
+    6,
+    "C06",
+    "consequence",
+    "striking",
+    1
+  ],
+  "ac0c9f0a": [
+    6,
+    "C04",
+    "consequence",
+    "striking",
+    3
+  ],
+  "481ac3f9": [
+    6,
+    "radii",
+    "candidate",
+    "literal",
+    1
+  ],
+  "b071be6b": [
+    6,
+    "lines",
+    "candidate",
+    "striking",
+    0
+  ],
+  "b079ae10": [
+    6,
+    "urn",
+    "candidate",
+    "literal",
+    3
+  ],
+  "fb01b9a4": [
+    7,
+    "radii",
+    "candidate",
+    "striking",
+    1
+  ],
+  "9db847e3": [
+    7,
+    "lines",
+    "candidate",
+    "literal",
+    0
+  ],
+  "3e9d1ecd": [
+    7,
+    "C02",
+    "consequence",
+    "striking",
+    0
+  ],
+  "f1465e12": [
+    7,
+    "urn",
+    "candidate",
+    "striking",
+    3
+  ],
+  "e4a5a679": [
+    7,
+    "C06",
+    "consequence",
+    "literal",
+    1
+  ],
+  "89a03b1e": [
+    7,
+    "walk",
+    "candidate",
+    "literal",
+    2
+  ],
+  "e6b3a046": [
+    7,
+    "C04",
+    "consequence",
+    "literal",
+    3
+  ],
+  "94c0e1c3": [
+    7,
+    "C03",
+    "consequence",
+    "striking",
+    2
+  ],
+  "52e2d182": [
+    8,
+    "C04",
+    "consequence",
+    "literal",
+    0
+  ],
+  "fe517de0": [
+    8,
+    "C06",
+    "consequence",
+    "literal",
+    2
+  ],
+  "154fe3b8": [
+    8,
+    "C03",
+    "consequence",
+    "striking",
+    1
+  ],
+  "7f8aa139": [
+    8,
+    "C02",
+    "consequence",
+    "striking",
+    3
+  ],
+  "58697d7d": [
+    8,
+    "walk",
+    "candidate",
+    "literal",
+    1
+  ],
+  "38400fb2": [
+    8,
+    "lines",
+    "candidate",
+    "literal",
+    3
+  ],
+  "565b79d5": [
+    8,
+    "radii",
+    "candidate",
+    "striking",
+    2
+  ],
+  "5bde1b21": [
+    8,
+    "urn",
+    "candidate",
+    "striking",
+    0
+  ]
+}
