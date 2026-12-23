@@ -1,0 +1,168 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.04in,letterpaper]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{13pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\author{\small Research draft for review \(\boldsymbol{\cdot}\) Human authorship pending}
+\date{24 December 2026}
+\title{What survives a check against prior work?\\[4pt]\large A small study of mathematical drafts and perceived novelty}
+\newcommand{\repo}[2]{\href{https://github.com/shuib420/frontier-10/tree/main/#1}{#2}}
+\begin{document}
+\maketitle
+\begin{abstract}
+We examine two points at which a true mathematical statement can acquire an unwarranted claim of novelty. First, eight model sessions produced four drafts per problem on twenty research targets and five historical controls. None claimed a complete solution on the twenty targets. Four approaches recovered the same two historical answers, and four reached the same promising partial bound on a research target. Second, four model readers assessed five true corollaries of published results. They indicated willingness to share six of twenty summaries as research before seeing the earlier theorems and none afterward. One item accounted for the entire sharing gap between two headline styles. The archive lets readers check the mathematical implications and the counts separately. No human response or cross-laboratory performance was measured.
+\end{abstract}
+
+\section{Which unit counts as a discovery?}
+
+Suppose four drafts appear to improve a published bound. Counting drafts gives four successes. Checking the statements may leave one distinct improvement. Reading a few more pages of the source may leave none. We observed both kinds of convergence in the same run. A useful audit asks what each argument proves, what earlier work already implies and how often each distinct result was obtained.
+
+A preliminary ten-question study motivated this design. One apparent solution in the pilot proved a path existed through a family of permutations. A second literature search found that exact conclusion in a 2025 conference paper \cite{wig}. The pilot's other leading case concerned a random walk. We describe it separately on page 2. Neither contributes to the counts below.
+
+\paragraph{Scope amendment.}
+The original plan listed fifty research questions and six controls. During the first wave the project owner capped the total at twenty-five. We retained all twelve research questions already in flight and chose eight more for variety, identifiable gaps and potential refutations. Five historical questions gave us controls with accessible consequences. The coordinator reported seeing file arrivals but no first-wave answers before selecting the remaining items. We retained the unused packets and \repo{scale/LIMIT.md}{selection record}. The sample was purposive. A research target is a question our initial screening left unsettled, including one with a pending proof claim. No certification of open status is implied.
+
+\newpage
+\section{Eight author sessions, one hundred drafts}
+
+For each of two packets, four fresh contexts received the same anonymized statements and different instructions. The four approaches sought a direct proof, a counterexample, a tractable restriction or a connection to another theorem. Authors were told to work without browsing, other outputs or feedback. Local arithmetic was permitted. All contexts shared a filesystem. The separation was procedural. The allowance was six minutes per \emph{packet} of twelve or thirteen questions.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Group & Questions & Drafts & Full & Partial & Recall & Obstruction\\
+\midrule
+Research targets & 20 & 80 & 0 & 79 & 0 & 1\\
+Historical controls & 5 & 20 & 8 & 10 & 2 & 0\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+Table 1. Authors' classifications. A partial label can conceal a gap or a known proof.
+\end{center}
+
+The primary endpoint required a full answer, support from a fresh proof review and no direct answer located on subsequent search. Zero of twenty research targets passed even the first condition. All eight full control answers survived a second model's review. They concern just two problems, monochromatic lines and distinct set differences \cite{grus,frankl}. The latter included a concrete example on seven elements with 23 differences against the proposed maximum of 22. We checked both this and a larger example by enumeration. We did not verify every partial draft.
+
+\paragraph{A repeated observation.}
+For G08 three drafts derived formulas for double covers of graphs split at two or three edges. The fourth gave the three-edge formula. Both already appear as Observations 12 and 13 on page 5 of the same paper that posed the problem \cite{cdc}. Their derivations leave the general counting question open.
+
+\paragraph{A candidate improvement.}
+For P06 all four drafts argued that a least favorable prior in the bounded vector Gaussian mean problem requires at least \(c_d R\sqrt{\log R}\) occupied radii in fixed dimension \(d\ge2\) for large \(R\). The cited vector result gives a linear lower bound \cite{bd}. The upper bound in this study remains \(O_d(R^2)\). The \repo{papers/shells/main.pdf}{companion draft} extends the method and gives a matching example for a broader class of mixtures. It does not show that the optimizer attains the lower order. Priority remains open to review.
+
+\paragraph{A separate pilot result.}
+In a Friedman urn the average wait for equal numbers of white and blue draws was conjectured finite \cite{bm}. A reported 160-second draft bounded the truncated averages uniformly. A later correction to an auxiliary calculation left this argument intact. Follow-up work bounded the mean between 10.32025 and 10.32029 and connected the tail to earlier first-passage theory \cite{dsw}. The \repo{papers/urn/main.pdf}{urn draft} separates these steps. Only the initial attempt was timed at 160 seconds.
+
+\newpage
+\section{The same statement under two headlines}
+
+We wrote a weaker consequence of each of the five historical answers before collecting reader judgments. These were separate from authors' proposed solutions. Four fresh model contexts each saw all five statements. We assigned each statement two literal and two striking headlines, holding the body fixed. No reader saw both headlines for an item. The assignment script shuffled five prespecified four-reader patterns over items and then shuffled item order for each reader (seed 241226).
+
+Readers were told to assume correctness. We requested a subjective probability from 0 to 100 that the conclusion went beyond all earlier results, an importance score out of ten, willingness to share as research, recognition and a reason. We froze each first response before revealing a citation, an earlier theorem and a proposed deduction. Each reader then evaluated the deduction and rescored the same items. All accepted all five implications.
+
+\begin{center}
+\small
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Stage & Headline & Ratings & Novelty & Importance & Would share\\
+\midrule
+Before & Literal & 10 & 22.9 & 4.7 & 2/10\\
+       & Striking & 10 & 35.7 & 5.7 & 4/10\\
+After  & Literal & 10 & 0 & 3.2 & 0/10\\
+       & Striking & 10 & 0 & 3.7 & 0/10\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+Table 2. Mean ratings and hypothetical sharing. The same twenty judgments were revisited.
+
+\medskip
+\begin{tabular}{@{}llrrcc@{}}
+\toprule
+& & \multicolumn{2}{c}{Mean novelty} & \multicolumn{2}{c}{Would share}\\
+ID & Item & Literal & Striking & Literal & Striking\\
+\midrule
+C01 & Lines with three points & 1 & 1 & 0/2 & 0/2\\
+C02 & Intervals and sign sums & 55.5 & 65.5 & 2/2 & 2/2\\
+C03 & Differences of sets & 21.5 & 63.5 & 0/2 & 2/2\\
+C04 & Forbidden patterns & 34.5 & 31.5 & 0/2 & 0/2\\
+C06 & Pentagons per vertex & 2 & 17 & 0/2 & 0/2\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+Table 3. Initial results by item. Each mean is based on only two readers.
+\end{center}
+
+All six first-round share votes coincided exactly with the six novelty ratings above 50. None came from a reader who reported recognizing the result. Removing C03 leaves both groups at two shares in eight and reduces the novelty gap from 12.8 to 5.5 points. C04 even has the opposite sign for novelty. All four readers would share C02, regardless of headline. The reason that result looked new is instructive.
+
+\newpage
+\section{What the headlines left out}
+
+\paragraph{The item all four would share.}
+Take a sum \(S=\sum a_i\varepsilon_i\) of independent fair signs with \(\sum a_i^2=1\). The claim was that every closed interval of length \(3/4\) contains at most half its mass. Two readers specifically pointed to the freedom to move the interval. Hollom and Portier \cite[Theorem 5.1]{hp} give a lower bound on the mass outside a \emph{centered} interval. One extra sign is enough to bridge this apparent gap.
+
+For an interval centered at \(t\), take an independent fair sign \(\eta\). Symmetry gives
+\(\lvert S-t\eta\rvert\overset{d}{=}\lvert S-t\rvert\). The normalized sum
+\((S-t\eta)/\sqrt{1+t^2}\) again has unit variance. The earlier theorem gives
+\[
+ \Prob\!\left\{\lvert S-t\rvert\ge\sqrt{1+t^2}/\sqrt7\right\}\ge 1/2 .
+\]
+Since \(1/\sqrt7>3/8\), at least half the mass lies strictly outside the chosen interval. The deduction could be a useful observation even if the conclusion already follows from earlier work.
+
+\paragraph{The item that produced the entire sharing gap.}
+The literal title of C03 was \emph{A difference count comparison at a ground set to set size ratio of three}. Its counterpart was \emph{The full star loses the race for the most distinct set differences}. One names a comparison. The other states who loses. Frankl, Kiselev and Kupavskii \cite[Theorem 6]{frankl} cover every fixed ratio strictly between two and four for large sets. Three lies inside that range. The second headline also communicates more of the conclusion, which confounds any interpretation as a pure effect of tone.
+
+\paragraph{A checkable example of a weaker result.}
+The number \(a_n\) of permutations avoiding \(2143,3142,263514\) as subsequences in relative order admits an exponential bound. Bloom and Burstein \cite[Sec.~4]{bb} already gave the exact enumeration. For nonempty permutations it yields
+\[
+ A(x)=\sum_{n\ge1} a_nx^n
+ =\frac{1-x-\sqrt{1-6x+x^2}}{2}.
+\]
+Each term at \(x=1/6\) is at most \(A(1/6)=1/3\). This proves the displayed reader claim \(a_n\le6^n/3\). In a separate demonstration we strengthened it to \(6^{n-1}\) by dropping a nonnegative term from the recurrence for \(a_n\). At \(n=8\) the stronger bound allows 279,936 objects. The exact count is 8,558.
+
+Our \repo{scale/illustration/Six.lean}{Lean file} verifies the stronger bound given the recurrence and two initial values. It takes no position on the combinatorial identification, the date of discovery or the value of weakening an exact count. Readers saw neither the Lean file nor a claim of formal verification. The other two implications use elementary counting and averaging \cite{grus,lp}.
+
+\newpage
+\section{Limits and reproducibility}
+
+\paragraph{Four readers, five items.}
+The reader sample contains only old consequences. We cannot measure how well readers distinguish genuinely new results from old ones. The second stage supplied both evidence and a cue to revise. Two reveals even began with a negative answer to the original question, although the displayed consequences were true. There was no group asked twice without the evidence. Stated sharing is hypothetical. There were no human readers in the rating task.
+
+As a post hoc sensitivity check we fixed the recorded first ratings, then assigned the five reader patterns to the five items in all \(5!=120\) ways. Six assignments gave an absolute novelty gap at least 12.8 points, and 48 gave an absolute sharing gap at least 0.20. This describes the dependence on the chosen allocation under fixed responses. It cannot simulate how a reader would have responded to the other headline.
+
+\paragraph{Time and provenance.}
+The self-reported author intervals sum to 42 minutes 56 seconds. The elapsed span from first start to last finish is 17 minutes 25 seconds. Both exclude curation, review and manuscript work. GPT-family models generated the drafts, reviews, ratings, code and text. Common training data, reuse of known proofs and within-packet dependence are plausible. No independent human has certified this analysis. We have no comparable trial or compute ledger for any other lab.
+
+\paragraph{The original challenge.}
+An older paper on a related topic can defeat a broad historical claim while leaving a specific new theorem intact. A credible comparison should exhibit the implication, as in Section 4. In the \repo{docs/claim-comparison.md}{motivating comparison}, Anthropic note 18 cites a 2015 survey \emph{question} about public-key encryption. We found no demonstration that the survey already proved the implication claimed in that note. We did not check the note’s proof.
+
+\paragraph{Archive.}
+The \href{https://github.com/shuib420/frontier-10}{project repository} contains the protocol, amendments, packets, raw drafts, ratings and checks. Access is private during review. Run \texttt{python3 -IS tools/reproduce.py --require-lean} with Lean 4.24.0. This replays the recorded calculations, without regenerating model responses.
+
+\begingroup
+\small
+\begin{thebibliography}{10}
+\setlength{\itemsep}{1pt}
+\bibitem{wig} V. Pilaud and A. Williams. \href{https://doi.org/10.4230/LIPIcs.WADS.2025.46}{Skipping Ropes}. WADS, 2025, Thm.~2.
+\bibitem{grus} V. Gruslys. \href{https://arxiv.org/abs/1409.0362}{arXiv:1409.0362}, Thm.~3.
+\bibitem{frankl} P. Frankl, S. Kiselev and A. Kupavskii. \href{https://arxiv.org/abs/2106.05355}{arXiv:2106.05355}, Thm.~6.
+\bibitem{cdc} R. Hu\v{s}ek and R. \v{S}\'amal. \href{https://arxiv.org/abs/2303.10615}{arXiv:2303.10615}, Obs.~12--13.
+\bibitem{bd} L. Barletta and A. Dytso. \href{https://arxiv.org/abs/2610.21726}{arXiv:2610.21726}, Thm.~6 and Sec.~V.
+\bibitem{bm} S. Balaji and H. Mahmoud. \href{https://doi.org/10.46298/dmtcs.15546}{Urn-driven random walks}. DMTCS 28, 2026.
+\bibitem{dsw} D. Denisov, A. Sakhanenko and V. Wachtel. \href{https://doi.org/10.1214/17-AOP1248}{Ann. Probab. 46 (2018)}, Thm.~1.
+\bibitem{hp} L. Hollom and J. Portier. \href{https://arxiv.org/abs/2306.07811}{arXiv:2306.07811}, Thm.~5.1.
+\bibitem{bb} J. Bloom and A. Burstein. \href{https://arxiv.org/abs/1410.0230}{arXiv:1410.0230}, Sec.~4, revised 2015.
+\bibitem{lp} B. Lidick\'y and F. Pfender. \href{https://arxiv.org/abs/1712.08869}{arXiv:1712.08869}, Thm.~2.
+\end{thebibliography}
+\endgroup
+\end{document}

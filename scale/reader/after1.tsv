@@ -1,0 +1,6 @@
+id	novelty	importance	share	recognized	reason
+0b7c8a4b	0	6	0	1	The deduction is valid because each same-color pair forces a distinct three-point line and the sum of the three squared class sizes is at least n²/3.
+8be6947b	0	4	0	0	Theorem 6 applies at ratio three, and replacing the elements of D with fresh elements realizes every eligible difference in the star, including the empty set.
+286d4aa4	0	3	0	1	The total bound q³(q+1)² implies the stated integer bound on the minimum because each pentagon contributes to five vertex counts.
+68a55ba2	0	5	0	0	The independent sign turns the shift into another coefficient while preserving the absolute deviation distribution, and the rescaled threshold strictly exceeds the closed interval radius of 3/8.
+eea29da1	0	2	0	0	At x = 1/6 the nonconstant terms of the known generating function sum to 1/3, so nonnegativity bounds each scaled coefficient as claimed.

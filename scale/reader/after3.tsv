@@ -1,0 +1,6 @@
+id	novelty	importance	share	recognized	reason
+2e84554e	0	4	0	1	Theorem 6 covers the ratio three, and the construction of B realizes every subset avoiding 1 of size at most k−1 as a star difference.
+8bcf30f8	0	5	0	1	The coloring forces distinct three-point lines for all same-color pairs, and minimizing the sum of squared color-class sizes gives the claimed bound.
+fdccc26f	0	5	0	0	Introducing the independent sign preserves the distribution of the absolute displacement by symmetry, and the rescaled threshold strictly exceeds the closed interval’s half-width.
+a68a38dc	0	2	0	0	At x = 1/6 the exact generating function gives a sum of 1/3 over all nonempty sizes, which bounds each nonnegative term separately.
+546e42d5	0	2	0	0	The all-orders extremal theorem gives q³(q+1)² pentagons at most, and averaging their five incidences per cycle gives the stated integer bound.

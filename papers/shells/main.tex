@@ -18,7 +18,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-Let \(f\) be the density of the sum of an arbitrary random vector in \(\mathbb R^d\) and independent standard Gaussian noise. If the mixing law gives mass at least one half to a union of \(K\) spheres, we obtain the bound \(I(f)\ge c_d\log(1+K)/K^2\) for the trace of Fisher information. The spheres may have different centers, and no angular regularity is required. Consequently, in each fixed dimension the number of occupied radii of a least favorable prior for the Gaussian mean on a ball of radius \(R\) is at least of order \(R\sqrt{\log R}\). This improves the order of the vector lower bound in the cited comparison. The matching upper bound remains open in this analysis.
+Let \(f\) be the density of the sum of an arbitrary random vector in \(\mathbb R^d\) and independent standard Gaussian noise. If the mixing law gives mass at least one half to a union of \(K\) spheres, we obtain the bound \(I(f)\ge c_d\log(1+K)/K^2\) for the trace of Fisher information. The spheres may have different centers, and no angular regularity is required. Consequently, in each fixed dimension the number of occupied radii of a least favorable prior for the Gaussian mean on a ball of radius \(R\) is at least of order \(R\sqrt{\log R}\). This improves the order of the vector lower bound in the cited comparison. A construction attains the information bound up to constants for freely chosen shells. The matching upper bound remains open in this analysis.
 \end{abstract}
 
 \section{The question}
@@ -90,15 +90,51 @@ Suppose \(\nu_R\) maximizes \(\E|X-\E[X\mid X+Z]|^2\) over laws on the ball of r
 
 Take any real smooth compactly supported function \(g\) inside the open unit ball, normalized by \(\int g^2=1\). The competitor \(R^{-d}g(x/R)^2\) has Fisher information at most \(4R^{-2}\int|\nabla g|^2\). Convolution with \(\phi\) cannot increase it. Indeed Cauchy--Schwarz bounds \(|\nabla(p*\phi)|^2/(p*\phi)\) pointwise by \((|\nabla p|^2/p)*\phi\), with the quotient set to zero where the competitor density vanishes. It follows that \(\epsilon\le C_d/R\) at the optimum. Using \(K\epsilon\ge T/(8M_d)\) from the proof gives the following conclusion.
 \begin{corollary}
-For large \(R\), any family of spheres containing at least half the mass of \(\nu_R\) has cardinality at least \(c'_d R\sqrt{\log R}\). In particular this holds for the number of occupied radii centered at the origin.
+For large \(R\), any family of spheres containing at least half the mass of \(\nu_R\) has cardinality at least \(c'_d R\sqrt{\log R}\). In particular this holds for the cardinality of the support of the radius law, known to be finite in this setting \cite[discussion preceding (196)]{BD}.
 \end{corollary}
 
+\section{Sharpness for unrestricted shell mixtures}
+The lower order for the trace of Fisher information is attained up to a dimension-dependent constant when radii can be chosen freely. This does not give an upper bound on the number of shells of the exact optimizer on a fixed ball. A public review of \cite{BD} suggested the scalar spacing used here \cite{Review}.
+
+\begin{theorem}
+For fixed dimension \(d\ge1\) and \(K\ge3\), there is a law on \(K\) concentric spheres such that \(I(\nu*\phi)\le C_d\log K/K^2\).
+\end{theorem}
+\begin{proof}
+Set \(h=1/\sqrt{\log K}\). Let \(S\) take values \(hn\) with probabilities \(p_n\) proportional to \(\min(n-K,2K+1-n)^2\) on \(K<n\le2K\), zero elsewhere. The normalizer has order \(K^3\). Hence
+\(\left|\sqrt{p_i}-\sqrt{p_j}\right|\le C K^{-3/2}|i-j|\)
+for all integers. With \(\phi_1\) the one-dimensional Gaussian density, put
+\[
+ g(x)=\sum_n p_n\phi_1(x-hn),\qquad P(x)=\sum_{n\in\mathbb Z}\phi_1(x-hn).
+\]
+Poisson summation gives
+\(P=h^{-1}\sum_{\ell\in\mathbb Z} e^{-2\pi^2\ell^2/h^2} e^{2\pi i\ell x/h}\).
+Thus \(P\asymp 1/h\) and \(|P'/P|\le C h^{-1}e^{-2\pi^2/h^2}\), uniformly in \(x\).
+
+At fixed \(x\), take independent integer indices \(i,j\) with probabilities \(\phi_1(x-hn)/P(x)\). Differentiation yields
+\[
+ g'-gP'/P=\tfrac12 P\,\E[(p_i-p_j)(hi-hj)].
+\]
+We have \(\E|hi-hj|^4\le C\), by counting at most \(2+2/h\) lattice sites per unit band about \(x\) and summing Gaussian tails. Factor \(p_i-p_j\) into the sum and difference of square roots. By Cauchy--Schwarz, the Lipschitz bound above and \(\E(\sqrt{p_i}+\sqrt{p_j})^2\le4g/P\),
+\[
+ (g'-gP'/P)^2/g\le CP/(K^3 h^2).
+\]
+Integrating over \(|x|\le3Kh\) costs \(O((Kh)^{-2})\). Outside, \(g'^2/g\le\sum p_n(x-hn)^2\phi_1(x-hn)\) has integral bounded by the Gaussian second moment beyond \(Kh\). The term \(\int g(P'/P)^2\) is negligible by the Fourier estimate. Consequently \(I(g)=O((Kh)^{-2})\).
+
+Take \(X=SU\) for independent uniform \(U\) on the unit sphere. Split \(\nabla f=\E[\nabla\phi(y-SU)]\) using the projections \(UU^\top\) and \(I_d-UU^\top\). Conditional on \(U\), the density factors into \(g\) in its direction and a transverse standard Gaussian. Cauchy--Schwarz after averaging bounds the integrated squared parallel component divided by \(f\) by \(I(g)\). For the other component, spherical integration by parts yields
+\[
+ \E[(I_d-UU^\top)\nabla\phi(y-SU)]
+ =-(d-1)\E[U\phi(y-SU)/S].
+\]
+Indeed the tangential gradient of \(u\mapsto \phi(y-Su)\) is \(-S(I_d-uu^\top)\nabla\phi(y-Su)\), and integration against the gradient of a coordinate function uses its spherical Laplacian \(-(d-1)u_i\). In dimension one the tangential projection vanishes. Since \(S\ge Kh\), Cauchy--Schwarz bounds this component's cost by \((d-1)^2/(Kh)^2\). Apply \(|v+w|^2\le2|v|^2+2|w|^2\).
+\end{proof}
+
 \paragraph{Scope and credit.}
-The argument does not determine the order of the number of radii. The comparison is to the specific vector result in \cite{BD}, not a systematic exclusion of all prior art. A model draft in a timed problem set supplied the Fourier argument for the optimizer. The extension to a union of spheres with different centers and partial mass was made during review. GPT-family models generated the proofs and manuscript. No formal proof checker or independent human referee has validated this note.
+The argument does not determine the order of the number of radii. The comparison is to the specific vector result in \cite{BD}, not a systematic exclusion of all prior art. A model draft in a timed problem set supplied the Fourier argument for the optimizer. The extension to a union of spheres with different centers and partial mass and the sharpness argument were developed during review. GPT-family models generated the proofs and manuscript. No formal proof checker or independent human referee has validated this note.
 
 \begin{thebibliography}{9}
 \bibitem{BD} L. Barletta and A. Dytso.
 Fisher Information and Support Complexity of Gaussian Mixtures.
 \href{https://arxiv.org/abs/2610.21726}{arXiv:2610.21726}, 2026.
+\bibitem{Review} Public commentary on \cite{BD}. Second review, major concern 1, suggestion concerning scalar mixtures. \href{https://xsci.com/preprint/doi/10.66977/xsci.2610.001x}{XSci record 10.66977/xsci.2610.001x}.
 \end{thebibliography}
 \end{document}

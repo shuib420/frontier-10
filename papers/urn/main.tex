@@ -94,9 +94,9 @@ For the urn, after the mandatory first draw the ball counts are \((1,1)\). With 
 Suppose \(w_j\) are positive and nondecreasing with \(w_n/B_n\to0\). Write \(Q_n=\Prob(\tau>n)\) and \(C_n=\E[w_\tau\ind_{\{\tau\le n\}}]\). Then \(Q_n\sim\sqrt{2/\pi}\,C_n/B_n\) and \(Q_n=B_n^{-1+o(1)}\).
 \end{lemma}
 \begin{proof}
-The differences are centered Laplace variables with variances \(2w_j^2\). Dividing the underlying unit-scale difference by \(\sqrt2\) gives a common unit-variance law. The largest normalized weight tends to zero, so the Lindeberg sum is bounded by the second moment of this law beyond a threshold tending to infinity. The zero boundary satisfies the small-boundary condition, and all positive increments give positive survival for each finite \(n\). Apply \cite[Thm.~1, (10)--(12) and Ex.~2]{DSW}. Its slowly varying numerator is \(\E[D_n\ind_{\{\tau>n\}}]\), equal by bounded stopping to \(\E[-D_\tau\ind_{\{\tau\le n\}}]\). On survival to \(k-1\) with \(D_{k-1}=x\ge0\),
+Use the filtration \(\mathcal G_k=\sigma(E_j^A,E_j^B:j\le k)\). Each finite-time equality at zero has probability zero by continuity. The differences are centered Laplace variables with variances \(2w_j^2\). Dividing the underlying unit-scale difference by \(\sqrt2\) gives a common unit-variance law. The largest normalized weight tends to zero, so the Lindeberg sum is bounded by the second moment of this law beyond a threshold tending to infinity. The zero boundary satisfies the small-boundary condition, and all positive increments give positive survival for each finite \(n\). Apply \cite[Thm.~1, (10)--(12) and Ex.~2]{DSW}. Its slowly varying numerator is \(\E[D_n\ind_{\{\tau>n\}}]\), equal by bounded stopping to \(\E[-D_\tau\ind_{\{\tau\le n\}}]\). On survival to \(k-1\) with \(D_{k-1}=x\ge0\),
 \[
- \Prob(\tau=k,-D_k>u\mid\mathcal F_{k-1})=\tfrac12 e^{-(x+u)/w_k},\quad u\ge0 .
+ \Prob(\tau=k,-D_k>u\mid\mathcal G_{k-1})=\tfrac12 e^{-(x+u)/w_k},\quad u\ge0 .
 \]
 The conditional mean overshoot on crossing is \(w_k\), giving the stated \(C_n\).
 \end{proof}
@@ -136,7 +136,7 @@ For \(w_n=n^\alpha,\ \alpha\ge0\), summing powers gives \(B_n^2\sim 2n^{2\alpha+
  Q_n\sim \sqrt{(2\alpha+1)/\pi}\,\E[\tau^\alpha]\,n^{-\alpha-1/2}.
 \]
 The mean time to a lead is finite precisely for \(\alpha>1/2\).
-For \(w_n=\exp(n^\delta)\), \(0<\delta<1\), integral comparison, followed by differentiation of the asymptotic primitive, gives
+For \(w_n=\exp(n^\delta)\), \(0<\delta<1\), compare the sum with the integral of \(2e^{2x^\delta}\). The last summand is negligible relative to the equivalent below. Applying l'H\^opital's rule to the ratio of the integral to that equivalent gives
 \(B_n^2\sim n^{1-\delta}e^{2n^\delta}/\delta\).
 Thus \(r_n^3\sim\delta^{3/2}n^{-3(1-\delta)/2}\). The expected overshoot is finite exactly for \(\delta<1/3\). At equality
 \(\log(B_nQ_n)\sim\sqrt{2/\pi}\log n/(3\sqrt3)\).

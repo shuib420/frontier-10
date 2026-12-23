@@ -1,0 +1,6 @@
+id	novelty	importance	share	recognized	reason
+61efaae2	0	2	0	0	The deduction is valid because the nonconstant terms of the generating function at 1/6 are nonnegative and sum to 1/3, bounding each aₙ/6ⁿ individually.
+6a1a8a8f	0	4	0	0	The deduction is valid because the independent sign preserves the absolute deviation law by symmetry and the rescaled threshold strictly exceeds the closed interval’s radius of 3/8.
+9ca77b39	0	7	0	1	The deduction is valid because each same-color pair determines a distinct three-point line with a differently colored third point, and the sum of squared class sizes is at least n²/3.
+855d23ef	0	3	0	0	The deduction is valid because the ratio 3 lies in (2,4) and there are enough points outside A to realize every permitted difference in the star, including the empty set.
+d48abbd4	0	2	0	1	The deduction is valid because each pentagon contributes five vertex incidences, so the bound on the total gives the stated floor after averaging over 5q+2 vertices.
