@@ -1,0 +1,6 @@
+id	novelty	importance	share	recognized	reason
+0b7c8a4b	1	7	0	1	The classical orchard planting construction with a finite subgroup of a real cubic already gives this many three-point lines.
+8be6947b	28	6	0	0	I recall counterexamples to the full star maximizing differences for small ground sets, but I am unsure whether they extend to a ratio of three.
+286d4aa4	2	3	0	1	The exact pentagon extremal theorem for triangle-free graphs gives the balanced five-part blow-up count here, and averaging vertex incidences yields the bound.
+68a55ba2	57	7	1	0	Sharp bounds for sign sums near zero are familiar, but controlling every translated interval of this length seems to require a further argument.
+eea29da1	32	4	0	0	The explicit base six is informative, though this particular triple looks like a permutation class that may already have a known enumeration.
