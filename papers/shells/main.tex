@@ -1,0 +1,104 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.04in,letterpaper]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{13pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\author{\small Research draft for review \(\boldsymbol{\cdot}\) Human authorship pending}
+\date{24 December 2026}
+\title{A lower bound on the number of spheres\\ supporting a Gaussian mixing law}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let \(f\) be the density of the sum of an arbitrary random vector in \(\mathbb R^d\) and independent standard Gaussian noise. If the mixing law gives mass at least one half to a union of \(K\) spheres, we obtain the bound \(I(f)\ge c_d\log(1+K)/K^2\) for the trace of Fisher information. The spheres may have different centers, and no angular regularity is required. Consequently, in each fixed dimension the number of occupied radii of a least favorable prior for the Gaussian mean on a ball of radius \(R\) is at least of order \(R\sqrt{\log R}\). This improves the order of the vector lower bound in the cited comparison. The matching upper bound remains open in this analysis.
+\end{abstract}
+
+\section{The question}
+Barletta and Dytso \cite[Theorem 6 and Section V]{BD} give a linear lower bound on the number of shells of a least favorable prior in the bounded vector Gaussian mean problem. In one dimension they establish an additional square-root logarithm for the number of support points. Their distinction matters. A uniform measure on one sphere in dimension at least two has infinitely many support points. Merely counting points does not yield the vector conclusion.
+
+Here is the idea. If a Gaussian mixture has small Fisher information, its density changes little under small translations. This lets us remove part of the smoothing, up to a frequency cutoff, with a small error in integrated absolute value. The resulting probability measure must lie substantially within thin neighborhoods of the original spheres. Each such neighborhood has small probability under the original mixture. The two distributions are close, so there must be many neighborhoods.
+
+Let \(\nu\) be a probability measure, let \(\phi\) be the standard Gaussian density, and put \(f=\nu*\phi\). All norms on points are Euclidean. Set
+\[
+ I(f)=\int_{\mathbb R^d}\frac{|\nabla f(x)|^2}{f(x)}\,dx,
+ \qquad \epsilon=\|\nabla f\|_1=\int_{\mathbb R^d}|\nabla f(x)|\,dx .
+\]
+Then \(0<\epsilon\le\sqrt{I(f)}\) by Cauchy--Schwarz and integrability of \(f\). The density is positive and smooth. For \(X\sim\nu\) and independent \(Z\sim N(0,I_d)\), differentiation gives \(\nabla\log f(X+Z)=-\E[Z\mid X+Z]\), so \(I(f)\le d\).
+
+\begin{theorem}\label{main}
+For fixed \(d\ge1\), suppose \(K\ge1\) spheres (possibly of radius zero) have union of \(\nu\)-measure at least \(1/2\). There exists \(c_d>0\), independent of all their centers and radii, such that
+\[
+ \|\nabla f\|_1\ge c_d\,\frac{\sqrt{\log(1+K)}}{K}.
+\]
+\end{theorem}
+
+\section{Two estimates}
+\begin{lemma}\label{tube}
+For any center \(a\), radius \(r\ge0\) and \(h>0\),
+\[
+ \int_{\{x:\,||x-a|-r|\le h\}} f(x)\,dx\le 2h\epsilon .
+\]
+\end{lemma}
+\begin{proof}
+For \(u>0\) the density of \(|X+Z-a|\) is
+\(p(u)=u^{d-1}\int_{\mathbb S^{d-1}}f(a+u\theta)\,d\sigma(\theta)\)
+with ordinary surface measure (counting measure in dimension one).
+Differentiating,
+\[
+ -p'(u)\le u^{d-1}\int_{\mathbb S^{d-1}}|\nabla f(a+u\theta)|\,d\sigma(\theta).
+\]
+The discarded term is \(-(d-1)p(u)/u\le0\). Integrate from \(u\) to a sequence going to infinity on which \(p\) tends to zero, available because \(p\) is a nonnegative integrable density. Thus \(p(u)\le\epsilon\). The interval of possible radii has length at most \(2h\).
+\end{proof}
+
+\begin{lemma}\label{smooth}
+There is a Schwartz probability density \(H\), depending only on \(d\), such that, writing \(H_T(x)=T^d H(Tx)\), for all \(T\ge1\)
+\[
+ \|\nu*H_T-f\|_1\le C_d\epsilon(1+T)^{m_d}e^{T^2/2}
+\]
+for finite constants \(C_d,m_d\).
+\end{lemma}
+\begin{proof}
+Write \(\widehat g(\xi)=\int e^{-i x\cdot\xi}g(x)\,dx\). Choose a nonzero smooth real even function supported in the ball of radius \(1/2\). Square its inverse Fourier transform and normalize its integral to obtain \(H\). Then \(\widehat H\) is smooth and supported in the unit ball. Define a possibly signed Schwartz function \(G_T\) by
+\[
+ \widehat G_T(\xi)=\widehat H(\xi/T)e^{|\xi|^2/2}.
+\]
+Its integral is one and \(f*G_T=\nu*H_T\) by the Fourier transform of the Gaussian. The \(L^1\) norm of any derivative of \(\widehat G_T\) of order at most \(d+2\) is bounded by \(C_d(1+T)^{2d+2}e^{T^2/2}\) by the product rule and support volume. Fourier inversion and, for \(|x|\ge1\), integrating \(d+2\) times by parts in a coordinate with largest absolute value give
+\[
+ |G_T(x)|\le C'_d(1+T)^{2d+2}e^{T^2/2}(1+|x|)^{-d-2}.
+\]
+The last factor has integrable first absolute moment. Integrating the bound \(\|f(\cdot-x)-f\|_1\le |x|\epsilon\) against \(|G_T(x)|\) proves the lemma.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+For sufficiently small \(\epsilon\) take \(T=\sqrt{\log(1/\epsilon)}\). The right side of Lemma~\ref{smooth} tends to zero, so it is at most \(1/8\). Choose a fixed \(M_d\) with \(H\)-mass at least \(3/4\) in the ball of radius \(M_d\). Let \(U\) be the union of the \(K\) tubes in Lemma~\ref{tube} with half-width \(M_d/T\). By the reverse triangle inequality and independence, \(\nu*H_T\) gives \(U\) mass at least \(3/8\). Hence
+\[
+ 1/4\le\int_U f\le 2K M_d\epsilon/T .
+\]
+If \(\epsilon\le(1+K)^{-1/2}\), the logarithm in \(T^2\) is at least \(\frac12\log(1+K)\). Otherwise the asserted bound already follows with a smaller constant since \(\sqrt{\log(1+K)}/K=O((1+K)^{-1/2})\). Values of \(\epsilon\) above the small fixed cutoff are also absorbed by decreasing the constant.
+\end{proof}
+
+\section{Least favorable priors}
+Suppose \(\nu_R\) maximizes \(\E|X-\E[X\mid X+Z]|^2\) over laws on the ball of radius \(R\). The score identity in Section 1 and orthogonality of conditional expectation show that the objective equals \(d-I(f)\). Thus the output minimizes Fisher information.
+
+Take any real smooth compactly supported function \(g\) inside the open unit ball, normalized by \(\int g^2=1\). The competitor \(R^{-d}g(x/R)^2\) has Fisher information at most \(4R^{-2}\int|\nabla g|^2\). Convolution with \(\phi\) cannot increase it. Indeed Cauchy--Schwarz bounds \(|\nabla(p*\phi)|^2/(p*\phi)\) pointwise by \((|\nabla p|^2/p)*\phi\), with the quotient set to zero where the competitor density vanishes. It follows that \(\epsilon\le C_d/R\) at the optimum. Using \(K\epsilon\ge T/(8M_d)\) from the proof gives the following conclusion.
+\begin{corollary}
+For large \(R\), any family of spheres containing at least half the mass of \(\nu_R\) has cardinality at least \(c'_d R\sqrt{\log R}\). In particular this holds for the number of occupied radii centered at the origin.
+\end{corollary}
+
+\paragraph{Scope and credit.}
+The argument does not determine the order of the number of radii. The comparison is to the specific vector result in \cite{BD}, not a systematic exclusion of all prior art. A model draft in a timed problem set supplied the Fourier argument for the optimizer. The extension to a union of spheres with different centers and partial mass was made during review. GPT-family models generated the proofs and manuscript. No formal proof checker or independent human referee has validated this note.
+
+\begin{thebibliography}{9}
+\bibitem{BD} L. Barletta and A. Dytso.
+Fisher Information and Support Complexity of Gaussian Mixtures.
+\href{https://arxiv.org/abs/2610.21726}{arXiv:2610.21726}, 2026.
+\end{thebibliography}
+\end{document}
