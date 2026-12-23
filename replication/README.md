@@ -1,6 +1,6 @@
 # What changed when we showed readers the earlier result?
 
-[Section 8 of the study](../papers/study/main.pdf#page=33) · [Scored results](results.json) · [Run limits](BOUND.md)
+[Section 8 of the study](../papers/study/main.pdf#page=34) · [Scored results](results.json) · [Run limits](BOUND.md)
 
 This is a bounded follow-up to an exploratory study. The operators knew the original results. The protocols were committed locally before scored inference for their respective tasks. The commits document the order of changes and are not an independent timestamped registration. None of the editorial headlines in the release was shown to participants.
 
