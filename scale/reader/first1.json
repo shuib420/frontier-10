@@ -1,6 +1,6 @@
 {
   "0b7c8a4b": [
-    "Nearly one in three pairs can share its line with a third point",
+    "Almost every pair can share its line with a third point, with no four in line",
     "For every integer n ≥ 3 there exist n distinct points in the real plane with no four collinear and at least n(n−3)/6 distinct lines containing three of the points."
   ],
   "8be6947b": [
@@ -8,7 +8,7 @@
     "For every sufficiently large integer m there is a pairwise intersecting family of 2m-element subsets of {1,…,6m} with more distinct differences A ∖ B between ordered members, allowing A = B, than the family of all 2m-element sets containing 1."
   ],
   "286d4aa4": [
-    "In every triangle-free graph of order 5q+2, one vertex puts a ceiling on its pentagon count",
+    "No triangle-free graph on 5q+2 vertices can pack every vertex with pentagons beyond this bound",
     "For each integer q ≥ 1, every simple undirected triangle-free graph on 5q+2 vertices has a vertex belonging to at most ⌊5q³(q+1)²/(5q+2)⌋ distinct cycles of length five, counted up to rotation and reversal."
   ],
   "68a55ba2": [

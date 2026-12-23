@@ -2,11 +2,11 @@ from pathlib import Path
 import random,json
 d=Path(__file__).resolve().parent
 titles={
-'C01':['A quadratic lower bound on three-point lines with no four collinear','Nearly one in three pairs can share its line with a third point'],
+'C01':['A quadratic lower bound on three-point lines with no four collinear','Almost every pair can share its line with a third point, with no four in line'],
 'C02':['A half-mass bound for intervals of length three quarters in a normalized sign sum','No sliding window of width 0.75 can capture a majority of normalized sign sums'],
-'C03':['A difference count comparison at a ground set to set size ratio of three','Even every set through one point loses the race for most distinct differences'],
+'C03':['A difference count comparison at a ground set to set size ratio of three','The full star loses the race for the most distinct set differences'],
 'C04':['An exponential upper bound on the count of permutations avoiding three specified patterns','Three forbidden patterns cut factorial growth down to at most exponential'],
-'C06':['A local upper bound on five-cycle counts in a triangle-free graph on 5q+2 vertices','In every triangle-free graph of order 5q+2, one vertex puts a ceiling on its pentagon count']}
+'C06':['A local upper bound on five-cycle counts in a triangle-free graph on 5q+2 vertices','No triangle-free graph on 5q+2 vertices can pack every vertex with pentagons beyond this bound']}
 source={
 'C01':'For each size there is a configuration with three colors, no four collinear and no same-color pair spanning a line containing only points of their color.',
 'C02':'The absolute value of a variance-one random sign sum is at least 1/√7 with probability at least 1/2.',

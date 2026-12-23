@@ -8,11 +8,11 @@
     "For any integer n ≥ 1 and real a₁,…,aₙ with ∑ᵢ aᵢ² = 1, every closed interval of length 3/4 contains ∑ᵢ aᵢεᵢ for at most 2^(n−1) of the 2^n sign vectors ε ∈ {−1,1}ⁿ."
   ],
   "9ca77b39": [
-    "Nearly one in three pairs can share its line with a third point",
+    "Almost every pair can share its line with a third point, with no four in line",
     "For every integer n ≥ 3 there exist n distinct points in the real plane with no four collinear and at least n(n−3)/6 distinct lines containing three of the points."
   ],
   "855d23ef": [
-    "Even every set through one point loses the race for most distinct differences",
+    "The full star loses the race for the most distinct set differences",
     "For every sufficiently large integer m there is a pairwise intersecting family of 2m-element subsets of {1,…,6m} with more distinct differences A ∖ B between ordered members, allowing A = B, than the family of all 2m-element sets containing 1."
   ],
   "d48abbd4": [
