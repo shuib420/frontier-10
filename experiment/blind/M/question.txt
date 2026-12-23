@@ -1,0 +1,1 @@
+Two finite families of closed Euclidean disks of arbitrary positive radii in the plane have the property that every disk in one meets every disk in the other. Must there exist at most four points that together meet every disk in at least one entire family?

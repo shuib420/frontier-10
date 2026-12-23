@@ -1,0 +1,11 @@
+{
+  "file": "blind/A/check.py",
+  "code": 0,
+  "stdout": "Exact checks passed. 9.47 < E[min(T, 1024)] < 9.48.\nFinite enumeration alone cannot establish finiteness or a tail rate.\n",
+  "stderr": "",
+  "time": 0.5881565409999999,
+  "utc": "2026-12-23T16:03:44.413560+00:00",
+  "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "system": "macOS-26.7.1-arm64-arm-64bit",
+  "command": "python3 -I -S check.py"
+}

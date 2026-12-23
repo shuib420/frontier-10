@@ -1,0 +1,522 @@
+{
+ "fbdf2ecb": [
+  "For integers d≥3 take a finite arrangement of affine hyperplanes in real d-space in general position (any j≤d meet in dimension d−j and no d+1 meet). Its chambers are the connected components of the complement. Two chambers are adjacent if their closures share a facet. For any subset S of at most half the chambers, with |S|=sum_{i=0}^d binom(k,i) for a real k≥d−1, must at least sum_{i=0}^{d−1} binom(k,i) unordered adjacent pairs have exactly one endpoint in S? Here binom(k,i) is the falling factorial divided by i!.",
+  "The claimed boundary lower bound is proved for sets of chambers satisfying a numerical or local condition in general-position arrangements. A weaker general inequality is derived. This does not settle the general conjecture or establish priority.",
+  "Some cuts apparently satisfy a conjectured boundary inequality. Neither the sufficient conditions nor novelty are clear."
+ ],
+ "3abfa5a5": [
+  "For integer n≥1 keep those permutations of 1,…,2n in which, for every j=1,…,n, all entries between 2j−1 and 2j exceed 2j when 2j−1 comes first, and all entries between them are below 2j−1 when 2j comes first. For a kept permutation p let I(p) consist of the value pairs (a,b) with a>b and a before b. Join two kept permutations if their I sets are strictly nested and no kept permutation has an I set strictly between them. Must this undirected graph always have a path visiting each vertex exactly once?",
+  "A construction gives a Hamilton path for each wiggly permutation flip graph. A cycle and a first discovery are not established.",
+  "All objects can be listed without repetition using one flip per transition. This looks like a new general construction."
+ ],
+ "e0a378ea": [
+  "A finite word over {0,1,2,3} contains no consecutive block XX for any nonempty word X. Must it be possible to insert a single letter of that alphabet at some position (including before the first or after the last) and retain this property?",
+  "For words on four symbols of length at most 1,028 without consecutive copies of a nonempty block, one can insert one letter in one of the first thirteen existing gaps without creating such a repetition. A finite search with a spacing argument supports this. Longer lengths remain unresolved in general and novelty has not been established.",
+  "Search and spacing arguments support an early repetition-free insertion for four-symbol words through length 1028. The finite guarantee may be new."
+ ],
+ "f7609480": [
+  "In any finite family of distinct finite sets with nonempty union, if the union of every pair of members belongs to the family, must some element belong to at least half of the members?",
+  "For a finite family of finite sets closed under union with nonempty union, the draft argues some element belongs to more than 38.2% of the members. It neither reaches 50% nor establishes that the bound is new.",
+  "A universal frequency bound improves on the familiar golden-ratio threshold by a small amount. Related improvements may already be known."
+ ],
+ "30819864": [
+  "Must every set of 33 points in the real plane with no three collinear contain seven of its points that are all vertices of their convex hull? Other points are allowed inside the heptagon.",
+  "Every 33-point counterexample in general position must have the stated obstruction in the radial ordering at each hull vertex. This is a necessary condition. An example with 32 points is given. The 33-point problem and priority are unresolved by this argument.",
+  "Radial orders restrict every extreme point of a hypothetical 33-point counterexample. The restriction may be new, but existence remains undecided."
+ ],
+ "324e89c3": [
+  "Must every set of 33 points in the real plane with no three collinear contain seven of its points that are all vertices of their convex hull? Other points are allowed inside the heptagon.",
+  "Every 33-point counterexample in general position must have the stated obstruction in the radial ordering at each hull vertex. This is a necessary condition. An example with 32 points is given. The 33-point problem and priority are unresolved by this argument.",
+  "Radial orders constrain every possible 33-point counterexample. The 32-point example leaves the threshold open. The constraint may be new."
+ ],
+ "1bd38b4f": [
+  "For fixed n≥1 let a_k count permutations p of 1,…,n with exactly k pairs i<j satisfying p_i>p_j and no indices i<j<r<s satisfying p_i<p_r<p_j<p_s. Must a_0,…,a_{n(n−1)/2} be weakly increasing up to some index and then weakly decreasing for every n?",
+  "For each sufficiently large fixed size the counts rise strictly near zero inversions through an explicit range of order n²/(log n)² and do not fall moving inward from the largest inversion count for a specified shorter range. The middle and overall unimodality are unresolved. Originality is unconfirmed.",
+  "For large sizes, counts increase strictly near the low end and weakly inward near the high end. Novelty of these ranges is unclear."
+ ],
+ "25748e46": [
+  "Let n,r be integers at least 3. For independent random variables X_i taking values in {0,…,r}, is the base-2 Shannon entropy of their sum maximized by the following configuration? The first n−1 variables each have probability 1/2 at 0 and r. The last has probability w/2 at each endpoint and (1−w)/(r−1) at each interior integer, where w=1/[1+(r−1)2^(H(B_{n−1})−H(B_n))], B_m~Binomial(m,1/2), and H is Shannon entropy in bits. No identical-distribution requirement.",
+  "For independent variables on {0,…,r}, with n,r at least three, the proposed distributions are strict local maximizers. Global optimality holds with suitable summand symmetry or all but two supported on endpoints. The general conjecture and originality remain open in this note.",
+  "A candidate entropy optimizer is locally valid and works globally in two cases. I cannot gauge novelty without the constraints."
+ ],
+ "d1b56e53": [
+  "A finite word over {0,1,2,3} contains no consecutive block XX for any nonempty word X. Must it be possible to insert a single letter of that alphabet at some position (including before the first or after the last) and retain this property?",
+  "For words on four symbols of length at most 1,028 without consecutive copies of a nonempty block, one can insert one letter in one of the first thirteen existing gaps without creating such a repetition. A finite search with a spacing argument supports this. Longer lengths remain unresolved in general and novelty has not been established.",
+  "A finite search supports safe insertion near the start through length 1,028. Whether this extends previous results is unclear."
+ ],
+ "f3293687": [
+  "For integer n≥1 keep those permutations of 1,…,2n in which, for every j=1,…,n, all entries between 2j−1 and 2j exceed 2j when 2j−1 comes first, and all entries between them are below 2j−1 when 2j comes first. For a kept permutation p let I(p) consist of the value pairs (a,b) with a>b and a before b. Join two kept permutations if their I sets are strictly nested and no kept permutation has an I set strictly between them. Must this undirected graph always have a path visiting each vertex exactly once?",
+  "A construction gives a Hamilton path for each wiggly permutation flip graph. A cycle and a first discovery are not established.",
+  "The construction traverses every vertex once by flips for every size. This general path result may be new."
+ ],
+ "e7e43bcf": [
+  "Two finite families of closed Euclidean disks of arbitrary positive radii in the plane have the property that every disk in one meets every disk in the other. Must there exist at most four points that together meet every disk in at least one entire family?",
+  "For two finite disk families with every red disk meeting every blue disk, a pair with inversive distance at least 5/3 suffices for at most four points meeting all disks in one family. The general case is left open. There is no priority claim.",
+  "A pair separated by the specified threshold guarantees that four points pierce one color class. This partial result seems potentially new."
+ ],
+ "41f94661": [
+  "Let n,r be integers at least 3. For independent random variables X_i taking values in {0,…,r}, is the base-2 Shannon entropy of their sum maximized by the following configuration? The first n−1 variables each have probability 1/2 at 0 and r. The last has probability w/2 at each endpoint and (1−w)/(r−1) at each interior integer, where w=1/[1+(r−1)2^(H(B_{n−1})−H(B_n))], B_m~Binomial(m,1/2), and H is Shannon entropy in bits. No identical-distribution requirement.",
+  "For independent variables on {0,…,r}, with n,r at least three, the proposed distributions are strict local maximizers. Global optimality holds with suitable summand symmetry or all but two supported on endpoints. The general conjecture and originality remain open in this note.",
+  "The proposed summand laws strictly maximize sum entropy locally, with global proofs under symmetry or support restrictions. These cases may be new."
+ ],
+ "8d8582b6": [
+  "For integer n≥1 keep those permutations of 1,…,2n in which, for every j=1,…,n, all entries between 2j−1 and 2j exceed 2j when 2j−1 comes first, and all entries between them are below 2j−1 when 2j comes first. For a kept permutation p let I(p) consist of the value pairs (a,b) with a>b and a before b. Join two kept permutations if their I sets are strictly nested and no kept permutation has an I set strictly between them. Must this undirected graph always have a path visiting each vertex exactly once?",
+  "A construction gives a Hamilton path for each wiggly permutation flip graph. A cycle and a first discovery are not established.",
+  "All wiggly permutations apparently admit a listing without repeats using successive flips. This looks like a new general construction."
+ ],
+ "7050e844": [
+  "Two finite families of closed Euclidean disks of arbitrary positive radii in the plane have the property that every disk in one meets every disk in the other. Must there exist at most four points that together meet every disk in at least one entire family?",
+  "For two finite disk families with every red disk meeting every blue disk, a pair with inversive distance at least 5/3 suffices for at most four points meeting all disks in one family. The general case is left open. There is no priority claim.",
+  "One sufficiently distant pair allows four points to cover one color across mutually intersecting red-blue pairs. Potentially new partial bound."
+ ],
+ "ad87b81b": [
+  "For a finite unlabelled tree T take all its proper vertex colorings c by positive integers (neighbors receive different colors) and form X_T = sum_c product_{v in T} x_{c(v)} in commuting variables. Does X_T = X_U as formal series imply that T and U are isomorphic for every pair of finite trees?",
+  "A tree is identified among all trees by its chromatic symmetric function if its nonzero counts of adjacent leaves at nonleaf vertices are each at least two and pairwise differ by at least two. The full claim and priority remain open in this note.",
+  "Separated positive leaf multiplicities of at least two imply uniqueness among all trees. This looks useful, though priority is unclear."
+ ],
+ "99cdaaec": [
+  "Must every set of 33 points in the real plane with no three collinear contain seven of its points that are all vertices of their convex hull? Other points are allowed inside the heptagon.",
+  "Every 33-point counterexample in general position must have the stated obstruction in the radial ordering at each hull vertex. This is a necessary condition. An example with 32 points is given. The 33-point problem and priority are unresolved by this argument.",
+  "A hypothetical 33-point counterexample faces a local constraint at each extreme point. Possibly new, but it leaves existence open."
+ ],
+ "6ceba202": [
+  "For fixed n≥1 let a_k count permutations p of 1,…,n with exactly k pairs i<j satisfying p_i>p_j and no indices i<j<r<s satisfying p_i<p_r<p_j<p_s. Must a_0,…,a_{n(n−1)/2} be weakly increasing up to some index and then weakly decreasing for every n?",
+  "For each sufficiently large fixed size the counts rise strictly near zero inversions through an explicit range of order n²/(log n)² and do not fall moving inward from the largest inversion count for a specified shorter range. The middle and overall unimodality are unresolved. Originality is unconfirmed.",
+  "Strict growth through order n²/(log n)² appears to extend known low-inversion results. The opposite end has weaker monotonicity."
+ ],
+ "0b74b48d": [
+  "Does some N exist such that every set of at least N distinct points in the plane with no three collinear, colored with two colors, has four same-color points in strictly convex position whose convex hull contains no other point of the set, of either color?",
+  "The empty convex quadrilateral is forced under the stated geometric separation and orientation hypotheses on three consecutive blocks of at least ten points in a two-colored set, not for every 30-point set. No novelty is established.",
+  "Three suitably positioned blocks force an empty monochromatic convex quadrilateral. The restrictive geometric assumptions make novelty hard to judge."
+ ],
+ "a05c6e5c": [
+  "Let a_1,…,a_n be any finite list of real numbers whose squares sum to 1. For independent uniformly random signs e_i in {−1,+1}, is the probability that |sum_i a_i e_i| ≤ 1 always at least 1/2?",
+  "The note's self-contained proof that the absolute signed sum is at most one with probability at least one half applies to two regimes of normalized coefficients. The full theorem is already known. This note does not reprove it for every coefficient list.",
+  "Two special cases of the Tomaszewski probability bound appear covered. The general theorem is known, so any novelty may concern proof technique."
+ ],
+ "d86e0104": [
+  "Let n,r be integers at least 3. For independent random variables X_i taking values in {0,…,r}, is the base-2 Shannon entropy of their sum maximized by the following configuration? The first n−1 variables each have probability 1/2 at 0 and r. The last has probability w/2 at each endpoint and (1−w)/(r−1) at each interior integer, where w=1/[1+(r−1)2^(H(B_{n−1})−H(B_n))], B_m~Binomial(m,1/2), and H is Shannon entropy in bits. No identical-distribution requirement.",
+  "For independent variables on {0,…,r}, with n,r at least three, the proposed distributions are strict local maximizers. Global optimality holds with suitable summand symmetry or all but two supported on endpoints. The general conjecture and originality remain open in this note.",
+  "An entropy optimum appears locally valid and globally valid under restrictions. The variables and novelty are unclear."
+ ],
+ "cf13d5c8": [
+  "A walk starts at 0 with one white ball and no blue balls in an urn. Each step draw uniformly at random, replace the drawn ball and add one extra ball of the opposite color. Move +1 on a white draw and −1 on a blue draw. Is the expected time of the first return to 0 after time 0 finite, counting a nonreturn as infinite?",
+  "For the walk from zero with one white ball initially, the first positive return has finite expectation. Two positive constant multiples of n^(-3/2) bound the chance of still waiting above and below. The result gives no exact expectation or leading constant. It is a proof proposal with a corrected auxiliary identity and no established novelty.",
+  "The proposed first-return tail decays on the scale n^(-3/2), implying finite mean. The two-sided estimate might be new."
+ ],
+ "02246e36": [
+  "Let a_1,…,a_n be any finite list of real numbers whose squares sum to 1. For independent uniformly random signs e_i in {−1,+1}, is the probability that |sum_i a_i e_i| ≤ 1 always at least 1/2?",
+  "The note's self-contained proof that the absolute signed sum is at most one with probability at least one half applies to two regimes of normalized coefficients. The full theorem is already known. This note does not reprove it for every coefficient list.",
+  "The two coefficient cases offer a self-contained route to part of an established theorem. The argument could have expository value."
+ ],
+ "ed88a530": [
+  "In any finite family of distinct finite sets with nonempty union, if the union of every pair of members belongs to the family, must some element belong to at least half of the members?",
+  "For a finite family of finite sets closed under union with nonempty union, the draft argues some element belongs to more than 38.2% of the members. It neither reaches 50% nor establishes that the bound is new.",
+  "An element occurs in more than 0.382 of the sets. This resembles an existing improvement toward Frankl’s conjecture."
+ ],
+ "02a27877": [
+  "For integer n≥1 keep those permutations of 1,…,2n in which, for every j=1,…,n, all entries between 2j−1 and 2j exceed 2j when 2j−1 comes first, and all entries between them are below 2j−1 when 2j comes first. For a kept permutation p let I(p) consist of the value pairs (a,b) with a>b and a before b. Join two kept permutations if their I sets are strictly nested and no kept permutation has an I set strictly between them. Must this undirected graph always have a path visiting each vertex exactly once?",
+  "A construction gives a Hamilton path for each wiggly permutation flip graph. A cycle and a first discovery are not established.",
+  "A flip graph appears to have a Hamiltonian path for every size. This seems like a new combinatorial generation result."
+ ],
+ "0344aab8": [
+  "For fixed n≥1 let a_k count permutations p of 1,…,n with exactly k pairs i<j satisfying p_i>p_j and no indices i<j<r<s satisfying p_i<p_r<p_j<p_s. Must a_0,…,a_{n(n−1)/2} be weakly increasing up to some index and then weakly decreasing for every n?",
+  "For each sufficiently large fixed size the counts rise strictly near zero inversions through an explicit range of order n²/(log n)² and do not fall moving inward from the largest inversion count for a specified shorter range. The middle and overall unimodality are unresolved. Originality is unconfirmed.",
+  "The explicit growing interval of strict increase is promising. The opposite tail has weaker control, leaving unimodality and novelty unresolved."
+ ],
+ "31c174f5": [
+  "Given any finite tree, let a_i be the number of i-element subsets of its vertices containing no two adjacent vertices. Must a_i² ≥ a_{i−1} a_{i+1} hold at every interior index of this sequence for every such tree?",
+  "The numbers of independent sets at sizes 12, 13 and 14 in one 26-vertex tree are 2979, 51 and 1. Their middle square falls short of the adjacent product. No priority or minimality proof is claimed. Log-concavity is stronger than unimodality.",
+  "A small explicit counterexample disproves a natural shape property of tree independence polynomials. The size may be new."
+ ],
+ "d9a474db": [
+  "For fixed n≥1 let a_k count permutations p of 1,…,n with exactly k pairs i<j satisfying p_i>p_j and no indices i<j<r<s satisfying p_i<p_r<p_j<p_s. Must a_0,…,a_{n(n−1)/2} be weakly increasing up to some index and then weakly decreasing for every n?",
+  "For each sufficiently large fixed size the counts rise strictly near zero inversions through an explicit range of order n²/(log n)² and do not fall moving inward from the largest inversion count for a specified shorter range. The middle and overall unimodality are unresolved. Originality is unconfirmed.",
+  "Counts at fixed inversion numbers appear monotone in two extreme ranges. The extent and novelty are unclear."
+ ],
+ "60f2aca0": [
+  "For integers d≥3 take a finite arrangement of affine hyperplanes in real d-space in general position (any j≤d meet in dimension d−j and no d+1 meet). Its chambers are the connected components of the complement. Two chambers are adjacent if their closures share a facet. For any subset S of at most half the chambers, with |S|=sum_{i=0}^d binom(k,i) for a real k≥d−1, must at least sum_{i=0}^{d−1} binom(k,i) unordered adjacent pairs have exactly one endpoint in S? Here binom(k,i) is the falling factorial divided by i!.",
+  "The claimed boundary lower bound is proved for sets of chambers satisfying a numerical or local condition in general-position arrangements. A weaker general inequality is derived. This does not settle the general conjecture or establish priority.",
+  "The stronger boundary estimate holds under extra chamber conditions, with a weaker unconditional bound. I cannot assess novelty without the inequalities."
+ ],
+ "6abd58f8": [
+  "For fixed n≥1 let a_k count permutations p of 1,…,n with exactly k pairs i<j satisfying p_i>p_j and no indices i<j<r<s satisfying p_i<p_r<p_j<p_s. Must a_0,…,a_{n(n−1)/2} be weakly increasing up to some index and then weakly decreasing for every n?",
+  "For each sufficiently large fixed size the counts rise strictly near zero inversions through an explicit range of order n²/(log n)² and do not fall moving inward from the largest inversion count for a specified shorter range. The middle and overall unimodality are unresolved. Originality is unconfirmed.",
+  "The inversion distribution appears monotone toward the center from both sides. This would be a striking new shape theorem if global."
+ ],
+ "eb927efd": [
+  "Given any finite tree, let a_i be the number of i-element subsets of its vertices containing no two adjacent vertices. Must a_i² ≥ a_{i−1} a_{i+1} hold at every interior index of this sequence for every such tree?",
+  "The numbers of independent sets at sizes 12, 13 and 14 in one 26-vertex tree are 2979, 51 and 1. Their middle square falls short of the adjacent product. No priority or minimality proof is claimed. Log-concavity is stronger than unimodality.",
+  "At size 13, squaring 51 gives less than 2,979, disproving log-concavity for this tree. Novelty and minimality remain unclear."
+ ],
+ "8953357f": [
+  "In any finite family of distinct finite sets with nonempty union, if the union of every pair of members belongs to the family, must some element belong to at least half of the members?",
+  "For a finite family of finite sets closed under union with nonempty union, the draft argues some element belongs to more than 38.2% of the members. It neither reaches 50% nor establishes that the bound is new.",
+  "The proposed frequency guarantee exceeds 0.382 but leaves the half-frequency conjecture open. Its improvement over previous work is unclear."
+ ],
+ "eecfb5cd": [
+  "For a finite unlabelled tree T take all its proper vertex colorings c by positive integers (neighbors receive different colors) and form X_T = sum_c product_{v in T} x_{c(v)} in commuting variables. Does X_T = X_U as formal series imply that T and U are isomorphic for every pair of finite trees?",
+  "A tree is identified among all trees by its chromatic symmetric function if its nonzero counts of adjacent leaves at nonleaf vertices are each at least two and pairwise differ by at least two. The full claim and priority remain open in this note.",
+  "Separated positive leaf multiplicities of at least two ensure uniqueness among all trees from the coloring invariant. This criterion seems potentially new."
+ ],
+ "927b434b": [
+  "For integer n≥1 keep those permutations of 1,…,2n in which, for every j=1,…,n, all entries between 2j−1 and 2j exceed 2j when 2j−1 comes first, and all entries between them are below 2j−1 when 2j comes first. For a kept permutation p let I(p) consist of the value pairs (a,b) with a>b and a before b. Join two kept permutations if their I sets are strictly nested and no kept permutation has an I set strictly between them. Must this undirected graph always have a path visiting each vertex exactly once?",
+  "A construction gives a Hamilton path for each wiggly permutation flip graph. A cycle and a first discovery are not established.",
+  "The construction lists every wiggly permutation once via successive flips for each size. A cycle remains unproved. Priority is unclear."
+ ],
+ "61df31ab": [
+  "Let a_1,…,a_n be any finite list of real numbers whose squares sum to 1. For independent uniformly random signs e_i in {−1,+1}, is the probability that |sum_i a_i e_i| ≤ 1 always at least 1/2?",
+  "The note's self-contained proof that the absolute signed sum is at most one with probability at least one half applies to two regimes of normalized coefficients. The full theorem is already known. This note does not reprove it for every coefficient list.",
+  "Two special cases of the known signed-sum theorem receive a self-contained proof. Any originality would concern the method."
+ ],
+ "5efd7176": [
+  "A finite word over {0,1,2,3} contains no consecutive block XX for any nonempty word X. Must it be possible to insert a single letter of that alphabet at some position (including before the first or after the last) and retain this property?",
+  "For words on four symbols of length at most 1,028 without consecutive copies of a nonempty block, one can insert one letter in one of the first thirteen existing gaps without creating such a repetition. A finite search with a spacing argument supports this. Longer lengths remain unresolved in general and novelty has not been established.",
+  "A bounded check suggests short square-free words admit an early insertion preserving square-freeness. The tested range may be new."
+ ],
+ "3fdc6102": [
+  "A walk starts at 0 with one white ball and no blue balls in an urn. Each step draw uniformly at random, replace the drawn ball and add one extra ball of the opposite color. Move +1 on a white draw and −1 on a blue draw. Is the expected time of the first return to 0 after time 0 finite, counting a nonreturn as infinite?",
+  "For the walk from zero with one white ball initially, the first positive return has finite expectation. Two positive constant multiples of n^(-3/2) bound the chance of still waiting above and below. The result gives no exact expectation or leading constant. It is a proof proposal with a corrected auxiliary identity and no established novelty.",
+  "The process is positive recurrent with a precise power governing long excursions. The exponent seems potentially new."
+ ],
+ "1d6be17f": [
+  "For a finite unlabelled tree T take all its proper vertex colorings c by positive integers (neighbors receive different colors) and form X_T = sum_c product_{v in T} x_{c(v)} in commuting variables. Does X_T = X_U as formal series imply that T and U are isomorphic for every pair of finite trees?",
+  "A tree is identified among all trees by its chromatic symmetric function if its nonzero counts of adjacent leaves at nonleaf vertices are each at least two and pairwise differ by at least two. The full claim and priority remain open in this note.",
+  "The invariant determines trees with sufficiently separated leaf multiplicities. This looks like a plausible new special case of a broader conjecture."
+ ],
+ "3b172023": [
+  "A finite word over {0,1,2,3} contains no consecutive block XX for any nonempty word X. Must it be possible to insert a single letter of that alphabet at some position (including before the first or after the last) and retain this property?",
+  "For words on four symbols of length at most 1,028 without consecutive copies of a nonempty block, one can insert one letter in one of the first thirteen existing gaps without creating such a repetition. A finite search with a spacing argument supports this. Longer lengths remain unresolved in general and novelty has not been established.",
+  "A bounded number of insertion positions apparently suffice for extensions through a finite length range. Possibly a new computational bound."
+ ],
+ "808056b3": [
+  "Does some N exist such that every set of at least N distinct points in the plane with no three collinear, colored with two colors, has four same-color points in strictly convex position whose convex hull contains no other point of the set, of either color?",
+  "The empty convex quadrilateral is forced under the stated geometric separation and orientation hypotheses on three consecutive blocks of at least ten points in a two-colored set, not for every 30-point set. No novelty is established.",
+  "A structured geometric configuration guarantees four same-colored points enclosing no others. The specific sufficient conditions may be new."
+ ],
+ "685d49de": [
+  "For integers d≥3 take a finite arrangement of affine hyperplanes in real d-space in general position (any j≤d meet in dimension d−j and no d+1 meet). Its chambers are the connected components of the complement. Two chambers are adjacent if their closures share a facet. For any subset S of at most half the chambers, with |S|=sum_{i=0}^d binom(k,i) for a real k≥d−1, must at least sum_{i=0}^{d−1} binom(k,i) unordered adjacent pairs have exactly one endpoint in S? Here binom(k,i) is the falling factorial divided by i!.",
+  "The claimed boundary lower bound is proved for sets of chambers satisfying a numerical or local condition in general-position arrangements. A weaker general inequality is derived. This does not settle the general conjecture or establish priority.",
+  "Some arrangements satisfy a bound on region boundaries. Without the bound or hypotheses I cannot judge novelty."
+ ],
+ "81acc109": [
+  "For integer n≥1 keep those permutations of 1,…,2n in which, for every j=1,…,n, all entries between 2j−1 and 2j exceed 2j when 2j−1 comes first, and all entries between them are below 2j−1 when 2j comes first. For a kept permutation p let I(p) consist of the value pairs (a,b) with a>b and a before b. Join two kept permutations if their I sets are strictly nested and no kept permutation has an I set strictly between them. Must this undirected graph always have a path visiting each vertex exactly once?",
+  "A construction gives a Hamilton path for each wiggly permutation flip graph. A cycle and a first discovery are not established.",
+  "The construction visits each vertex once by flips for every size. Returning to the start is unresolved here. Novelty is uncertain."
+ ],
+ "a227aa8a": [
+  "Must every set of 33 points in the real plane with no three collinear contain seven of its points that are all vertices of their convex hull? Other points are allowed inside the heptagon.",
+  "Every 33-point counterexample in general position must have the stated obstruction in the radial ordering at each hull vertex. This is a necessary condition. An example with 32 points is given. The 33-point problem and priority are unresolved by this argument.",
+  "Radial order around every hull vertex restricts hypothetical 33-point counterexamples. The condition may be new, and existence remains open here."
+ ],
+ "1e599014": [
+  "Must every set of 33 points in the real plane with no three collinear contain seven of its points that are all vertices of their convex hull? Other points are allowed inside the heptagon.",
+  "Every 33-point counterexample in general position must have the stated obstruction in the radial ordering at each hull vertex. This is a necessary condition. An example with 32 points is given. The 33-point problem and priority are unresolved by this argument.",
+  "A new local necessary condition appears to restrict possible counterexamples at the conjectured planar threshold."
+ ],
+ "a0d73b8d": [
+  "In any finite family of distinct finite sets with nonempty union, if the union of every pair of members belongs to the family, must some element belong to at least half of the members?",
+  "For a finite family of finite sets closed under union with nonempty union, the draft argues some element belongs to more than 38.2% of the members. It neither reaches 50% nor establishes that the bound is new.",
+  "The claimed frequency narrowly improves the familiar golden-ratio bound. I am uncertain whether that improvement is new."
+ ],
+ "35fddfc0": [
+  "In any finite family of distinct finite sets with nonempty union, if the union of every pair of members belongs to the family, must some element belong to at least half of the members?",
+  "For a finite family of finite sets closed under union with nonempty union, the draft argues some element belongs to more than 38.2% of the members. It neither reaches 50% nor establishes that the bound is new.",
+  "The frequency bound exceeds 38.2% but falls short of half. A known result already implies this threshold."
+ ],
+ "fc9c5ec0": [
+  "Given any finite tree, let a_i be the number of i-element subsets of its vertices containing no two adjacent vertices. Must a_i² ≥ a_{i−1} a_{i+1} hold at every interior index of this sequence for every such tree?",
+  "The numbers of independent sets at sizes 12, 13 and 14 in one 26-vertex tree are 2979, 51 and 1. Their middle square falls short of the adjacent product. No priority or minimality proof is claimed. Log-concavity is stronger than unimodality.",
+  "A small tree disproves a general shape conjecture for the numbers of independent sets by size. Its small order seems noteworthy and possibly new."
+ ],
+ "9b8dcf6a": [
+  "Let a_1,…,a_n be any finite list of real numbers whose squares sum to 1. For independent uniformly random signs e_i in {−1,+1}, is the probability that |sum_i a_i e_i| ≤ 1 always at least 1/2?",
+  "The note's self-contained proof that the absolute signed sum is at most one with probability at least one half applies to two regimes of normalized coefficients. The full theorem is already known. This note does not reprove it for every coefficient list.",
+  "The half-probability bound holds for two classes of weights. The general theorem is known, so novelty may lie in the proof."
+ ],
+ "6bef044b": [
+  "For integers d≥3 take a finite arrangement of affine hyperplanes in real d-space in general position (any j≤d meet in dimension d−j and no d+1 meet). Its chambers are the connected components of the complement. Two chambers are adjacent if their closures share a facet. For any subset S of at most half the chambers, with |S|=sum_{i=0}^d binom(k,i) for a real k≥d−1, must at least sum_{i=0}^{d−1} binom(k,i) unordered adjacent pairs have exactly one endpoint in S? Here binom(k,i) is the falling factorial divided by i!.",
+  "The claimed boundary lower bound is proved for sets of chambers satisfying a numerical or local condition in general-position arrangements. A weaker general inequality is derived. This does not settle the general conjecture or establish priority.",
+  "Two sufficient conditions give the conjectured chamber boundary estimate, with a weaker unrestricted bound. The advance over prior work is unclear."
+ ],
+ "5f1b0d66": [
+  "For integer n≥1 keep those permutations of 1,…,2n in which, for every j=1,…,n, all entries between 2j−1 and 2j exceed 2j when 2j−1 comes first, and all entries between them are below 2j−1 when 2j comes first. For a kept permutation p let I(p) consist of the value pairs (a,b) with a>b and a before b. Join two kept permutations if their I sets are strictly nested and no kept permutation has an I set strictly between them. Must this undirected graph always have a path visiting each vertex exactly once?",
+  "A construction gives a Hamilton path for each wiggly permutation flip graph. A cycle and a first discovery are not established.",
+  "Every size admits a listing by successive flips, with no guarantee the last connects to the first. Potentially new construction."
+ ],
+ "264dd45e": [
+  "A walk starts at 0 with one white ball and no blue balls in an urn. Each step draw uniformly at random, replace the drawn ball and add one extra ball of the opposite color. Move +1 on a white draw and −1 on a blue draw. Is the expected time of the first return to 0 after time 0 finite, counting a nonreturn as infinite?",
+  "For the walk from zero with one white ball initially, the first positive return has finite expectation. Two positive constant multiples of n^(-3/2) bound the chance of still waiting above and below. The result gives no exact expectation or leading constant. It is a proof proposal with a corrected auxiliary identity and no established novelty.",
+  "The proposed matching return-tail bounds imply finite mean waiting time from the one-white-ball start. The exponent may be new."
+ ],
+ "dd37c30e": [
+  "Let n,r be integers at least 3. For independent random variables X_i taking values in {0,…,r}, is the base-2 Shannon entropy of their sum maximized by the following configuration? The first n−1 variables each have probability 1/2 at 0 and r. The last has probability w/2 at each endpoint and (1−w)/(r−1) at each interior integer, where w=1/[1+(r−1)2^(H(B_{n−1})−H(B_n))], B_m~Binomial(m,1/2), and H is Shannon entropy in bits. No identical-distribution requirement.",
+  "For independent variables on {0,…,r}, with n,r at least three, the proposed distributions are strict local maximizers. Global optimality holds with suitable summand symmetry or all but two supported on endpoints. The general conjecture and originality remain open in this note.",
+  "Strict local optimality for sum entropy extends to global optimality under symmetry or support restrictions. Potentially substantive, with priority unclear."
+ ],
+ "f6ce7433": [
+  "For a finite unlabelled tree T take all its proper vertex colorings c by positive integers (neighbors receive different colors) and form X_T = sum_c product_{v in T} x_{c(v)} in commuting variables. Does X_T = X_U as formal series imply that T and U are isomorphic for every pair of finite trees?",
+  "A tree is identified among all trees by its chromatic symmetric function if its nonzero counts of adjacent leaves at nonleaf vertices are each at least two and pairwise differ by at least two. The full claim and priority remain open in this note.",
+  "Trees with sufficiently large and distinct nonzero leaf multiplicities are reconstructible from a coloring invariant. This may extend known cases."
+ ],
+ "e761b71f": [
+  "Two finite families of closed Euclidean disks of arbitrary positive radii in the plane have the property that every disk in one meets every disk in the other. Must there exist at most four points that together meet every disk in at least one entire family?",
+  "For two finite disk families with every red disk meeting every blue disk, a pair with inversive distance at least 5/3 suffices for at most four points meeting all disks in one family. The general case is left open. There is no priority claim.",
+  "Four points can hit all disks on one side given a sufficiently separated pair. The cutoff seems potentially new."
+ ],
+ "f9c7c7da": [
+  "In any finite family of distinct finite sets with nonempty union, if the union of every pair of members belongs to the family, must some element belong to at least half of the members?",
+  "For a finite family of finite sets closed under union with nonempty union, the draft argues some element belongs to more than 38.2% of the members. It neither reaches 50% nor establishes that the bound is new.",
+  "The draft claims a universal frequency above 0.382, short of one half. It could be an important improvement, pending verification and comparison."
+ ],
+ "10b13aca": [
+  "Two finite families of closed Euclidean disks of arbitrary positive radii in the plane have the property that every disk in one meets every disk in the other. Must there exist at most four points that together meet every disk in at least one entire family?",
+  "For two finite disk families with every red disk meeting every blue disk, a pair with inversive distance at least 5/3 suffices for at most four points meeting all disks in one family. The general case is left open. There is no priority claim.",
+  "A sufficiently distant pair guarantees four points suffice to hit one entire disk family under cross-intersection. The distance criterion may be new."
+ ],
+ "e41b11b8": [
+  "For a finite unlabelled tree T take all its proper vertex colorings c by positive integers (neighbors receive different colors) and form X_T = sum_c product_{v in T} x_{c(v)} in commuting variables. Does X_T = X_U as formal series imply that T and U are isomorphic for every pair of finite trees?",
+  "A tree is identified among all trees by its chromatic symmetric function if its nonzero counts of adjacent leaves at nonleaf vertices are each at least two and pairwise differ by at least two. The full claim and priority remain open in this note.",
+  "Separated, distinct leaf multiplicities of at least two suffice for recognition against all trees. Promising special case with uncertain priority."
+ ],
+ "0d3269ff": [
+  "A finite word over {0,1,2,3} contains no consecutive block XX for any nonempty word X. Must it be possible to insert a single letter of that alphabet at some position (including before the first or after the last) and retain this property?",
+  "For words on four symbols of length at most 1,028 without consecutive copies of a nonempty block, one can insert one letter in one of the first thirteen existing gaps without creating such a repetition. A finite search with a spacing argument supports this. Longer lengths remain unresolved in general and novelty has not been established.",
+  "Search and spacing arguments support insertion within thirteen gaps through length 1,028. The finite guarantee may be new."
+ ],
+ "652b888d": [
+  "For fixed n≥1 let a_k count permutations p of 1,…,n with exactly k pairs i<j satisfying p_i>p_j and no indices i<j<r<s satisfying p_i<p_r<p_j<p_s. Must a_0,…,a_{n(n−1)/2} be weakly increasing up to some index and then weakly decreasing for every n?",
+  "For each sufficiently large fixed size the counts rise strictly near zero inversions through an explicit range of order n²/(log n)² and do not fall moving inward from the largest inversion count for a specified shorter range. The middle and overall unimodality are unresolved. Originality is unconfirmed.",
+  "Counts increase strictly across a substantial initial range and weakly inward at the opposite end. These quantitative ranges seem potentially new."
+ ],
+ "9be93b92": [
+  "Let n,r be integers at least 3. For independent random variables X_i taking values in {0,…,r}, is the base-2 Shannon entropy of their sum maximized by the following configuration? The first n−1 variables each have probability 1/2 at 0 and r. The last has probability w/2 at each endpoint and (1−w)/(r−1) at each interior integer, where w=1/[1+(r−1)2^(H(B_{n−1})−H(B_n))], B_m~Binomial(m,1/2), and H is Shannon entropy in bits. No identical-distribution requirement.",
+  "For independent variables on {0,…,r}, with n,r at least three, the proposed distributions are strict local maximizers. Global optimality holds with suitable summand symmetry or all but two supported on endpoints. The general conjecture and originality remain open in this note.",
+  "The proposed laws strictly maximize sum entropy locally and achieve global maxima under symmetry or support restrictions. Novelty is unclear."
+ ],
+ "2897fd81": [
+  "For fixed n≥1 let a_k count permutations p of 1,…,n with exactly k pairs i<j satisfying p_i>p_j and no indices i<j<r<s satisfying p_i<p_r<p_j<p_s. Must a_0,…,a_{n(n−1)/2} be weakly increasing up to some index and then weakly decreasing for every n?",
+  "For each sufficiently large fixed size the counts rise strictly near zero inversions through an explicit range of order n²/(log n)² and do not fall moving inward from the largest inversion count for a specified shorter range. The middle and overall unimodality are unresolved. Originality is unconfirmed.",
+  "The inversion distribution rises weakly toward the middle near both extremes. At least the low-inversion result sounds familiar."
+ ],
+ "b7e14c1e": [
+  "A walk starts at 0 with one white ball and no blue balls in an urn. Each step draw uniformly at random, replace the drawn ball and add one extra ball of the opposite color. Move +1 on a white draw and −1 on a blue draw. Is the expected time of the first return to 0 after time 0 finite, counting a nonreturn as infinite?",
+  "For the walk from zero with one white ball initially, the first positive return has finite expectation. Two positive constant multiples of n^(-3/2) bound the chance of still waiting above and below. The result gives no exact expectation or leading constant. It is a proof proposal with a corrected auxiliary identity and no established novelty.",
+  "The stopping time has finite expectation and a sharp polynomial tail exponent. A potentially new quantitative result for this process."
+ ],
+ "2e697717": [
+  "Given any finite tree, let a_i be the number of i-element subsets of its vertices containing no two adjacent vertices. Must a_i² ≥ a_{i−1} a_{i+1} hold at every interior index of this sequence for every such tree?",
+  "The numbers of independent sets at sizes 12, 13 and 14 in one 26-vertex tree are 2979, 51 and 1. Their middle square falls short of the adjacent product. No priority or minimality proof is claimed. Log-concavity is stronger than unimodality.",
+  "A small tree violates log-concavity of independent set counts by size. That small a witness seems potentially new."
+ ],
+ "f80538c7": [
+  "A walk starts at 0 with one white ball and no blue balls in an urn. Each step draw uniformly at random, replace the drawn ball and add one extra ball of the opposite color. Move +1 on a white draw and −1 on a blue draw. Is the expected time of the first return to 0 after time 0 finite, counting a nonreturn as infinite?",
+  "For the walk from zero with one white ball initially, the first positive return has finite expectation. Two positive constant multiples of n^(-3/2) bound the chance of still waiting above and below. The result gives no exact expectation or leading constant. It is a proof proposal with a corrected auxiliary identity and no established novelty.",
+  "The proposed return-time tail estimate implies finite mean from the specified start. Its sharp exponent is interesting, though novelty remains uncertain."
+ ],
+ "47ce7e6c": [
+  "Given any finite tree, let a_i be the number of i-element subsets of its vertices containing no two adjacent vertices. Must a_i² ≥ a_{i−1} a_{i+1} hold at every interior index of this sequence for every such tree?",
+  "The numbers of independent sets at sizes 12, 13 and 14 in one 26-vertex tree are 2979, 51 and 1. Their middle square falls short of the adjacent product. No priority or minimality proof is claimed. Log-concavity is stronger than unimodality.",
+  "Since 51 squared is below 2,979, these counts refute log-concavity. They remain decreasing here. The example’s size could be new."
+ ],
+ "70e98203": [
+  "In any finite family of distinct finite sets with nonempty union, if the union of every pair of members belongs to the family, must some element belong to at least half of the members?",
+  "For a finite family of finite sets closed under union with nonempty union, the draft argues some element belongs to more than 38.2% of the members. It neither reaches 50% nor establishes that the bound is new.",
+  "The proposed frequency exceeds the golden-ratio bound but falls short of half. I cannot tell whether it improves current results."
+ ],
+ "a98f254f": [
+  "For a finite unlabelled tree T take all its proper vertex colorings c by positive integers (neighbors receive different colors) and form X_T = sum_c product_{v in T} x_{c(v)} in commuting variables. Does X_T = X_U as formal series imply that T and U are isomorphic for every pair of finite trees?",
+  "A tree is identified among all trees by its chromatic symmetric function if its nonzero counts of adjacent leaves at nonleaf vertices are each at least two and pairwise differ by at least two. The full claim and priority remain open in this note.",
+  "A separation condition on leaf multiplicities appears sufficient to determine a tree uniquely. This may extend known reconstruction cases."
+ ],
+ "1d6cb2b8": [
+  "For a finite unlabelled tree T take all its proper vertex colorings c by positive integers (neighbors receive different colors) and form X_T = sum_c product_{v in T} x_{c(v)} in commuting variables. Does X_T = X_U as formal series imply that T and U are isomorphic for every pair of finite trees?",
+  "A tree is identified among all trees by its chromatic symmetric function if its nonzero counts of adjacent leaves at nonleaf vertices are each at least two and pairwise differ by at least two. The full claim and priority remain open in this note.",
+  "The invariant distinguishes trees with sufficiently separated nonzero leaf multiplicities. Likely a new special case of a broader conjecture."
+ ],
+ "41a0c7f3": [
+  "A walk starts at 0 with one white ball and no blue balls in an urn. Each step draw uniformly at random, replace the drawn ball and add one extra ball of the opposite color. Move +1 on a white draw and −1 on a blue draw. Is the expected time of the first return to 0 after time 0 finite, counting a nonreturn as infinite?",
+  "For the walk from zero with one white ball initially, the first positive return has finite expectation. Two positive constant multiples of n^(-3/2) bound the chance of still waiting above and below. The result gives no exact expectation or leading constant. It is a proof proposal with a corrected auxiliary identity and no established novelty.",
+  "The proposed return-time bounds give finite mean and an infinite second moment for this initial state. Novelty is unclear."
+ ],
+ "806766b8": [
+  "For integers d≥3 take a finite arrangement of affine hyperplanes in real d-space in general position (any j≤d meet in dimension d−j and no d+1 meet). Its chambers are the connected components of the complement. Two chambers are adjacent if their closures share a facet. For any subset S of at most half the chambers, with |S|=sum_{i=0}^d binom(k,i) for a real k≥d−1, must at least sum_{i=0}^{d−1} binom(k,i) unordered adjacent pairs have exactly one endpoint in S? Here binom(k,i) is the falling factorial divided by i!.",
+  "The claimed boundary lower bound is proved for sets of chambers satisfying a numerical or local condition in general-position arrangements. A weaker general inequality is derived. This does not settle the general conjecture or establish priority.",
+  "Certain chamber subsets meet the conjectured lower bound, with a weaker guarantee for arbitrary subsets. Novelty remains unclear."
+ ],
+ "dccc497f": [
+  "Let n,r be integers at least 3. For independent random variables X_i taking values in {0,…,r}, is the base-2 Shannon entropy of their sum maximized by the following configuration? The first n−1 variables each have probability 1/2 at 0 and r. The last has probability w/2 at each endpoint and (1−w)/(r−1) at each interior integer, where w=1/[1+(r−1)2^(H(B_{n−1})−H(B_n))], B_m~Binomial(m,1/2), and H is Shannon entropy in bits. No identical-distribution requirement.",
+  "For independent variables on {0,…,r}, with n,r at least three, the proposed distributions are strict local maximizers. Global optimality holds with suitable summand symmetry or all but two supported on endpoints. The general conjecture and originality remain open in this note.",
+  "The proposed laws strictly maximize entropy locally, with global guarantees under symmetry or endpoint support restrictions. I cannot establish novelty."
+ ],
+ "f88f8c08": [
+  "Let a_1,…,a_n be any finite list of real numbers whose squares sum to 1. For independent uniformly random signs e_i in {−1,+1}, is the probability that |sum_i a_i e_i| ≤ 1 always at least 1/2?",
+  "The note's self-contained proof that the absolute signed sum is at most one with probability at least one half applies to two regimes of normalized coefficients. The full theorem is already known. This note does not reprove it for every coefficient list.",
+  "Two classes of weighted sign sums satisfy a known general concentration bound. Any novelty likely lies in the proof."
+ ],
+ "a1240b74": [
+  "Does some N exist such that every set of at least N distinct points in the plane with no three collinear, colored with two colors, has four same-color points in strictly convex position whose convex hull contains no other point of the set, of either color?",
+  "The empty convex quadrilateral is forced under the stated geometric separation and orientation hypotheses on three consecutive blocks of at least ten points in a two-colored set, not for every 30-point set. No novelty is established.",
+  "Strong geometric separation hypotheses guarantee a monochromatic empty four-sided polygon. This looks like a new sufficient condition."
+ ],
+ "4ea52b2f": [
+  "A walk starts at 0 with one white ball and no blue balls in an urn. Each step draw uniformly at random, replace the drawn ball and add one extra ball of the opposite color. Move +1 on a white draw and −1 on a blue draw. Is the expected time of the first return to 0 after time 0 finite, counting a nonreturn as infinite?",
+  "For the walk from zero with one white ball initially, the first positive return has finite expectation. Two positive constant multiples of n^(-3/2) bound the chance of still waiting above and below. The result gives no exact expectation or leading constant. It is a proof proposal with a corrected auxiliary identity and no established novelty.",
+  "The expected return time is finite and the probability of still being away decays polynomially. The precise exponent could be new."
+ ],
+ "a89706da": [
+  "Does some N exist such that every set of at least N distinct points in the plane with no three collinear, colored with two colors, has four same-color points in strictly convex position whose convex hull contains no other point of the set, of either color?",
+  "The empty convex quadrilateral is forced under the stated geometric separation and orientation hypotheses on three consecutive blocks of at least ten points in a two-colored set, not for every 30-point set. No novelty is established.",
+  "Special geometric hypotheses appear sufficient for an empty monochromatic four-gon. This restricted guarantee may be new."
+ ],
+ "d5a97f1f": [
+  "Must every set of 33 points in the real plane with no three collinear contain seven of its points that are all vertices of their convex hull? Other points are allowed inside the heptagon.",
+  "Every 33-point counterexample in general position must have the stated obstruction in the radial ordering at each hull vertex. This is a necessary condition. An example with 32 points is given. The 33-point problem and priority are unresolved by this argument.",
+  "A potential 33-point counterexample must satisfy a constraint at every extreme point. This could be a new structural reduction."
+ ],
+ "da3ad8c6": [
+  "Does some N exist such that every set of at least N distinct points in the plane with no three collinear, colored with two colors, has four same-color points in strictly convex position whose convex hull contains no other point of the set, of either color?",
+  "The empty convex quadrilateral is forced under the stated geometric separation and orientation hypotheses on three consecutive blocks of at least ten points in a two-colored set, not for every 30-point set. No novelty is established.",
+  "Three suitably arranged groups of ten or more guarantee an empty monochromatic quadrilateral. The restricted guarantee may already be known."
+ ],
+ "f75a0566": [
+  "Does some N exist such that every set of at least N distinct points in the plane with no three collinear, colored with two colors, has four same-color points in strictly convex position whose convex hull contains no other point of the set, of either color?",
+  "The empty convex quadrilateral is forced under the stated geometric separation and orientation hypotheses on three consecutive blocks of at least ten points in a two-colored set, not for every 30-point set. No novelty is established.",
+  "Three geometrically constrained blocks of ten or more guarantee a monochromatic quadrilateral with empty interior. Novelty remains unclear."
+ ],
+ "838e896e": [
+  "For fixed n≥1 let a_k count permutations p of 1,…,n with exactly k pairs i<j satisfying p_i>p_j and no indices i<j<r<s satisfying p_i<p_r<p_j<p_s. Must a_0,…,a_{n(n−1)/2} be weakly increasing up to some index and then weakly decreasing for every n?",
+  "For each sufficiently large fixed size the counts rise strictly near zero inversions through an explicit range of order n²/(log n)² and do not fall moving inward from the largest inversion count for a specified shorter range. The middle and overall unimodality are unresolved. Originality is unconfirmed.",
+  "Counts vary monotonically in ranges near the extreme inversion numbers. Possibly new partial progress, depending on the ranges."
+ ],
+ "2a51a350": [
+  "For integers d≥3 take a finite arrangement of affine hyperplanes in real d-space in general position (any j≤d meet in dimension d−j and no d+1 meet). Its chambers are the connected components of the complement. Two chambers are adjacent if their closures share a facet. For any subset S of at most half the chambers, with |S|=sum_{i=0}^d binom(k,i) for a real k≥d−1, must at least sum_{i=0}^{d−1} binom(k,i) unordered adjacent pairs have exactly one endpoint in S? Here binom(k,i) is the falling factorial divided by i!.",
+  "The claimed boundary lower bound is proved for sets of chambers satisfying a numerical or local condition in general-position arrangements. A weaker general inequality is derived. This does not settle the general conjecture or establish priority.",
+  "Some arrangements admit an estimate on chamber boundaries. Without the estimate or hypotheses I cannot judge novelty."
+ ],
+ "4cd94b8a": [
+  "Given any finite tree, let a_i be the number of i-element subsets of its vertices containing no two adjacent vertices. Must a_i² ≥ a_{i−1} a_{i+1} hold at every interior index of this sequence for every such tree?",
+  "The numbers of independent sets at sizes 12, 13 and 14 in one 26-vertex tree are 2979, 51 and 1. Their middle square falls short of the adjacent product. No priority or minimality proof is claimed. Log-concavity is stronger than unimodality.",
+  "The three counts violate log-concavity since 2601 is below 2979. Unimodality remains possible. I cannot tell whether this example is new."
+ ],
+ "3eb5688d": [
+  "Two finite families of closed Euclidean disks of arbitrary positive radii in the plane have the property that every disk in one meets every disk in the other. Must there exist at most four points that together meet every disk in at least one entire family?",
+  "For two finite disk families with every red disk meeting every blue disk, a pair with inversive distance at least 5/3 suffices for at most four points meeting all disks in one family. The general case is left open. There is no priority claim.",
+  "Enough separation seems to guarantee four piercing points for one of two disk families. The threshold could be new."
+ ],
+ "afcd56d4": [
+  "A finite word over {0,1,2,3} contains no consecutive block XX for any nonempty word X. Must it be possible to insert a single letter of that alphabet at some position (including before the first or after the last) and retain this property?",
+  "For words on four symbols of length at most 1,028 without consecutive copies of a nonempty block, one can insert one letter in one of the first thirteen existing gaps without creating such a repetition. A finite search with a spacing argument supports this. Longer lengths remain unresolved in general and novelty has not been established.",
+  "A bounded search appears to guarantee an early insertion preserving square avoidance. The numerical range may be new."
+ ],
+ "3fb0ce31": [
+  "Let n,r be integers at least 3. For independent random variables X_i taking values in {0,…,r}, is the base-2 Shannon entropy of their sum maximized by the following configuration? The first n−1 variables each have probability 1/2 at 0 and r. The last has probability w/2 at each endpoint and (1−w)/(r−1) at each interior integer, where w=1/[1+(r−1)2^(H(B_{n−1})−H(B_n))], B_m~Binomial(m,1/2), and H is Shannon entropy in bits. No identical-distribution requirement.",
+  "For independent variables on {0,…,r}, with n,r at least three, the proposed distributions are strict local maximizers. Global optimality holds with suitable summand symmetry or all but two supported on endpoints. The general conjecture and originality remain open in this note.",
+  "An entropy maximizer for addition is asserted locally and in two special cases. The variables and novelty are unclear."
+ ],
+ "b654a592": [
+  "Two finite families of closed Euclidean disks of arbitrary positive radii in the plane have the property that every disk in one meets every disk in the other. Must there exist at most four points that together meet every disk in at least one entire family?",
+  "For two finite disk families with every red disk meeting every blue disk, a pair with inversive distance at least 5/3 suffices for at most four points meeting all disks in one family. The general case is left open. There is no priority claim.",
+  "A sufficiently distant pair seems to guarantee a small transversal for one of two disk collections. Possibly a new partial result."
+ ],
+ "81c8203e": [
+  "Two finite families of closed Euclidean disks of arbitrary positive radii in the plane have the property that every disk in one meets every disk in the other. Must there exist at most four points that together meet every disk in at least one entire family?",
+  "For two finite disk families with every red disk meeting every blue disk, a pair with inversive distance at least 5/3 suffices for at most four points meeting all disks in one family. The general case is left open. There is no priority claim.",
+  "A sufficiently separated pair permits a four-point transversal of one family. The explicit geometric threshold seems potentially new."
+ ],
+ "3cfc215b": [
+  "Does some N exist such that every set of at least N distinct points in the plane with no three collinear, colored with two colors, has four same-color points in strictly convex position whose convex hull contains no other point of the set, of either color?",
+  "The empty convex quadrilateral is forced under the stated geometric separation and orientation hypotheses on three consecutive blocks of at least ten points in a two-colored set, not for every 30-point set. No novelty is established.",
+  "A monochromatic empty convex quadrilateral follows for specially arranged large blocks. The restrictive geometry makes broader significance and novelty uncertain."
+ ],
+ "5da8aa20": [
+  "For integers d≥3 take a finite arrangement of affine hyperplanes in real d-space in general position (any j≤d meet in dimension d−j and no d+1 meet). Its chambers are the connected components of the complement. Two chambers are adjacent if their closures share a facet. For any subset S of at most half the chambers, with |S|=sum_{i=0}^d binom(k,i) for a real k≥d−1, must at least sum_{i=0}^{d−1} binom(k,i) unordered adjacent pairs have exactly one endpoint in S? Here binom(k,i) is the falling factorial divided by i!.",
+  "The claimed boundary lower bound is proved for sets of chambers satisfying a numerical or local condition in general-position arrangements. A weaker general inequality is derived. This does not settle the general conjecture or establish priority.",
+  "There appears to be a sufficient condition for a cut inequality. I cannot tell its scope or novelty."
+ ],
+ "0838f400": [
+  "Let a_1,…,a_n be any finite list of real numbers whose squares sum to 1. For independent uniformly random signs e_i in {−1,+1}, is the probability that |sum_i a_i e_i| ≤ 1 always at least 1/2?",
+  "The note's self-contained proof that the absolute signed sum is at most one with probability at least one half applies to two regimes of normalized coefficients. The full theorem is already known. This note does not reprove it for every coefficient list.",
+  "The proof handles two coefficient classes within a known probability theorem. The argument itself might be new."
+ ],
+ "1f76757a": [
+  "A finite word over {0,1,2,3} contains no consecutive block XX for any nonempty word X. Must it be possible to insert a single letter of that alphabet at some position (including before the first or after the last) and retain this property?",
+  "For words on four symbols of length at most 1,028 without consecutive copies of a nonempty block, one can insert one letter in one of the first thirteen existing gaps without creating such a repetition. A finite search with a spacing argument supports this. Longer lengths remain unresolved in general and novelty has not been established.",
+  "Checking a bounded number of insertion positions apparently guarantees a legal extension within a finite range. The numerical guarantee looks new."
+ ],
+ "c6669183": [
+  "Let a_1,…,a_n be any finite list of real numbers whose squares sum to 1. For independent uniformly random signs e_i in {−1,+1}, is the probability that |sum_i a_i e_i| ≤ 1 always at least 1/2?",
+  "The note's self-contained proof that the absolute signed sum is at most one with probability at least one half applies to two regimes of normalized coefficients. The full theorem is already known. This note does not reprove it for every coefficient list.",
+  "Two special cases of the random sign concentration theorem appear established. The full theorem is known, so proof novelty matters."
+ ],
+ "f9f8c34a": [
+  "Given any finite tree, let a_i be the number of i-element subsets of its vertices containing no two adjacent vertices. Must a_i² ≥ a_{i−1} a_{i+1} hold at every interior index of this sequence for every such tree?",
+  "The numbers of independent sets at sizes 12, 13 and 14 in one 26-vertex tree are 2979, 51 and 1. Their middle square falls short of the adjacent product. No priority or minimality proof is claimed. Log-concavity is stronger than unimodality.",
+  "A small tree violates a log-concavity inequality for counts by independent set size. The example may improve the known size."
+ ],
+ "ac276c17": [
+  "For integers d≥3 take a finite arrangement of affine hyperplanes in real d-space in general position (any j≤d meet in dimension d−j and no d+1 meet). Its chambers are the connected components of the complement. Two chambers are adjacent if their closures share a facet. For any subset S of at most half the chambers, with |S|=sum_{i=0}^d binom(k,i) for a real k≥d−1, must at least sum_{i=0}^{d−1} binom(k,i) unordered adjacent pairs have exactly one endpoint in S? Here binom(k,i) is the falling factorial divided by i!.",
+  "The claimed boundary lower bound is proved for sets of chambers satisfying a numerical or local condition in general-position arrangements. A weaker general inequality is derived. This does not settle the general conjecture or establish priority.",
+  "Some chamber sets achieve the conjectured boundary lower bound, with a weaker guarantee for all. Novelty depends on the omitted conditions."
+ ],
+ "3cd57f3b": [
+  "Must every set of 33 points in the real plane with no three collinear contain seven of its points that are all vertices of their convex hull? Other points are allowed inside the heptagon.",
+  "Every 33-point counterexample in general position must have the stated obstruction in the radial ordering at each hull vertex. This is a necessary condition. An example with 32 points is given. The 33-point problem and priority are unresolved by this argument.",
+  "A radial ordering test at every extreme point constrains possible 33-point counterexamples. Its novelty and power to exclude them remain unclear."
+ ],
+ "d3c680e3": [
+  "For a finite unlabelled tree T take all its proper vertex colorings c by positive integers (neighbors receive different colors) and form X_T = sum_c product_{v in T} x_{c(v)} in commuting variables. Does X_T = X_U as formal series imply that T and U are isomorphic for every pair of finite trees?",
+  "A tree is identified among all trees by its chromatic symmetric function if its nonzero counts of adjacent leaves at nonleaf vertices are each at least two and pairwise differ by at least two. The full claim and priority remain open in this note.",
+  "Separated positive leaf multiplicities of at least two suffice to distinguish a tree among all trees. This looks potentially new."
+ ],
+ "90ccc7a4": [
+  "A finite word over {0,1,2,3} contains no consecutive block XX for any nonempty word X. Must it be possible to insert a single letter of that alphabet at some position (including before the first or after the last) and retain this property?",
+  "For words on four symbols of length at most 1,028 without consecutive copies of a nonempty block, one can insert one letter in one of the first thirteen existing gaps without creating such a repetition. A finite search with a spacing argument supports this. Longer lengths remain unresolved in general and novelty has not been established.",
+  "Search and spacing arguments certify an early safe insertion through length 1,028. Possibly new finite evidence for a broader pattern."
+ ],
+ "f5df26a7": [
+  "Two finite families of closed Euclidean disks of arbitrary positive radii in the plane have the property that every disk in one meets every disk in the other. Must there exist at most four points that together meet every disk in at least one entire family?",
+  "For two finite disk families with every red disk meeting every blue disk, a pair with inversive distance at least 5/3 suffices for at most four points meeting all disks in one family. The general case is left open. There is no priority claim.",
+  "One sufficiently distant pair guarantees a transversal of size at most four for one color class. Novelty of this criterion is unclear."
+ ],
+ "6dc25d97": [
+  "For integer n≥1 keep those permutations of 1,…,2n in which, for every j=1,…,n, all entries between 2j−1 and 2j exceed 2j when 2j−1 comes first, and all entries between them are below 2j−1 when 2j comes first. For a kept permutation p let I(p) consist of the value pairs (a,b) with a>b and a before b. Join two kept permutations if their I sets are strictly nested and no kept permutation has an I set strictly between them. Must this undirected graph always have a path visiting each vertex exactly once?",
+  "A construction gives a Hamilton path for each wiggly permutation flip graph. A cycle and a first discovery are not established.",
+  "Each wiggly permutation flip graph admits a Hamiltonian path. This looks like a new exhaustive generation result."
+ ],
+ "8aafd8e0": [
+  "Does some N exist such that every set of at least N distinct points in the plane with no three collinear, colored with two colors, has four same-color points in strictly convex position whose convex hull contains no other point of the set, of either color?",
+  "The empty convex quadrilateral is forced under the stated geometric separation and orientation hypotheses on three consecutive blocks of at least ten points in a two-colored set, not for every 30-point set. No novelty is established.",
+  "Thirty specially arranged colored points guarantee a monochromatic four-sided hole. This looks like a new special case."
+ ],
+ "8cf4038c": [
+  "Must every set of 33 points in the real plane with no three collinear contain seven of its points that are all vertices of their convex hull? Other points are allowed inside the heptagon.",
+  "Every 33-point counterexample in general position must have the stated obstruction in the radial ordering at each hull vertex. This is a necessary condition. An example with 32 points is given. The 33-point problem and priority are unresolved by this argument.",
+  "Any counterexample at the conjectured threshold must satisfy a local condition around each extreme point. It may be a new structural reduction."
+ ],
+ "da892e17": [
+  "A walk starts at 0 with one white ball and no blue balls in an urn. Each step draw uniformly at random, replace the drawn ball and add one extra ball of the opposite color. Move +1 on a white draw and −1 on a blue draw. Is the expected time of the first return to 0 after time 0 finite, counting a nonreturn as infinite?",
+  "For the walk from zero with one white ball initially, the first positive return has finite expectation. Two positive constant multiples of n^(-3/2) bound the chance of still waiting above and below. The result gives no exact expectation or leading constant. It is a proof proposal with a corrected auxiliary identity and no established novelty.",
+  "The walk appears to have finite expected lifetime and matching power-law tail estimates. The exponent could be new."
+ ],
+ "33ec9ef7": [
+  "Given any finite tree, let a_i be the number of i-element subsets of its vertices containing no two adjacent vertices. Must a_i² ≥ a_{i−1} a_{i+1} hold at every interior index of this sequence for every such tree?",
+  "The numbers of independent sets at sizes 12, 13 and 14 in one 26-vertex tree are 2979, 51 and 1. Their middle square falls short of the adjacent product. No priority or minimality proof is claimed. Log-concavity is stronger than unimodality.",
+  "The tree fails log-concavity since 2601 falls below 2979. This leaves unimodality intact locally. Originality and minimality are unclear."
+ ],
+ "eedb866e": [
+  "Let n,r be integers at least 3. For independent random variables X_i taking values in {0,…,r}, is the base-2 Shannon entropy of their sum maximized by the following configuration? The first n−1 variables each have probability 1/2 at 0 and r. The last has probability w/2 at each endpoint and (1−w)/(r−1) at each interior integer, where w=1/[1+(r−1)2^(H(B_{n−1})−H(B_n))], B_m~Binomial(m,1/2), and H is Shannon entropy in bits. No identical-distribution requirement.",
+  "For independent variables on {0,…,r}, with n,r at least three, the proposed distributions are strict local maximizers. Global optimality holds with suitable summand symmetry or all but two supported on endpoints. The general conjecture and originality remain open in this note.",
+  "An entropy optimum is proved locally and some global inequalities hold under added assumptions. Novelty is hard to assess."
+ ],
+ "dd1bf2d4": [
+  "Let a_1,…,a_n be any finite list of real numbers whose squares sum to 1. For independent uniformly random signs e_i in {−1,+1}, is the probability that |sum_i a_i e_i| ≤ 1 always at least 1/2?",
+  "The note's self-contained proof that the absolute signed sum is at most one with probability at least one half applies to two regimes of normalized coefficients. The full theorem is already known. This note does not reprove it for every coefficient list.",
+  "A self-contained argument recovers two cases of a known probability bound. Any novelty would lie in the proof."
+ ],
+ "617f16e9": [
+  "In any finite family of distinct finite sets with nonempty union, if the union of every pair of members belongs to the family, must some element belong to at least half of the members?",
+  "For a finite family of finite sets closed under union with nonempty union, the draft argues some element belongs to more than 38.2% of the members. It neither reaches 50% nor establishes that the bound is new.",
+  "This appears to advance the best known lower bound in Frankl’s conjecture slightly beyond a familiar barrier. That would be significant."
+ ]
+}

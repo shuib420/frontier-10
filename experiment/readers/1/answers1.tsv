@@ -1,0 +1,13 @@
+372f37cc70	A small tree violates a log-concavity inequality for counts by independent set size. The example may improve the known size.	92	6	1	-
+cfc16595ea	Some arrangements admit an estimate on chamber boundaries. Without the estimate or hypotheses I cannot judge novelty.	45	3	0	-
+08cd649c2a	Thirty specially arranged colored points guarantee a monochromatic four-sided hole. This looks like a new special case.	85	4	0	-
+52306dfe51	A bounded check suggests short square-free words admit an early insertion preserving square-freeness. The tested range may be new.	84	3	0	-
+21deac5e3d	The expected return time is finite and the probability of still being away decays polynomially. The precise exponent could be new.	91	5	1	-
+705ae3530b	An element occurs in more than 0.382 of the sets. This resembles an existing improvement toward Frankl’s conjecture.	90	7	1	Yu’s union-closed families bound
+66c965b8f9	The half-probability bound holds for two classes of weights. The general theorem is known, so novelty may lie in the proof.	96	3	0	Keller and Klein’s proof of Tomaszewski’s conjecture
+1cd714c218	Each wiggly permutation flip graph admits a Hamiltonian path. This looks like a new exhaustive generation result.	91	6	1	-
+2b7b972f98	Four points can hit all disks on one side given a sufficiently separated pair. The cutoff seems potentially new.	84	5	0	-
+4e8899c48c	Trees with sufficiently large and distinct nonzero leaf multiplicities are reconstructible from a coloring invariant. This may extend known cases.	86	6	1	-
+7ab535f157	An entropy optimum is proved locally and some global inequalities hold under added assumptions. Novelty is hard to assess.	63	4	0	-
+d45e24a1b6	A potential 33-point counterexample must satisfy a constraint at every extreme point. This could be a new structural reduction.	81	5	1	-
+ba0c9e189c	The inversion distribution rises weakly toward the middle near both extremes. At least the low-inversion result sounds familiar.	83	5	1	Claesson, Franklín and Linusson on 1324 avoidance

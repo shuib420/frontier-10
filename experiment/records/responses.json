@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-23T16:28:25.919964+00:00",
+  "sha256": {
+    "readers/1/answers1.tsv": "5260f29108aa4f6da7050a34e5ea740f49b54fbf3d70dc3d1b949079b4127989",
+    "readers/1/answers2.tsv": "5d65e56475dfa50ee3733634e2061b4a5e1bb7115d668777733d26920f4ea68e",
+    "readers/2/answers1.tsv": "3caf5a018b4c9595bacfe89243b82ea6764101dfaebb7dd1e93d3fbd19aad97e",
+    "readers/2/answers2.tsv": "d6bb3551ec6f4d2b616336d38a389b4a9ca451918c4789e84871fa4cc2b35713",
+    "readers/3/answers1.tsv": "cc886a63b78ed94856f3ae15fdd5709fa73f7d92ae483182dba5c40832fe6594",
+    "readers/3/answers2.tsv": "6cbe46da8ed8fc6c6b610a13c0f99752d20800d84019ec8ffc7b3795d5016f4d",
+    "readers/4/answers1.tsv": "a9480c290d8bb6318b55775af718fb8e2ff1626e7ba7f4a14477937ac12dc6c7",
+    "readers/4/answers2.tsv": "6a84be846c754584765e8dd5e934a5ee61953fc74aaf5be828006ad1853c435f",
+    "readers/private.json": "9221978ca8342618dbf52d18cc6051372940d758143ff010a57128ef85942243",
+    "readers/score.json": "83c05f34cc46b7d0056bb0c4777c6635be4d9f0072645eea243e34bef55ccd6f"
+  }
+}

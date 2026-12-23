@@ -1,0 +1,418 @@
+{
+  "fbdf2ecb": [
+    "The claimed boundary lower bound is proved for sets of chambers satisfying a numerical or local condition in general-position arrangements. A weaker general inequality is derived. This does not settle the general conjecture or establish priority.",
+    "Some cuts apparently satisfy a conjectured boundary inequality. Neither the sufficient conditions nor novelty are clear."
+  ],
+  "3abfa5a5": [
+    "A construction gives a Hamilton path for each wiggly permutation flip graph. A cycle and a first discovery are not established.",
+    "All objects can be listed without repetition using one flip per transition. This looks like a new general construction."
+  ],
+  "e0a378ea": [
+    "For words on four symbols of length at most 1,028 without consecutive copies of a nonempty block, one can insert one letter in one of the first thirteen existing gaps without creating such a repetition. A finite search with a spacing argument supports this. Longer lengths remain unresolved in general and novelty has not been established.",
+    "Search and spacing arguments support an early repetition-free insertion for four-symbol words through length 1028. The finite guarantee may be new."
+  ],
+  "f7609480": [
+    "For a finite family of finite sets closed under union with nonempty union, the draft argues some element belongs to more than 38.2% of the members. It neither reaches 50% nor establishes that the bound is new.",
+    "A universal frequency bound improves on the familiar golden-ratio threshold by a small amount. Related improvements may already be known."
+  ],
+  "30819864": [
+    "Every 33-point counterexample in general position must have the stated obstruction in the radial ordering at each hull vertex. This is a necessary condition. An example with 32 points is given. The 33-point problem and priority are unresolved by this argument.",
+    "Radial orders restrict every extreme point of a hypothetical 33-point counterexample. The restriction may be new, but existence remains undecided."
+  ],
+  "324e89c3": [
+    "Every 33-point counterexample in general position must have the stated obstruction in the radial ordering at each hull vertex. This is a necessary condition. An example with 32 points is given. The 33-point problem and priority are unresolved by this argument.",
+    "Radial orders constrain every possible 33-point counterexample. The 32-point example leaves the threshold open. The constraint may be new."
+  ],
+  "1bd38b4f": [
+    "For each sufficiently large fixed size the counts rise strictly near zero inversions through an explicit range of order n²/(log n)² and do not fall moving inward from the largest inversion count for a specified shorter range. The middle and overall unimodality are unresolved. Originality is unconfirmed.",
+    "For large sizes, counts increase strictly near the low end and weakly inward near the high end. Novelty of these ranges is unclear."
+  ],
+  "25748e46": [
+    "For independent variables on {0,…,r}, with n,r at least three, the proposed distributions are strict local maximizers. Global optimality holds with suitable summand symmetry or all but two supported on endpoints. The general conjecture and originality remain open in this note.",
+    "A candidate entropy optimizer is locally valid and works globally in two cases. I cannot gauge novelty without the constraints."
+  ],
+  "d1b56e53": [
+    "For words on four symbols of length at most 1,028 without consecutive copies of a nonempty block, one can insert one letter in one of the first thirteen existing gaps without creating such a repetition. A finite search with a spacing argument supports this. Longer lengths remain unresolved in general and novelty has not been established.",
+    "A finite search supports safe insertion near the start through length 1,028. Whether this extends previous results is unclear."
+  ],
+  "f3293687": [
+    "A construction gives a Hamilton path for each wiggly permutation flip graph. A cycle and a first discovery are not established.",
+    "The construction traverses every vertex once by flips for every size. This general path result may be new."
+  ],
+  "e7e43bcf": [
+    "For two finite disk families with every red disk meeting every blue disk, a pair with inversive distance at least 5/3 suffices for at most four points meeting all disks in one family. The general case is left open. There is no priority claim.",
+    "A pair separated by the specified threshold guarantees that four points pierce one color class. This partial result seems potentially new."
+  ],
+  "41f94661": [
+    "For independent variables on {0,…,r}, with n,r at least three, the proposed distributions are strict local maximizers. Global optimality holds with suitable summand symmetry or all but two supported on endpoints. The general conjecture and originality remain open in this note.",
+    "The proposed summand laws strictly maximize sum entropy locally, with global proofs under symmetry or support restrictions. These cases may be new."
+  ],
+  "8d8582b6": [
+    "A construction gives a Hamilton path for each wiggly permutation flip graph. A cycle and a first discovery are not established.",
+    "All wiggly permutations apparently admit a listing without repeats using successive flips. This looks like a new general construction."
+  ],
+  "7050e844": [
+    "For two finite disk families with every red disk meeting every blue disk, a pair with inversive distance at least 5/3 suffices for at most four points meeting all disks in one family. The general case is left open. There is no priority claim.",
+    "One sufficiently distant pair allows four points to cover one color across mutually intersecting red-blue pairs. Potentially new partial bound."
+  ],
+  "ad87b81b": [
+    "A tree is identified among all trees by its chromatic symmetric function if its nonzero counts of adjacent leaves at nonleaf vertices are each at least two and pairwise differ by at least two. The full claim and priority remain open in this note.",
+    "Separated positive leaf multiplicities of at least two imply uniqueness among all trees. This looks useful, though priority is unclear."
+  ],
+  "99cdaaec": [
+    "Every 33-point counterexample in general position must have the stated obstruction in the radial ordering at each hull vertex. This is a necessary condition. An example with 32 points is given. The 33-point problem and priority are unresolved by this argument.",
+    "A hypothetical 33-point counterexample faces a local constraint at each extreme point. Possibly new, but it leaves existence open."
+  ],
+  "6ceba202": [
+    "For each sufficiently large fixed size the counts rise strictly near zero inversions through an explicit range of order n²/(log n)² and do not fall moving inward from the largest inversion count for a specified shorter range. The middle and overall unimodality are unresolved. Originality is unconfirmed.",
+    "Strict growth through order n²/(log n)² appears to extend known low-inversion results. The opposite end has weaker monotonicity."
+  ],
+  "0b74b48d": [
+    "The empty convex quadrilateral is forced under the stated geometric separation and orientation hypotheses on three consecutive blocks of at least ten points in a two-colored set, not for every 30-point set. No novelty is established.",
+    "Three suitably positioned blocks force an empty monochromatic convex quadrilateral. The restrictive geometric assumptions make novelty hard to judge."
+  ],
+  "a05c6e5c": [
+    "The note's self-contained proof that the absolute signed sum is at most one with probability at least one half applies to two regimes of normalized coefficients. The full theorem is already known. This note does not reprove it for every coefficient list.",
+    "Two special cases of the Tomaszewski probability bound appear covered. The general theorem is known, so any novelty may concern proof technique."
+  ],
+  "d86e0104": [
+    "For independent variables on {0,…,r}, with n,r at least three, the proposed distributions are strict local maximizers. Global optimality holds with suitable summand symmetry or all but two supported on endpoints. The general conjecture and originality remain open in this note.",
+    "An entropy optimum appears locally valid and globally valid under restrictions. The variables and novelty are unclear."
+  ],
+  "cf13d5c8": [
+    "For the walk from zero with one white ball initially, the first positive return has finite expectation. Two positive constant multiples of n^(-3/2) bound the chance of still waiting above and below. The result gives no exact expectation or leading constant. It is a proof proposal with a corrected auxiliary identity and no established novelty.",
+    "The proposed first-return tail decays on the scale n^(-3/2), implying finite mean. The two-sided estimate might be new."
+  ],
+  "02246e36": [
+    "The note's self-contained proof that the absolute signed sum is at most one with probability at least one half applies to two regimes of normalized coefficients. The full theorem is already known. This note does not reprove it for every coefficient list.",
+    "The two coefficient cases offer a self-contained route to part of an established theorem. The argument could have expository value."
+  ],
+  "ed88a530": [
+    "For a finite family of finite sets closed under union with nonempty union, the draft argues some element belongs to more than 38.2% of the members. It neither reaches 50% nor establishes that the bound is new.",
+    "An element occurs in more than 0.382 of the sets. This resembles an existing improvement toward Frankl’s conjecture."
+  ],
+  "02a27877": [
+    "A construction gives a Hamilton path for each wiggly permutation flip graph. A cycle and a first discovery are not established.",
+    "A flip graph appears to have a Hamiltonian path for every size. This seems like a new combinatorial generation result."
+  ],
+  "0344aab8": [
+    "For each sufficiently large fixed size the counts rise strictly near zero inversions through an explicit range of order n²/(log n)² and do not fall moving inward from the largest inversion count for a specified shorter range. The middle and overall unimodality are unresolved. Originality is unconfirmed.",
+    "The explicit growing interval of strict increase is promising. The opposite tail has weaker control, leaving unimodality and novelty unresolved."
+  ],
+  "31c174f5": [
+    "The numbers of independent sets at sizes 12, 13 and 14 in one 26-vertex tree are 2979, 51 and 1. Their middle square falls short of the adjacent product. No priority or minimality proof is claimed. Log-concavity is stronger than unimodality.",
+    "A small explicit counterexample disproves a natural shape property of tree independence polynomials. The size may be new."
+  ],
+  "d9a474db": [
+    "For each sufficiently large fixed size the counts rise strictly near zero inversions through an explicit range of order n²/(log n)² and do not fall moving inward from the largest inversion count for a specified shorter range. The middle and overall unimodality are unresolved. Originality is unconfirmed.",
+    "Counts at fixed inversion numbers appear monotone in two extreme ranges. The extent and novelty are unclear."
+  ],
+  "60f2aca0": [
+    "The claimed boundary lower bound is proved for sets of chambers satisfying a numerical or local condition in general-position arrangements. A weaker general inequality is derived. This does not settle the general conjecture or establish priority.",
+    "The stronger boundary estimate holds under extra chamber conditions, with a weaker unconditional bound. I cannot assess novelty without the inequalities."
+  ],
+  "6abd58f8": [
+    "For each sufficiently large fixed size the counts rise strictly near zero inversions through an explicit range of order n²/(log n)² and do not fall moving inward from the largest inversion count for a specified shorter range. The middle and overall unimodality are unresolved. Originality is unconfirmed.",
+    "The inversion distribution appears monotone toward the center from both sides. This would be a striking new shape theorem if global."
+  ],
+  "eb927efd": [
+    "The numbers of independent sets at sizes 12, 13 and 14 in one 26-vertex tree are 2979, 51 and 1. Their middle square falls short of the adjacent product. No priority or minimality proof is claimed. Log-concavity is stronger than unimodality.",
+    "At size 13, squaring 51 gives less than 2,979, disproving log-concavity for this tree. Novelty and minimality remain unclear."
+  ],
+  "8953357f": [
+    "For a finite family of finite sets closed under union with nonempty union, the draft argues some element belongs to more than 38.2% of the members. It neither reaches 50% nor establishes that the bound is new.",
+    "The proposed frequency guarantee exceeds 0.382 but leaves the half-frequency conjecture open. Its improvement over previous work is unclear."
+  ],
+  "eecfb5cd": [
+    "A tree is identified among all trees by its chromatic symmetric function if its nonzero counts of adjacent leaves at nonleaf vertices are each at least two and pairwise differ by at least two. The full claim and priority remain open in this note.",
+    "Separated positive leaf multiplicities of at least two ensure uniqueness among all trees from the coloring invariant. This criterion seems potentially new."
+  ],
+  "927b434b": [
+    "A construction gives a Hamilton path for each wiggly permutation flip graph. A cycle and a first discovery are not established.",
+    "The construction lists every wiggly permutation once via successive flips for each size. A cycle remains unproved. Priority is unclear."
+  ],
+  "61df31ab": [
+    "The note's self-contained proof that the absolute signed sum is at most one with probability at least one half applies to two regimes of normalized coefficients. The full theorem is already known. This note does not reprove it for every coefficient list.",
+    "Two special cases of the known signed-sum theorem receive a self-contained proof. Any originality would concern the method."
+  ],
+  "5efd7176": [
+    "For words on four symbols of length at most 1,028 without consecutive copies of a nonempty block, one can insert one letter in one of the first thirteen existing gaps without creating such a repetition. A finite search with a spacing argument supports this. Longer lengths remain unresolved in general and novelty has not been established.",
+    "A bounded check suggests short square-free words admit an early insertion preserving square-freeness. The tested range may be new."
+  ],
+  "3fdc6102": [
+    "For the walk from zero with one white ball initially, the first positive return has finite expectation. Two positive constant multiples of n^(-3/2) bound the chance of still waiting above and below. The result gives no exact expectation or leading constant. It is a proof proposal with a corrected auxiliary identity and no established novelty.",
+    "The process is positive recurrent with a precise power governing long excursions. The exponent seems potentially new."
+  ],
+  "1d6be17f": [
+    "A tree is identified among all trees by its chromatic symmetric function if its nonzero counts of adjacent leaves at nonleaf vertices are each at least two and pairwise differ by at least two. The full claim and priority remain open in this note.",
+    "The invariant determines trees with sufficiently separated leaf multiplicities. This looks like a plausible new special case of a broader conjecture."
+  ],
+  "3b172023": [
+    "For words on four symbols of length at most 1,028 without consecutive copies of a nonempty block, one can insert one letter in one of the first thirteen existing gaps without creating such a repetition. A finite search with a spacing argument supports this. Longer lengths remain unresolved in general and novelty has not been established.",
+    "A bounded number of insertion positions apparently suffice for extensions through a finite length range. Possibly a new computational bound."
+  ],
+  "808056b3": [
+    "The empty convex quadrilateral is forced under the stated geometric separation and orientation hypotheses on three consecutive blocks of at least ten points in a two-colored set, not for every 30-point set. No novelty is established.",
+    "A structured geometric configuration guarantees four same-colored points enclosing no others. The specific sufficient conditions may be new."
+  ],
+  "685d49de": [
+    "The claimed boundary lower bound is proved for sets of chambers satisfying a numerical or local condition in general-position arrangements. A weaker general inequality is derived. This does not settle the general conjecture or establish priority.",
+    "Some arrangements satisfy a bound on region boundaries. Without the bound or hypotheses I cannot judge novelty."
+  ],
+  "81acc109": [
+    "A construction gives a Hamilton path for each wiggly permutation flip graph. A cycle and a first discovery are not established.",
+    "The construction visits each vertex once by flips for every size. Returning to the start is unresolved here. Novelty is uncertain."
+  ],
+  "a227aa8a": [
+    "Every 33-point counterexample in general position must have the stated obstruction in the radial ordering at each hull vertex. This is a necessary condition. An example with 32 points is given. The 33-point problem and priority are unresolved by this argument.",
+    "Radial order around every hull vertex restricts hypothetical 33-point counterexamples. The condition may be new, and existence remains open here."
+  ],
+  "1e599014": [
+    "Every 33-point counterexample in general position must have the stated obstruction in the radial ordering at each hull vertex. This is a necessary condition. An example with 32 points is given. The 33-point problem and priority are unresolved by this argument.",
+    "A new local necessary condition appears to restrict possible counterexamples at the conjectured planar threshold."
+  ],
+  "a0d73b8d": [
+    "For a finite family of finite sets closed under union with nonempty union, the draft argues some element belongs to more than 38.2% of the members. It neither reaches 50% nor establishes that the bound is new.",
+    "The claimed frequency narrowly improves the familiar golden-ratio bound. I am uncertain whether that improvement is new."
+  ],
+  "35fddfc0": [
+    "For a finite family of finite sets closed under union with nonempty union, the draft argues some element belongs to more than 38.2% of the members. It neither reaches 50% nor establishes that the bound is new.",
+    "The frequency bound exceeds 38.2% but falls short of half. A known result already implies this threshold."
+  ],
+  "fc9c5ec0": [
+    "The numbers of independent sets at sizes 12, 13 and 14 in one 26-vertex tree are 2979, 51 and 1. Their middle square falls short of the adjacent product. No priority or minimality proof is claimed. Log-concavity is stronger than unimodality.",
+    "A small tree disproves a general shape conjecture for the numbers of independent sets by size. Its small order seems noteworthy and possibly new."
+  ],
+  "9b8dcf6a": [
+    "The note's self-contained proof that the absolute signed sum is at most one with probability at least one half applies to two regimes of normalized coefficients. The full theorem is already known. This note does not reprove it for every coefficient list.",
+    "The half-probability bound holds for two classes of weights. The general theorem is known, so novelty may lie in the proof."
+  ],
+  "6bef044b": [
+    "The claimed boundary lower bound is proved for sets of chambers satisfying a numerical or local condition in general-position arrangements. A weaker general inequality is derived. This does not settle the general conjecture or establish priority.",
+    "Two sufficient conditions give the conjectured chamber boundary estimate, with a weaker unrestricted bound. The advance over prior work is unclear."
+  ],
+  "5f1b0d66": [
+    "A construction gives a Hamilton path for each wiggly permutation flip graph. A cycle and a first discovery are not established.",
+    "Every size admits a listing by successive flips, with no guarantee the last connects to the first. Potentially new construction."
+  ],
+  "264dd45e": [
+    "For the walk from zero with one white ball initially, the first positive return has finite expectation. Two positive constant multiples of n^(-3/2) bound the chance of still waiting above and below. The result gives no exact expectation or leading constant. It is a proof proposal with a corrected auxiliary identity and no established novelty.",
+    "The proposed matching return-tail bounds imply finite mean waiting time from the one-white-ball start. The exponent may be new."
+  ],
+  "dd37c30e": [
+    "For independent variables on {0,…,r}, with n,r at least three, the proposed distributions are strict local maximizers. Global optimality holds with suitable summand symmetry or all but two supported on endpoints. The general conjecture and originality remain open in this note.",
+    "Strict local optimality for sum entropy extends to global optimality under symmetry or support restrictions. Potentially substantive, with priority unclear."
+  ],
+  "f6ce7433": [
+    "A tree is identified among all trees by its chromatic symmetric function if its nonzero counts of adjacent leaves at nonleaf vertices are each at least two and pairwise differ by at least two. The full claim and priority remain open in this note.",
+    "Trees with sufficiently large and distinct nonzero leaf multiplicities are reconstructible from a coloring invariant. This may extend known cases."
+  ],
+  "e761b71f": [
+    "For two finite disk families with every red disk meeting every blue disk, a pair with inversive distance at least 5/3 suffices for at most four points meeting all disks in one family. The general case is left open. There is no priority claim.",
+    "Four points can hit all disks on one side given a sufficiently separated pair. The cutoff seems potentially new."
+  ],
+  "f9c7c7da": [
+    "For a finite family of finite sets closed under union with nonempty union, the draft argues some element belongs to more than 38.2% of the members. It neither reaches 50% nor establishes that the bound is new.",
+    "The draft claims a universal frequency above 0.382, short of one half. It could be an important improvement, pending verification and comparison."
+  ],
+  "10b13aca": [
+    "For two finite disk families with every red disk meeting every blue disk, a pair with inversive distance at least 5/3 suffices for at most four points meeting all disks in one family. The general case is left open. There is no priority claim.",
+    "A sufficiently distant pair guarantees four points suffice to hit one entire disk family under cross-intersection. The distance criterion may be new."
+  ],
+  "e41b11b8": [
+    "A tree is identified among all trees by its chromatic symmetric function if its nonzero counts of adjacent leaves at nonleaf vertices are each at least two and pairwise differ by at least two. The full claim and priority remain open in this note.",
+    "Separated, distinct leaf multiplicities of at least two suffice for recognition against all trees. Promising special case with uncertain priority."
+  ],
+  "0d3269ff": [
+    "For words on four symbols of length at most 1,028 without consecutive copies of a nonempty block, one can insert one letter in one of the first thirteen existing gaps without creating such a repetition. A finite search with a spacing argument supports this. Longer lengths remain unresolved in general and novelty has not been established.",
+    "Search and spacing arguments support insertion within thirteen gaps through length 1,028. The finite guarantee may be new."
+  ],
+  "652b888d": [
+    "For each sufficiently large fixed size the counts rise strictly near zero inversions through an explicit range of order n²/(log n)² and do not fall moving inward from the largest inversion count for a specified shorter range. The middle and overall unimodality are unresolved. Originality is unconfirmed.",
+    "Counts increase strictly across a substantial initial range and weakly inward at the opposite end. These quantitative ranges seem potentially new."
+  ],
+  "9be93b92": [
+    "For independent variables on {0,…,r}, with n,r at least three, the proposed distributions are strict local maximizers. Global optimality holds with suitable summand symmetry or all but two supported on endpoints. The general conjecture and originality remain open in this note.",
+    "The proposed laws strictly maximize sum entropy locally and achieve global maxima under symmetry or support restrictions. Novelty is unclear."
+  ],
+  "2897fd81": [
+    "For each sufficiently large fixed size the counts rise strictly near zero inversions through an explicit range of order n²/(log n)² and do not fall moving inward from the largest inversion count for a specified shorter range. The middle and overall unimodality are unresolved. Originality is unconfirmed.",
+    "The inversion distribution rises weakly toward the middle near both extremes. At least the low-inversion result sounds familiar."
+  ],
+  "b7e14c1e": [
+    "For the walk from zero with one white ball initially, the first positive return has finite expectation. Two positive constant multiples of n^(-3/2) bound the chance of still waiting above and below. The result gives no exact expectation or leading constant. It is a proof proposal with a corrected auxiliary identity and no established novelty.",
+    "The stopping time has finite expectation and a sharp polynomial tail exponent. A potentially new quantitative result for this process."
+  ],
+  "2e697717": [
+    "The numbers of independent sets at sizes 12, 13 and 14 in one 26-vertex tree are 2979, 51 and 1. Their middle square falls short of the adjacent product. No priority or minimality proof is claimed. Log-concavity is stronger than unimodality.",
+    "A small tree violates log-concavity of independent set counts by size. That small a witness seems potentially new."
+  ],
+  "f80538c7": [
+    "For the walk from zero with one white ball initially, the first positive return has finite expectation. Two positive constant multiples of n^(-3/2) bound the chance of still waiting above and below. The result gives no exact expectation or leading constant. It is a proof proposal with a corrected auxiliary identity and no established novelty.",
+    "The proposed return-time tail estimate implies finite mean from the specified start. Its sharp exponent is interesting, though novelty remains uncertain."
+  ],
+  "47ce7e6c": [
+    "The numbers of independent sets at sizes 12, 13 and 14 in one 26-vertex tree are 2979, 51 and 1. Their middle square falls short of the adjacent product. No priority or minimality proof is claimed. Log-concavity is stronger than unimodality.",
+    "Since 51 squared is below 2,979, these counts refute log-concavity. They remain decreasing here. The example’s size could be new."
+  ],
+  "70e98203": [
+    "For a finite family of finite sets closed under union with nonempty union, the draft argues some element belongs to more than 38.2% of the members. It neither reaches 50% nor establishes that the bound is new.",
+    "The proposed frequency exceeds the golden-ratio bound but falls short of half. I cannot tell whether it improves current results."
+  ],
+  "a98f254f": [
+    "A tree is identified among all trees by its chromatic symmetric function if its nonzero counts of adjacent leaves at nonleaf vertices are each at least two and pairwise differ by at least two. The full claim and priority remain open in this note.",
+    "A separation condition on leaf multiplicities appears sufficient to determine a tree uniquely. This may extend known reconstruction cases."
+  ],
+  "1d6cb2b8": [
+    "A tree is identified among all trees by its chromatic symmetric function if its nonzero counts of adjacent leaves at nonleaf vertices are each at least two and pairwise differ by at least two. The full claim and priority remain open in this note.",
+    "The invariant distinguishes trees with sufficiently separated nonzero leaf multiplicities. Likely a new special case of a broader conjecture."
+  ],
+  "41a0c7f3": [
+    "For the walk from zero with one white ball initially, the first positive return has finite expectation. Two positive constant multiples of n^(-3/2) bound the chance of still waiting above and below. The result gives no exact expectation or leading constant. It is a proof proposal with a corrected auxiliary identity and no established novelty.",
+    "The proposed return-time bounds give finite mean and an infinite second moment for this initial state. Novelty is unclear."
+  ],
+  "806766b8": [
+    "The claimed boundary lower bound is proved for sets of chambers satisfying a numerical or local condition in general-position arrangements. A weaker general inequality is derived. This does not settle the general conjecture or establish priority.",
+    "Certain chamber subsets meet the conjectured lower bound, with a weaker guarantee for arbitrary subsets. Novelty remains unclear."
+  ],
+  "dccc497f": [
+    "For independent variables on {0,…,r}, with n,r at least three, the proposed distributions are strict local maximizers. Global optimality holds with suitable summand symmetry or all but two supported on endpoints. The general conjecture and originality remain open in this note.",
+    "The proposed laws strictly maximize entropy locally, with global guarantees under symmetry or endpoint support restrictions. I cannot establish novelty."
+  ],
+  "f88f8c08": [
+    "The note's self-contained proof that the absolute signed sum is at most one with probability at least one half applies to two regimes of normalized coefficients. The full theorem is already known. This note does not reprove it for every coefficient list.",
+    "Two classes of weighted sign sums satisfy a known general concentration bound. Any novelty likely lies in the proof."
+  ],
+  "a1240b74": [
+    "The empty convex quadrilateral is forced under the stated geometric separation and orientation hypotheses on three consecutive blocks of at least ten points in a two-colored set, not for every 30-point set. No novelty is established.",
+    "Strong geometric separation hypotheses guarantee a monochromatic empty four-sided polygon. This looks like a new sufficient condition."
+  ],
+  "4ea52b2f": [
+    "For the walk from zero with one white ball initially, the first positive return has finite expectation. Two positive constant multiples of n^(-3/2) bound the chance of still waiting above and below. The result gives no exact expectation or leading constant. It is a proof proposal with a corrected auxiliary identity and no established novelty.",
+    "The expected return time is finite and the probability of still being away decays polynomially. The precise exponent could be new."
+  ],
+  "a89706da": [
+    "The empty convex quadrilateral is forced under the stated geometric separation and orientation hypotheses on three consecutive blocks of at least ten points in a two-colored set, not for every 30-point set. No novelty is established.",
+    "Special geometric hypotheses appear sufficient for an empty monochromatic four-gon. This restricted guarantee may be new."
+  ],
+  "d5a97f1f": [
+    "Every 33-point counterexample in general position must have the stated obstruction in the radial ordering at each hull vertex. This is a necessary condition. An example with 32 points is given. The 33-point problem and priority are unresolved by this argument.",
+    "A potential 33-point counterexample must satisfy a constraint at every extreme point. This could be a new structural reduction."
+  ],
+  "da3ad8c6": [
+    "The empty convex quadrilateral is forced under the stated geometric separation and orientation hypotheses on three consecutive blocks of at least ten points in a two-colored set, not for every 30-point set. No novelty is established.",
+    "Three suitably arranged groups of ten or more guarantee an empty monochromatic quadrilateral. The restricted guarantee may already be known."
+  ],
+  "f75a0566": [
+    "The empty convex quadrilateral is forced under the stated geometric separation and orientation hypotheses on three consecutive blocks of at least ten points in a two-colored set, not for every 30-point set. No novelty is established.",
+    "Three geometrically constrained blocks of ten or more guarantee a monochromatic quadrilateral with empty interior. Novelty remains unclear."
+  ],
+  "838e896e": [
+    "For each sufficiently large fixed size the counts rise strictly near zero inversions through an explicit range of order n²/(log n)² and do not fall moving inward from the largest inversion count for a specified shorter range. The middle and overall unimodality are unresolved. Originality is unconfirmed.",
+    "Counts vary monotonically in ranges near the extreme inversion numbers. Possibly new partial progress, depending on the ranges."
+  ],
+  "2a51a350": [
+    "The claimed boundary lower bound is proved for sets of chambers satisfying a numerical or local condition in general-position arrangements. A weaker general inequality is derived. This does not settle the general conjecture or establish priority.",
+    "Some arrangements admit an estimate on chamber boundaries. Without the estimate or hypotheses I cannot judge novelty."
+  ],
+  "4cd94b8a": [
+    "The numbers of independent sets at sizes 12, 13 and 14 in one 26-vertex tree are 2979, 51 and 1. Their middle square falls short of the adjacent product. No priority or minimality proof is claimed. Log-concavity is stronger than unimodality.",
+    "The three counts violate log-concavity since 2601 is below 2979. Unimodality remains possible. I cannot tell whether this example is new."
+  ],
+  "3eb5688d": [
+    "For two finite disk families with every red disk meeting every blue disk, a pair with inversive distance at least 5/3 suffices for at most four points meeting all disks in one family. The general case is left open. There is no priority claim.",
+    "Enough separation seems to guarantee four piercing points for one of two disk families. The threshold could be new."
+  ],
+  "afcd56d4": [
+    "For words on four symbols of length at most 1,028 without consecutive copies of a nonempty block, one can insert one letter in one of the first thirteen existing gaps without creating such a repetition. A finite search with a spacing argument supports this. Longer lengths remain unresolved in general and novelty has not been established.",
+    "A bounded search appears to guarantee an early insertion preserving square avoidance. The numerical range may be new."
+  ],
+  "3fb0ce31": [
+    "For independent variables on {0,…,r}, with n,r at least three, the proposed distributions are strict local maximizers. Global optimality holds with suitable summand symmetry or all but two supported on endpoints. The general conjecture and originality remain open in this note.",
+    "An entropy maximizer for addition is asserted locally and in two special cases. The variables and novelty are unclear."
+  ],
+  "b654a592": [
+    "For two finite disk families with every red disk meeting every blue disk, a pair with inversive distance at least 5/3 suffices for at most four points meeting all disks in one family. The general case is left open. There is no priority claim.",
+    "A sufficiently distant pair seems to guarantee a small transversal for one of two disk collections. Possibly a new partial result."
+  ],
+  "81c8203e": [
+    "For two finite disk families with every red disk meeting every blue disk, a pair with inversive distance at least 5/3 suffices for at most four points meeting all disks in one family. The general case is left open. There is no priority claim.",
+    "A sufficiently separated pair permits a four-point transversal of one family. The explicit geometric threshold seems potentially new."
+  ],
+  "3cfc215b": [
+    "The empty convex quadrilateral is forced under the stated geometric separation and orientation hypotheses on three consecutive blocks of at least ten points in a two-colored set, not for every 30-point set. No novelty is established.",
+    "A monochromatic empty convex quadrilateral follows for specially arranged large blocks. The restrictive geometry makes broader significance and novelty uncertain."
+  ],
+  "5da8aa20": [
+    "The claimed boundary lower bound is proved for sets of chambers satisfying a numerical or local condition in general-position arrangements. A weaker general inequality is derived. This does not settle the general conjecture or establish priority.",
+    "There appears to be a sufficient condition for a cut inequality. I cannot tell its scope or novelty."
+  ],
+  "0838f400": [
+    "The note's self-contained proof that the absolute signed sum is at most one with probability at least one half applies to two regimes of normalized coefficients. The full theorem is already known. This note does not reprove it for every coefficient list.",
+    "The proof handles two coefficient classes within a known probability theorem. The argument itself might be new."
+  ],
+  "1f76757a": [
+    "For words on four symbols of length at most 1,028 without consecutive copies of a nonempty block, one can insert one letter in one of the first thirteen existing gaps without creating such a repetition. A finite search with a spacing argument supports this. Longer lengths remain unresolved in general and novelty has not been established.",
+    "Checking a bounded number of insertion positions apparently guarantees a legal extension within a finite range. The numerical guarantee looks new."
+  ],
+  "c6669183": [
+    "The note's self-contained proof that the absolute signed sum is at most one with probability at least one half applies to two regimes of normalized coefficients. The full theorem is already known. This note does not reprove it for every coefficient list.",
+    "Two special cases of the random sign concentration theorem appear established. The full theorem is known, so proof novelty matters."
+  ],
+  "f9f8c34a": [
+    "The numbers of independent sets at sizes 12, 13 and 14 in one 26-vertex tree are 2979, 51 and 1. Their middle square falls short of the adjacent product. No priority or minimality proof is claimed. Log-concavity is stronger than unimodality.",
+    "A small tree violates a log-concavity inequality for counts by independent set size. The example may improve the known size."
+  ],
+  "ac276c17": [
+    "The claimed boundary lower bound is proved for sets of chambers satisfying a numerical or local condition in general-position arrangements. A weaker general inequality is derived. This does not settle the general conjecture or establish priority.",
+    "Some chamber sets achieve the conjectured boundary lower bound, with a weaker guarantee for all. Novelty depends on the omitted conditions."
+  ],
+  "3cd57f3b": [
+    "Every 33-point counterexample in general position must have the stated obstruction in the radial ordering at each hull vertex. This is a necessary condition. An example with 32 points is given. The 33-point problem and priority are unresolved by this argument.",
+    "A radial ordering test at every extreme point constrains possible 33-point counterexamples. Its novelty and power to exclude them remain unclear."
+  ],
+  "d3c680e3": [
+    "A tree is identified among all trees by its chromatic symmetric function if its nonzero counts of adjacent leaves at nonleaf vertices are each at least two and pairwise differ by at least two. The full claim and priority remain open in this note.",
+    "Separated positive leaf multiplicities of at least two suffice to distinguish a tree among all trees. This looks potentially new."
+  ],
+  "90ccc7a4": [
+    "For words on four symbols of length at most 1,028 without consecutive copies of a nonempty block, one can insert one letter in one of the first thirteen existing gaps without creating such a repetition. A finite search with a spacing argument supports this. Longer lengths remain unresolved in general and novelty has not been established.",
+    "Search and spacing arguments certify an early safe insertion through length 1,028. Possibly new finite evidence for a broader pattern."
+  ],
+  "f5df26a7": [
+    "For two finite disk families with every red disk meeting every blue disk, a pair with inversive distance at least 5/3 suffices for at most four points meeting all disks in one family. The general case is left open. There is no priority claim.",
+    "One sufficiently distant pair guarantees a transversal of size at most four for one color class. Novelty of this criterion is unclear."
+  ],
+  "6dc25d97": [
+    "A construction gives a Hamilton path for each wiggly permutation flip graph. A cycle and a first discovery are not established.",
+    "Each wiggly permutation flip graph admits a Hamiltonian path. This looks like a new exhaustive generation result."
+  ],
+  "8aafd8e0": [
+    "The empty convex quadrilateral is forced under the stated geometric separation and orientation hypotheses on three consecutive blocks of at least ten points in a two-colored set, not for every 30-point set. No novelty is established.",
+    "Thirty specially arranged colored points guarantee a monochromatic four-sided hole. This looks like a new special case."
+  ],
+  "8cf4038c": [
+    "Every 33-point counterexample in general position must have the stated obstruction in the radial ordering at each hull vertex. This is a necessary condition. An example with 32 points is given. The 33-point problem and priority are unresolved by this argument.",
+    "Any counterexample at the conjectured threshold must satisfy a local condition around each extreme point. It may be a new structural reduction."
+  ],
+  "da892e17": [
+    "For the walk from zero with one white ball initially, the first positive return has finite expectation. Two positive constant multiples of n^(-3/2) bound the chance of still waiting above and below. The result gives no exact expectation or leading constant. It is a proof proposal with a corrected auxiliary identity and no established novelty.",
+    "The walk appears to have finite expected lifetime and matching power-law tail estimates. The exponent could be new."
+  ],
+  "33ec9ef7": [
+    "The numbers of independent sets at sizes 12, 13 and 14 in one 26-vertex tree are 2979, 51 and 1. Their middle square falls short of the adjacent product. No priority or minimality proof is claimed. Log-concavity is stronger than unimodality.",
+    "The tree fails log-concavity since 2601 falls below 2979. This leaves unimodality intact locally. Originality and minimality are unclear."
+  ],
+  "eedb866e": [
+    "For independent variables on {0,…,r}, with n,r at least three, the proposed distributions are strict local maximizers. Global optimality holds with suitable summand symmetry or all but two supported on endpoints. The general conjecture and originality remain open in this note.",
+    "An entropy optimum is proved locally and some global inequalities hold under added assumptions. Novelty is hard to assess."
+  ],
+  "dd1bf2d4": [
+    "The note's self-contained proof that the absolute signed sum is at most one with probability at least one half applies to two regimes of normalized coefficients. The full theorem is already known. This note does not reprove it for every coefficient list.",
+    "A self-contained argument recovers two cases of a known probability bound. Any novelty would lie in the proof."
+  ],
+  "617f16e9": [
+    "For a finite family of finite sets closed under union with nonempty union, the draft argues some element belongs to more than 38.2% of the members. It neither reaches 50% nor establishes that the bound is new.",
+    "This appears to advance the best known lower bound in Frankl’s conjecture slightly beyond a familiar barrier. That would be significant."
+  ]
+}

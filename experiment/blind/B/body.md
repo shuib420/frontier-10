@@ -1,0 +1,38 @@
+**Partial result.** Choose coordinates with distinct horizontal coordinates and order the points from left to right. A sufficient condition for the requested quadrilateral, independent of the coloring, is that some consecutive interval consists of three successive blocks of at least ten points each with these properties.
+
+1. For each ordered pair of different blocks \(U,V\), either every point of \(V\) lies strictly above every line through two points of \(U\), or every point lies strictly below every such line. Call this side \(s(U,V)\), respectively \(+\) or \(-\). The signs can depend on the ordered pair.
+2. All triples taking one point from each block, in block order, have the same orientation.
+
+Here and below, above and below are measured at the horizontal coordinate of the point being tested. The conditions concern the uncolored set. Block sizes may be arbitrarily unequal.
+
+**Why two blocks can be used in isolation.** No point outside the interval can enter any of its convex hulls, by horizontal projection. For a chosen pair of blocks, the third block is outside their joint hull if it is first or last. If it is the middle block, fix a middle point \(b\). The signed double area \([a,b,c]=\det(b-a,c-a)\) has one strict sign for first-block points \(a\) and last-block points \(c\). By separate affinity this remains true when both endpoints range over their respective convex hulls. Every point of the joint hull lies on some segment between those hulls, so it cannot be \(b\).
+
+Within one block \(U\), call a pair upper visible if every intervening point of \(U\) is strictly below its line. Lower visibility reverses the inequality. Consecutive points have both visibilities. Let \(E_+(U),E_-(U)\) be the sets of colors of monochromatic pairs with the respective visibilities.
+
+For a pair of blocks \(U,V\), choose a pair in each, visible on the side facing the other block. These four points form an empty convex quadrilateral. Indeed each chosen pair is a supporting edge since the other block lies strictly on one side of its line. For emptiness, intervening points of a block lie on the exterior side of its chosen edge. Any remaining point \(p\) of that block lies outside the range of its two chosen points. If \(p\) were in the joint hull of the two pairs, it would be on a segment from a point \(u\) of its chosen edge to a point \(v\) of the other chosen edge. But \([p,u,v]\) has a constant strict sign as \(u,v\) range over these edges, by condition 1, horizontal order and separate affinity. This rules out membership directly.
+
+The same reasoning gives a second way to make a hole. Suppose the other block is above, and \(a,b,c\) in horizontal order in \(U\) satisfy \([a,b,c]>0\), with \(ab,bc\) both upper visible. Then any point \(v\) of the other block completes an empty convex quadrilateral. Indeed \(ab,bc\) are supporting edges with the remaining points above, and \(v\) lies above \(ac\) while \(b\) lies below it. These facts give four vertices. Intervening points are excluded by visibility and points outside the triple's horizontal range in \(U\) by the same determinant argument with \(u\) ranging over the triangle. A different point \(w\) in the other block cannot belong to this hull since \(vw\) has the whole triangle strictly on one side. Reflection gives the lower version with negative orientation.
+
+**Color constraints.** Assume there is no desired hole. Each block contains both colors. Indeed, in a monochromatic block choose four points in convex position minimizing area. To see existence, a hull with four vertices suffices. For a triangular hull, take two interior points. Their line has two hull vertices on the same side. These two vertices and the two interior points have two disjoint supporting edges and so are in convex position. If a minimizing quadrilateral contained a point, that point lies outside one of the two triangles given by a diagonal. With that triangle it forms a smaller convex quadrilateral, as its three original vertices remain extreme. This proves the claim.
+
+Both visibility sets of each block are nonempty. Otherwise colors alternate, since adjacent pairs have both visibilities. If upper visibility is absent, every consecutive triple has its middle point above its chord, so the block is a strictly concave chain. Four points of the same color are then empty, since every block point is extreme and the interval of the block is consecutive. The lower case follows by reflection.
+
+Thus for any two blocks,
+\[
+ E_{s(U,V)}(U)\cap E_{s(V,U)}(V)=\varnothing
+\]
+by the two-pair construction. These sets are nonempty, so both are singletons of different colors.
+
+Suppose a block receives different singleton colors from its two comparisons. Its two sides must then both be used. Rename the colors so upper visibility has only red and lower visibility only blue. No adjacent points have the same color. In this alternating order, every blue point between consecutive reds lies below their chord and every red point between consecutive blues lies above theirs. Every triple of consecutive reds in the red subsequence must have negative orientation: otherwise its two upper visible links and a red point of the block above would give a hole. Likewise every triple of consecutive blues has positive orientation, using the block below.
+
+The piecewise linear function through the blues in order is therefore convex. At least four reds lie strictly between the first and last blues by alternation and the size ten bound. Choose four such reds. They form a strictly concave chain. The chord of the first and fourth is strictly above the blue function throughout its span, since both endpoints are strictly above it and the function is convex. Hence the red quadrilateral excludes every blue. Other reds are extreme in the red chain, and other blocks are excluded by horizontal order. This contradiction proves that each block uses just one singleton color in its two comparisons.
+
+Every pair of blocks would now have different assigned colors, impossible for three blocks and two colors. This proves the sufficient condition.
+
+**Example.** For \(i=0,1,2\) and \(t=0,\ldots,9\) take
+\[
+ (1000i+t,\ 1000000i^2+(-1)^t(100+t^2)).
+\]
+The blocks have ten points, with alternating vertical offsets so they need not be convex chains. Color a point red for even \(i+t\) and blue otherwise. The accompanying integer check verifies general position and both hypotheses. It finds the red witness at \(i=0\) and \(t=0,2,4,6\). Its four points are on the strictly convex upper branch and all intervening blue points lie below the hull. This computation checks one instance only and cannot prove the general statement.
+
+**Boundary and gap.** For nine points the alternating order beginning and ending in red has only three reds strictly bracketed by blues, so that particular counting step needs its size hypothesis. More importantly, the block conditions need not hold along a prescribed horizontal order. Take points \((t,(-1)^t t^2)\) at consecutive positive integers. Any first block of size ten contains two points on the positive branch. Their secant at every later abscissa is positive and strictly below the positive branch by strict convexity. The second block thus has points on both sides of this secant. For any finite length, sufficiently small perturbations preserve all these strict comparisons and horizontal order, and can enforce general position by moving points successively off the finitely many lines through earlier pairs. Thus condition 1 can fail throughout this order. No argument here forces suitable blocks in some direction or handles all configurations without them. The existence of a universal bound remains unresolved by this result.

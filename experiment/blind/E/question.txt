@@ -1,0 +1,1 @@
+In any finite family of distinct finite sets with nonempty union, if the union of every pair of members belongs to the family, must some element belong to at least half of the members?

@@ -1,0 +1,11 @@
+{
+  "file": "supplement/finite.py",
+  "code": 0,
+  "stdout": "First moment and excursion identities agree exactly for n=1..66.\n2 survival 0.5 truncated mean 2.0\n4 survival 0.3333333333333333 truncated mean 3.0\n8 survival 0.19226190476190477 truncated mean 4.158333333333333\n16 survival 0.09709080661203263 truncated mean 5.34072081901509\n32 survival 0.04414423750479775 truncated mean 6.430198688678915\n64 survival 0.018594301416186492 truncated mean 7.360780282244732\n",
+  "stderr": "",
+  "time": 0.38528574999999987,
+  "utc": "2026-12-23T16:03:44.997827+00:00",
+  "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "system": "macOS-26.7.1-arm64-arm-64bit",
+  "command": "python3 -I -S check.py"
+}

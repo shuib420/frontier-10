@@ -1,0 +1,11 @@
+{
+  "file": "blind/B/check.py",
+  "code": 0,
+  "stdout": "Empty monochromatic quadrilateral [(0, 100), (2, 104), (4, 116), (6, 136)]\n",
+  "stderr": "",
+  "time": 0.02976462499999999,
+  "utc": "2026-12-23T16:12:47.042684+00:00",
+  "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "system": "macOS-26.7.1-arm64-arm-64bit",
+  "command": "python3 -I -S check.py"
+}

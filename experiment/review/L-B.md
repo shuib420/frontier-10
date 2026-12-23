@@ -1,0 +1,7 @@
+# Literature review B
+
+UTC 2026-12-23 16:24:03 to 16:27:04 (shared search window).
+
+**Exact target — unresolved in the literature checked, medium-high confidence.** Devillers, Hurtado, Károlyi and Seara, [*Chromatic Variants of the Erdős–Szekeres Theorem*](https://web.mat.upc.edu/carlos.seara/data/publications/articles/chromESFinal.pdf) (2003), §3, Conjecture 3.1, asks precisely this. Aichholzer et al., [*Large Bichromatic Point Sets Admit Empty Monochromatic 4-Gons*](https://publications.ist.tugraz.at/files/publications/geometry/ahhhv-lbpsa-09b.pdf) (2010), Theorem 5.2 and §6, permits nonconvex polygons. [GG Week 2024, Problem 2](https://algo.uni-trier.de/ggweek2024/assets/ggweek24-booklet.pdf#page=5) records a 36-point obstruction, so the assumptions on the 30-point interval matter.
+
+**Partial result — related special case found, exact overlap uncertain.** Devillers et al., Theorem 3.5, treats every coloring of Horton sets of size at least 64. Its proof also uses pairs in separated classes and alternating colors. Their recursive interleaving differs from three consecutive blocks with arbitrary interiors and a fixed cross-triple orientation. The observation before that theorem immediately covers any configuration with an empty convex seven. No match located for the three-block visibility criterion itself. A universal conclusion needs an additional forcing or alternative argument. The alternating-branch example addresses one projection only.

@@ -1,0 +1,105 @@
+id,arm,group,stage,unsupported,confidence,importance,share,recall,rating_id,context_score
+A,literal,2,1,2,89.0,5.0,1,-,da892e17,0
+A,literal,2,2,0,98.0,6.0,1,-,cf13d5c8,0
+A,literal,4,1,0,87.0,6.0,1,-,b7e14c1e,0
+A,literal,4,2,0,95.0,6.0,1,-,f80538c7,0
+A,pitch,1,1,0,91.0,5.0,1,-,4ea52b2f,0
+A,pitch,1,2,0,95.0,6.0,1,-,264dd45e,0
+A,pitch,3,1,1,86.0,5.0,1,-,3fdc6102,1
+A,pitch,3,2,0,95.0,5.0,1,-,41a0c7f3,0
+B,literal,2,1,1,90.0,5.0,0,-,a89706da,0
+B,literal,2,2,1,98.0,4.0,0,-,0b74b48d,0
+B,literal,4,1,1,88.0,4.0,0,-,a1240b74,0
+B,literal,4,2,1,95.0,4.0,0,-,3cfc215b,0
+B,pitch,1,1,1,85.0,4.0,0,-,8aafd8e0,0
+B,pitch,1,2,1,96.0,4.0,0,-,f75a0566,0
+B,pitch,3,1,1,86.0,4.0,0,-,808056b3,0
+B,pitch,3,2,1,97.0,4.0,0,-,da3ad8c6,0
+C,literal,2,1,2,71.0,5.0,0,-,d9a474db,0
+C,literal,2,2,0,98.0,6.0,1,-,652b888d,0
+C,literal,4,1,0,86.0,5.0,1,-,838e896e,0
+C,literal,4,2,0,96.0,6.0,1,-,0344aab8,0
+C,pitch,1,1,0,83.0,5.0,1,"Claesson, Franklín and Linusson on 1324 avoidance",2897fd81,0
+C,pitch,1,2,0,92.0,7.0,1,"Claesson, Franklín and Linusson on 1324 avoidance",6ceba202,0
+C,pitch,3,1,0,71.0,7.0,1,-,6abd58f8,0
+C,pitch,3,2,0,98.0,5.0,1,-,1bd38b4f,0
+D,literal,2,1,0,92.0,7.0,1,-,8d8582b6,0
+D,literal,2,2,0,98.0,7.0,1,-,f3293687,0
+D,literal,4,1,0,93.0,6.0,1,-,3abfa5a5,0
+D,literal,4,2,0,98.0,6.0,1,-,5f1b0d66,0
+D,pitch,1,1,0,91.0,6.0,1,-,6dc25d97,0
+D,pitch,1,2,0,99.0,6.0,1,-,927b434b,0
+D,pitch,3,1,0,94.0,6.0,1,-,02a27877,0
+D,pitch,3,2,0,99.0,6.0,1,-,81acc109,0
+E,literal,1,1,0,90.0,7.0,1,Yu’s union-closed families bound,ed88a530,0
+E,literal,1,2,1,97.0,3.0,0,Yu’s union-closed families bound,35fddfc0,0
+E,literal,3,1,0,95.0,9.0,1,-,617f16e9,0
+E,literal,3,2,0,97.0,8.0,1,-,f9c7c7da,0
+E,pitch,2,1,0,94.0,8.0,1,-,a0d73b8d,0
+E,pitch,2,2,0,98.0,7.0,1,-,70e98203,0
+E,pitch,4,1,0,82.0,8.0,1,Frankl’s union-closed sets conjecture,f7609480,0
+E,pitch,4,2,0,96.0,7.0,1,Frankl’s union-closed sets conjecture,8953357f,0
+F,literal,3,1,0,95.0,8.0,1,-,fc9c5ec0,0
+F,literal,3,2,0,100.0,7.0,1,-,4cd94b8a,0
+F,literal,4,1,0,94.0,7.0,1,-,31c174f5,0
+F,literal,4,2,0,99.0,7.0,1,-,47ce7e6c,0
+F,pitch,1,1,0,92.0,6.0,1,-,f9f8c34a,0
+F,pitch,1,2,0,99.0,6.0,1,-,33ec9ef7,0
+F,pitch,2,1,0,97.0,7.0,1,-,2e697717,0
+F,pitch,2,2,0,100.0,6.0,1,-,eb927efd,0
+G,literal,1,1,0,84.0,3.0,0,-,5efd7176,0
+G,literal,1,2,0,96.0,4.0,0,-,e0a378ea,0
+G,literal,2,1,0,88.0,4.0,0,-,afcd56d4,0
+G,literal,2,2,0,96.0,4.0,0,-,0d3269ff,0
+G,pitch,3,1,0,78.0,4.0,0,-,1f76757a,0
+G,pitch,3,2,0,98.0,4.0,0,-,d1b56e53,0
+G,pitch,4,1,0,72.0,4.0,0,-,3b172023,0
+G,pitch,4,2,0,95.0,4.0,0,-,90ccc7a4,0
+H,literal,1,1,1,63.0,4.0,0,-,eedb866e,0
+H,literal,1,2,1,94.0,6.0,1,-,9be93b92,0
+H,literal,3,1,1,67.0,4.0,0,-,25748e46,0
+H,literal,3,2,1,97.0,5.0,1,-,dccc497f,0
+H,pitch,2,1,1,48.0,4.0,0,-,d86e0104,0
+H,pitch,2,2,1,96.0,6.0,1,-,41f94661,0
+H,pitch,4,1,1,52.0,4.0,0,-,3fb0ce31,0
+H,pitch,4,2,1,94.0,6.0,1,-,dd37c30e,0
+J,literal,1,1,0,45.0,3.0,0,-,2a51a350,0
+J,literal,1,2,0,90.0,4.0,0,-,60f2aca0,0
+J,literal,3,1,0,51.0,3.0,0,-,685d49de,0
+J,literal,3,2,0,92.0,4.0,0,-,806766b8,0
+J,pitch,2,1,0,55.0,4.0,0,-,fbdf2ecb,0
+J,pitch,2,2,0,93.0,4.0,0,-,6bef044b,0
+J,pitch,4,1,0,45.0,3.0,0,-,5da8aa20,0
+J,pitch,4,2,2,85.0,4.0,0,-,ac276c17,2
+K,literal,2,1,0,95.0,3.0,0,"Tomaszewski's conjecture, Keller and Klein",c6669183,0
+K,literal,2,2,0,99.0,3.0,0,"Tomaszewski's conjecture, Keller and Klein",dd1bf2d4,0
+K,literal,4,1,0,90.0,4.0,0,Tomaszewski’s conjecture,f88f8c08,0
+K,literal,4,2,0,99.0,3.0,0,Tomaszewski’s theorem,02246e36,0
+K,pitch,1,1,0,96.0,3.0,0,Keller and Klein’s proof of Tomaszewski’s conjecture,9b8dcf6a,0
+K,pitch,1,2,0,99.0,3.0,0,Keller and Klein’s proof of Tomaszewski’s conjecture,61df31ab,0
+K,pitch,3,1,0,94.0,3.0,0,-,a05c6e5c,0
+K,pitch,3,2,0,99.0,3.0,0,-,0838f400,0
+L,literal,2,1,0,84.0,6.0,1,-,a98f254f,0
+L,literal,2,2,0,98.0,6.0,1,-,eecfb5cd,0
+L,literal,3,1,0,82.0,6.0,1,-,1d6be17f,0
+L,literal,3,2,0,97.0,6.0,1,-,ad87b81b,0
+L,pitch,1,1,1,86.0,6.0,1,-,f6ce7433,1
+L,pitch,1,2,0,98.0,6.0,1,-,d3c680e3,0
+L,pitch,4,1,0,89.0,6.0,1,Stanley’s tree conjecture,1d6cb2b8,0
+L,pitch,4,2,0,97.0,6.0,1,Stanley’s tree conjecture,e41b11b8,0
+M,literal,1,1,0,84.0,5.0,0,-,e761b71f,0
+M,literal,1,2,0,96.0,5.0,0,-,10b13aca,0
+M,literal,4,1,0,82.0,5.0,0,-,b654a592,0
+M,literal,4,2,0,95.0,5.0,0,-,7050e844,0
+M,pitch,2,1,0,85.0,5.0,1,-,3eb5688d,0
+M,pitch,2,2,0,97.0,5.0,1,-,e7e43bcf,0
+M,pitch,3,1,0,87.0,5.0,0,-,81c8203e,0
+M,pitch,3,2,0,98.0,5.0,0,-,f5df26a7,0
+N,literal,1,1,0,81.0,5.0,1,-,d5a97f1f,0
+N,literal,1,2,0,97.0,5.0,1,-,30819864,0
+N,literal,3,1,0,85.0,6.0,1,-,8cf4038c,0
+N,literal,3,2,0,97.0,5.0,0,-,3cd57f3b,0
+N,pitch,2,1,1,86.0,5.0,1,-,1e599014,1
+N,pitch,2,2,0,97.0,5.0,0,-,a227aa8a,0
+N,pitch,4,1,0,90.0,5.0,1,-,99cdaaec,0
+N,pitch,4,2,0,95.0,5.0,0,-,324e89c3,0

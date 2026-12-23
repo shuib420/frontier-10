@@ -1,0 +1,13 @@
+5071834a28	Radial orders constrain every possible 33-point counterexample. The 32-point example leaves the threshold open. The constraint may be new.	95	5	0	-
+48932b3578	The proposed return-time tail estimate implies finite mean from the specified start. Its sharp exponent is interesting, though novelty remains uncertain.	95	6	1	-
+324b85799e	The two coefficient cases offer a self-contained route to part of an established theorem. The argument could have expository value.	99	3	0	Tomaszewski’s theorem
+c9be12be26	Every size admits a listing by successive flips, with no guarantee the last connects to the first. Potentially new construction.	98	6	1	-
+422540f76f	Separated, distinct leaf multiplicities of at least two suffice for recognition against all trees. Promising special case with uncertain priority.	97	6	1	Stanley’s tree conjecture
+c5a5768402	Search and spacing arguments certify an early safe insertion through length 1,028. Possibly new finite evidence for a broader pattern.	95	4	0	-
+440213b767	A monochromatic empty convex quadrilateral follows for specially arranged large blocks. The restrictive geometry makes broader significance and novelty uncertain.	95	4	0	-
+bc2b07978a	One sufficiently distant pair allows four points to cover one color across mutually intersecting red-blue pairs. Potentially new partial bound.	95	5	0	-
+a0f2b417f9	The proposed frequency guarantee exceeds 0.382 but leaves the half-frequency conjecture open. Its improvement over previous work is unclear.	96	7	1	Frankl’s union-closed sets conjecture
+adcbdcff93	Some chamber sets achieve the conjectured boundary lower bound, with a weaker guarantee for all. Novelty depends on the omitted conditions.	85	4	0	-
+eede6b36b3	Strict local optimality for sum entropy extends to global optimality under symmetry or support restrictions. Potentially substantive, with priority unclear.	94	6	1	-
+b76910c0d4	The explicit growing interval of strict increase is promising. The opposite tail has weaker control, leaving unimodality and novelty unresolved.	96	6	1	-
+7567d1c883	Since 51 squared is below 2,979, these counts refute log-concavity. They remain decreasing here. The example’s size could be new.	99	7	1	-

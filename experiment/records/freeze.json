@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-23T15:59:10.418052+00:00",
+  "sha256": {
+    "PROTOCOL.md": "61009d98e42c0ca31a3cbbf6bd8d07e1ce06521b4edc9be20678354f5cbf25b4",
+    "tools/setup.py": "2b96b900fb4aa84f941ad6f46681fe80797fe18403669805a2cdc6fe823f9231",
+    "records/roster.json": "d06d2405f7a9796233f4f04fb4ef65156fef96e17f0ae55ed096c001f116d677",
+    "AUTHOR.md": "661a5e2892866f65c6a03947e9524b1bb6180c1aa33d446c1693bb39cd2545d5",
+    "blind/A/question.txt": "e4b3e82d90b3a438fcad1c0c5cca94d5f57c195e966c5514e9a426372b318c91",
+    "blind/B/question.txt": "7db77359213374c2b9f1f427ca6ee58e0b8b3552e006b2454a62ff97c7d61106",
+    "blind/C/question.txt": "a84955f7d2dc214c5d20044cf5475a85fd911244a12f999d2c9c56c935bb998b",
+    "blind/D/question.txt": "1233a184d23972f8843e71b4681ed6ae35c0080ba90a6f91c4c0fd8acca932b1",
+    "blind/E/question.txt": "ad0e61d3c88d2ad97861629fdf91ebe85411f7ec59b2abbbea648cba708fec1b",
+    "blind/F/question.txt": "57943c0ccb7e8e252a3292ad033ba42db8375d5e86a1c14b98a2291edfd707e5",
+    "blind/G/question.txt": "ae7c36c6d85b7a586f3cf69683ff4415f5d1ccfcebd472071471a5862ac26d0b",
+    "blind/H/question.txt": "1cc190d0bc848ef9270453f33c5567f74b6568d148127e60273ccb1192a06379",
+    "blind/J/question.txt": "dc2e629ee3260e5d70b4c4862f1337bc263b6cbeb198b72065086915cc10879c",
+    "blind/K/question.txt": "778dbd3c0c149f82b7895aa560dfc6233a3cbc4a64bb8b67fcda50502c63af95",
+    "blind/L/question.txt": "4fbef490c75586d69261bf5a3f958cc482d9f686b0b6c8c7ea374d4ec0210866",
+    "blind/M/question.txt": "d9a09711e8de6eedaefbb2ce3626b78a5e01f09be70fdfb3cc69c3fe17b0b227"
+  }
+}

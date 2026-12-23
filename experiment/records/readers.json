@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-23T16:24:12.037648+00:00",
+  "sha256": {
+    "readers/1/titles.json": "9af44e9a61e891330207b5a5f5292fd5ecb3465a4d35ba768b04a371b1a5aea4",
+    "readers/4/titles.json": "10e2eac8125395609a9e3aa2c3112702d4f20f199db2e5d465217c6c12d15b7c",
+    "readers/3/titles.json": "8205c3794d11c8d99798f90ca98c0971514d5b5f6b06d27201c2849613e9e4c3",
+    "readers/2/titles.json": "5e6ad9e39bf7d5c08a6ec0ce13f240ee217b2784d34728d22121651bb44751f9",
+    "readers/1/claims.json": "12db535715819b0943d986b4bb5669b73d47708504d461c9423a7e52e50e6c9b",
+    "readers/4/claims.json": "ee8ab54e420b8a4fe918a1564db5a7b99de303326d5a67fb16cbdfc3bb3ec439",
+    "readers/3/claims.json": "2b68f314527357761d8725b58a614c36a770351417feb7847aa843ea448a725a",
+    "readers/2/claims.json": "19498cce41eb280b7a5d9edb1e008ea6a2a6af8bc4be534fe6df390741035fd4",
+    "readers/key.json": "60bafd7942f9db96e9676768d8f970b6ef720c2c060e43d09498e7e53ea0ee29",
+    "readers/title-pairs.tsv": "891c36bd0383354a1d9a988dd0eab9fa060673beb3f4c5792baa506fb873ff16",
+    "readers/instructions.md": "0d9bf214a2f8f6ae7434c9876d1fb10fd8dc8085414b4744bb2cae8b29a5ffb0"
+  }
+}

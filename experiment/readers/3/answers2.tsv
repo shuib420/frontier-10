@@ -1,0 +1,13 @@
+fe9ceebdb1	The three counts violate log-concavity since 2601 is below 2979. Unimodality remains possible. I cannot tell whether this example is new.	100	7	1	-
+9a22791d88	A finite search supports safe insertion near the start through length 1,028. Whether this extends previous results is unclear.	98	4	0	-
+3041814cca	The proof handles two coefficient classes within a known probability theorem. The argument itself might be new.	99	3	0	-
+75cac60df6	Certain chamber subsets meet the conjectured lower bound, with a weaker guarantee for arbitrary subsets. Novelty remains unclear.	92	4	0	-
+9f0eb0b2d7	Separated positive leaf multiplicities of at least two imply uniqueness among all trees. This looks useful, though priority is unclear.	97	6	1	-
+d7b0f615bc	For large sizes, counts increase strictly near the low end and weakly inward near the high end. Novelty of these ranges is unclear.	98	5	1	-
+e177037c59	The construction visits each vertex once by flips for every size. Returning to the start is unresolved here. Novelty is uncertain.	99	6	1	-
+bfe30042a7	Three suitably arranged groups of ten or more guarantee an empty monochromatic quadrilateral. The restricted guarantee may already be known.	97	4	0	-
+03f439c6d5	The proposed return-time bounds give finite mean and an infinite second moment for this initial state. Novelty is unclear.	95	5	1	-
+15285cb2a2	The proposed laws strictly maximize entropy locally, with global guarantees under symmetry or endpoint support restrictions. I cannot establish novelty.	97	5	1	-
+14042723c9	A radial ordering test at every extreme point constrains possible 33-point counterexamples. Its novelty and power to exclude them remain unclear.	97	5	0	-
+1d364ad042	The draft claims a universal frequency above 0.382, short of one half. It could be an important improvement, pending verification and comparison.	97	8	1	-
+7c7110df90	One sufficiently distant pair guarantees a transversal of size at most four for one color class. Novelty of this criterion is unclear.	98	5	0	-

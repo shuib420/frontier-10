@@ -1,0 +1,1 @@
+Must every set of 33 points in the real plane with no three collinear contain seven of its points that are all vertices of their convex hull? Other points are allowed inside the heptagon.

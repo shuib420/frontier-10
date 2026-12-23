@@ -1,0 +1,11 @@
+{
+  "file": "blind/J/check.py",
+  "code": 0,
+  "stdout": "six planes 42 8 [4, 4, 4, 0, 0, 0] [0, 0, 0, 7, 4, 4] 15\nthree planes 8 [0, 2, 2] [4, 0, 0] 4\n",
+  "stderr": "",
+  "time": 0.028600917000000003,
+  "utc": "2026-12-23T16:07:53.589183+00:00",
+  "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "system": "macOS-26.7.1-arm64-arm-64bit",
+  "command": "python3 -I -S check.py"
+}

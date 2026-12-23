@@ -1,0 +1,11 @@
+{
+  "file": "blind/H/check.py",
+  "code": 0,
+  "stdout": "n=r=3: w, entropy 0.382869661276773 3.1963528742789666\nn=3, r=9: conditional entropy, reference 1.584962500721156 1.5\nPassed signed-sum grids: 771\n",
+  "stderr": "",
+  "time": 0.09510249999999998,
+  "utc": "2026-12-23T16:05:24.755464+00:00",
+  "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "system": "macOS-26.7.1-arm64-arm-64bit",
+  "command": "python3 -I -S check.py"
+}

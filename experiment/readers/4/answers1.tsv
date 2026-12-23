@@ -1,0 +1,13 @@
+5071834a28	A hypothetical 33-point counterexample faces a local constraint at each extreme point. Possibly new, but it leaves existence open.	90	5	1	-
+48932b3578	The stopping time has finite expectation and a sharp polynomial tail exponent. A potentially new quantitative result for this process.	87	6	1	-
+324b85799e	Two classes of weighted sign sums satisfy a known general concentration bound. Any novelty likely lies in the proof.	90	4	0	Tomaszewski’s conjecture
+c9be12be26	All objects can be listed without repetition using one flip per transition. This looks like a new general construction.	93	6	1	-
+422540f76f	The invariant distinguishes trees with sufficiently separated nonzero leaf multiplicities. Likely a new special case of a broader conjecture.	89	6	1	Stanley’s tree conjecture
+c5a5768402	A bounded number of insertion positions apparently suffice for extensions through a finite length range. Possibly a new computational bound.	72	4	0	-
+440213b767	Strong geometric separation hypotheses guarantee a monochromatic empty four-sided polygon. This looks like a new sufficient condition.	88	4	0	-
+bc2b07978a	A sufficiently distant pair seems to guarantee a small transversal for one of two disk collections. Possibly a new partial result.	82	5	0	-
+a0f2b417f9	A universal frequency bound improves on the familiar golden-ratio threshold by a small amount. Related improvements may already be known.	82	8	1	Frankl’s union-closed sets conjecture
+adcbdcff93	There appears to be a sufficient condition for a cut inequality. I cannot tell its scope or novelty.	45	3	0	-
+eede6b36b3	An entropy maximizer for addition is asserted locally and in two special cases. The variables and novelty are unclear.	52	4	0	-
+b76910c0d4	Counts vary monotonically in ranges near the extreme inversion numbers. Possibly new partial progress, depending on the ranges.	86	5	1	-
+7567d1c883	A small explicit counterexample disproves a natural shape property of tree independence polynomials. The size may be new.	94	7	1	-

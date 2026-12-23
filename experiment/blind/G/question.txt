@@ -1,0 +1,1 @@
+A finite word over {0,1,2,3} contains no consecutive block XX for any nonempty word X. Must it be possible to insert a single letter of that alphabet at some position (including before the first or after the last) and retain this property?

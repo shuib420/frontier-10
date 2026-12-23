@@ -1,0 +1,13 @@
+372f37cc70	The tree fails log-concavity since 2601 falls below 2979. This leaves unimodality intact locally. Originality and minimality are unclear.	99	6	1	-
+cfc16595ea	The stronger boundary estimate holds under extra chamber conditions, with a weaker unconditional bound. I cannot assess novelty without the inequalities.	90	4	0	-
+08cd649c2a	Three geometrically constrained blocks of ten or more guarantee a monochromatic quadrilateral with empty interior. Novelty remains unclear.	96	4	0	-
+52306dfe51	Search and spacing arguments support an early repetition-free insertion for four-symbol words through length 1028. The finite guarantee may be new.	96	4	0	-
+21deac5e3d	The proposed matching return-tail bounds imply finite mean waiting time from the one-white-ball start. The exponent may be new.	95	6	1	-
+705ae3530b	The frequency bound exceeds 38.2% but falls short of half. A known result already implies this threshold.	97	3	0	Yu’s union-closed families bound
+66c965b8f9	Two special cases of the known signed-sum theorem receive a self-contained proof. Any originality would concern the method.	99	3	0	Keller and Klein’s proof of Tomaszewski’s conjecture
+1cd714c218	The construction lists every wiggly permutation once via successive flips for each size. A cycle remains unproved. Priority is unclear.	99	6	1	-
+2b7b972f98	A sufficiently distant pair guarantees four points suffice to hit one entire disk family under cross-intersection. The distance criterion may be new.	96	5	0	-
+4e8899c48c	Separated positive leaf multiplicities of at least two suffice to distinguish a tree among all trees. This looks potentially new.	98	6	1	-
+7ab535f157	The proposed laws strictly maximize sum entropy locally and achieve global maxima under symmetry or support restrictions. Novelty is unclear.	94	6	1	-
+d45e24a1b6	Radial orders restrict every extreme point of a hypothetical 33-point counterexample. The restriction may be new, but existence remains undecided.	97	5	1	-
+ba0c9e189c	Strict growth through order n²/(log n)² appears to extend known low-inversion results. The opposite end has weaker monotonicity.	92	7	1	Claesson, Franklín and Linusson on 1324 avoidance

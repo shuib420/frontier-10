@@ -1,0 +1,13 @@
+f104965539	A bounded search appears to guarantee an early insertion preserving square avoidance. The numerical range may be new.	88	4	0	-
+28acc08155	Two special cases of the random sign concentration theorem appear established. The full theorem is known, so proof novelty matters.	95	3	0	Tomaszewski's conjecture, Keller and Klein
+bc61b81e8c	Enough separation seems to guarantee four piercing points for one of two disk families. The threshold could be new.	85	5	1	-
+969bc8a2f4	A small tree violates log-concavity of independent set counts by size. That small a witness seems potentially new.	97	7	1	-
+ddd7f4063d	All wiggly permutations apparently admit a listing without repeats using successive flips. This looks like a new general construction.	92	7	1	-
+8af4162cb6	A new local necessary condition appears to restrict possible counterexamples at the conjectured planar threshold.	86	5	1	-
+84e456ea12	The claimed frequency narrowly improves the familiar golden-ratio bound. I am uncertain whether that improvement is new.	94	8	1	-
+8a3d3e6fb3	Counts at fixed inversion numbers appear monotone in two extreme ranges. The extent and novelty are unclear.	71	5	0	-
+46ffb945d8	Special geometric hypotheses appear sufficient for an empty monochromatic four-gon. This restricted guarantee may be new.	90	5	0	-
+c691e5ba07	An entropy optimum appears locally valid and globally valid under restrictions. The variables and novelty are unclear.	48	4	0	-
+68cbc582cb	A separation condition on leaf multiplicities appears sufficient to determine a tree uniquely. This may extend known reconstruction cases.	84	6	1	-
+b6c0457934	Some cuts apparently satisfy a conjectured boundary inequality. Neither the sufficient conditions nor novelty are clear.	55	4	0	-
+9306d060d5	The walk appears to have finite expected lifetime and matching power-law tail estimates. The exponent could be new.	89	5	1	-

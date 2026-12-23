@@ -1,0 +1,11 @@
+{
+  "file": "blind/D/check.py",
+  "code": 0,
+  "stdout": "1 2 vertices, all steps verified\n2 14 vertices, all steps verified\n3412 4312 4132 4123 1423 1432 1342 1234 1243 2143 4213 4321 3421 2134\n3 176 vertices, all steps verified\n4 3232 vertices, all steps verified\n",
+  "stderr": "",
+  "time": 0.14688425000000005,
+  "utc": "2026-12-23T16:03:44.610937+00:00",
+  "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "system": "macOS-26.7.1-arm64-arm-64bit",
+  "command": "python3 -I -S check.py"
+}

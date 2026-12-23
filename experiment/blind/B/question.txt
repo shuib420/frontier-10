@@ -1,0 +1,1 @@
+Does some N exist such that every set of at least N distinct points in the plane with no three collinear, colored with two colors, has four same-color points in strictly convex position whose convex hull contains no other point of the set, of either color?

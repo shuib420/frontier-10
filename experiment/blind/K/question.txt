@@ -1,0 +1,1 @@
+Let a_1,…,a_n be any finite list of real numbers whose squares sum to 1. For independent uniformly random signs e_i in {−1,+1}, is the probability that |sum_i a_i e_i| ≤ 1 always at least 1/2?

@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-23T16:17:52.019802+00:00",
+  "sha256": {
+    "blind/C/body.md": "3c6128b0b0eb39588346dc74e8afd7053e51131baa790a6275fdebcc748609b0",
+    "blind/C/question.txt": "a84955f7d2dc214c5d20044cf5475a85fd911244a12f999d2c9c56c935bb998b",
+    "blind/C/check.py": "80b2402a3ef3c9d968b7d98597d2e6639f97a73197ad8932a0d2ab33b2744783",
+    "blind/C/meta.md": "1fe10965e42a548ec4e56c16255ad26f18b0555990e057b22e7aee20e503fae5"
+  }
+}

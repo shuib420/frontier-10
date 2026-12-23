@@ -1,0 +1,1 @@
+Given any finite tree, let a_i be the number of i-element subsets of its vertices containing no two adjacent vertices. Must a_i² ≥ a_{i−1} a_{i+1} hold at every interior index of this sequence for every such tree?

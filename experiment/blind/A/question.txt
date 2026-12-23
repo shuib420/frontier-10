@@ -1,0 +1,1 @@
+A walk starts at 0 with one white ball and no blue balls in an urn. Each step draw uniformly at random, replace the drawn ball and add one extra ball of the opposite color. Move +1 on a white draw and −1 on a blue draw. Is the expected time of the first return to 0 after time 0 finite, counting a nonreturn as infinite?

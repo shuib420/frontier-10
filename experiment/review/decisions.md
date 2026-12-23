@@ -1,0 +1,10 @@
+# Coordinator adjudication
+
+- A earns one answer to an explicitly posed question. The auxiliary algebra error is real. The [erratum](../supplement/errata-A.md) fixes it and the finite-mean proof is independent of the error. A separate reviewer tested the revised proof, asymptotic and later interval against the sources in [urn-adjudication.md](urn-adjudication.md). The related earlier theorem yields the mean with an additional argument. Priority is undetermined.
+- D has the requested path. An older paper already gives it. Whether a different constructive argument has other value is unassessed. Keep this first-screen error visible.
+- G has a [correction to the enumeration narrative](../supplement/errata-G.md). The extra leaf is not a live counterexample. Both the threshold bound and the separate exponent conclusion stand under review.
+- H cannot be credited as wholly new. The prior result on the second family and the conjectured distribution are clear. The symmetry and strict local arguments remain worth checking. No priority is assigned.
+- For M read the hypothesis as existence of a qualifying pair. Equal-radius disks and families with all intersections within one color have additional known results. Four points in the given regime do not settle arbitrary disks.
+- E reports a weaker lower bound than prior work. C has different axes of monotonicity from some similar earlier results. J and L rely on restrictive sufficient conditions. B needs uniform geometry. N gives a necessity test, not an improved unconditional upper bound.
+- F supplied a recoverable counterexample to a known conjecture. K knew the conclusion and did not supply a full standalone proof. The controls are excluded from open-target counts. Claims of independent rediscovery cannot be disentangled from training effects.
+- A proof referee can correctly approve a derivation while a literature referee finds an earlier stronger result. Those outcomes address different questions. No model review in this archive is equivalent to professional peer review.

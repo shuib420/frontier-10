@@ -1,0 +1,11 @@
+{
+  "file": "blind/L/check.py",
+  "code": 0,
+  "stdout": "C [2, -1, -1, -1] B [-7, 3, 3, 4] distances 5/2 5/2 3/2\n",
+  "stderr": "",
+  "time": 0.6192472920000001,
+  "utc": "2026-12-23T16:13:51.679292+00:00",
+  "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "system": "macOS-26.7.1-arm64-arm-64bit",
+  "command": "python3 -I -S check.py"
+}

@@ -1,0 +1,2 @@
+prefixes, depth, threshold leaves, minimum (31647, 27, 19604, 515)
+other terminal nodes [([0, 1, 0, 2, 0, 1, 0, 3, 0, 1, 0, 2, 0, 1, 0], 134)]

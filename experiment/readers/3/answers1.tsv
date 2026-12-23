@@ -1,0 +1,13 @@
+fe9ceebdb1	A small tree disproves a general shape conjecture for the numbers of independent sets by size. Its small order seems noteworthy and possibly new.	95	8	1	-
+9a22791d88	Checking a bounded number of insertion positions apparently guarantees a legal extension within a finite range. The numerical guarantee looks new.	78	4	0	-
+3041814cca	Two special cases of the Tomaszewski probability bound appear covered. The general theorem is known, so any novelty may concern proof technique.	94	3	0	-
+75cac60df6	Some arrangements satisfy a bound on region boundaries. Without the bound or hypotheses I cannot judge novelty.	51	3	0	-
+9f0eb0b2d7	The invariant determines trees with sufficiently separated leaf multiplicities. This looks like a plausible new special case of a broader conjecture.	82	6	1	-
+d7b0f615bc	The inversion distribution appears monotone toward the center from both sides. This would be a striking new shape theorem if global.	71	7	1	-
+e177037c59	A flip graph appears to have a Hamiltonian path for every size. This seems like a new combinatorial generation result.	94	6	1	-
+bfe30042a7	A structured geometric configuration guarantees four same-colored points enclosing no others. The specific sufficient conditions may be new.	86	4	0	-
+03f439c6d5	The process is positive recurrent with a precise power governing long excursions. The exponent seems potentially new.	86	5	1	-
+15285cb2a2	A candidate entropy optimizer is locally valid and works globally in two cases. I cannot gauge novelty without the constraints.	67	4	0	-
+14042723c9	Any counterexample at the conjectured threshold must satisfy a local condition around each extreme point. It may be a new structural reduction.	85	6	1	-
+1d364ad042	This appears to advance the best known lower bound in Frankl’s conjecture slightly beyond a familiar barrier. That would be significant.	95	9	1	-
+7c7110df90	A sufficiently separated pair permits a four-point transversal of one family. The explicit geometric threshold seems potentially new.	87	5	0	-

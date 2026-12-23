@@ -1,0 +1,11 @@
+{
+  "file": "blind/M/check.py",
+  "code": 0,
+  "stdout": "cross distance squared 8/3 maximum I 5/3\ncross distance squared 121/50 maximum I 71/50\nEndpoint arithmetic and degree-six identity verified.\n",
+  "stderr": "",
+  "time": 0.06715891699999998,
+  "utc": "2026-12-23T16:13:51.773189+00:00",
+  "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "system": "macOS-26.7.1-arm64-arm-64bit",
+  "command": "python3 -I -S check.py"
+}

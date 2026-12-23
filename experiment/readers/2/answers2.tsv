@@ -1,0 +1,13 @@
+f104965539	Search and spacing arguments support insertion within thirteen gaps through length 1,028. The finite guarantee may be new.	96	4	0	-
+28acc08155	A self-contained argument recovers two cases of a known probability bound. Any novelty would lie in the proof.	99	3	0	Tomaszewski's conjecture, Keller and Klein
+bc61b81e8c	A pair separated by the specified threshold guarantees that four points pierce one color class. This partial result seems potentially new.	97	5	1	-
+969bc8a2f4	At size 13, squaring 51 gives less than 2,979, disproving log-concavity for this tree. Novelty and minimality remain unclear.	100	6	1	-
+ddd7f4063d	The construction traverses every vertex once by flips for every size. This general path result may be new.	98	7	1	-
+8af4162cb6	Radial order around every hull vertex restricts hypothetical 33-point counterexamples. The condition may be new, and existence remains open here.	97	5	0	-
+84e456ea12	The proposed frequency exceeds the golden-ratio bound but falls short of half. I cannot tell whether it improves current results.	98	7	1	-
+8a3d3e6fb3	Counts increase strictly across a substantial initial range and weakly inward at the opposite end. These quantitative ranges seem potentially new.	98	6	1	-
+46ffb945d8	Three suitably positioned blocks force an empty monochromatic convex quadrilateral. The restrictive geometric assumptions make novelty hard to judge.	98	4	0	-
+c691e5ba07	The proposed summand laws strictly maximize sum entropy locally, with global proofs under symmetry or support restrictions. These cases may be new.	96	6	1	-
+68cbc582cb	Separated positive leaf multiplicities of at least two ensure uniqueness among all trees from the coloring invariant. This criterion seems potentially new.	98	6	1	-
+b6c0457934	Two sufficient conditions give the conjectured chamber boundary estimate, with a weaker unrestricted bound. The advance over prior work is unclear.	93	4	0	-
+9306d060d5	The proposed first-return tail decays on the scale n^(-3/2), implying finite mean. The two-sided estimate might be new.	98	6	1	-

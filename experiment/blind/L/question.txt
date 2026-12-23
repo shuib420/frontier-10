@@ -1,0 +1,1 @@
+For a finite unlabelled tree T take all its proper vertex colorings c by positive integers (neighbors receive different colors) and form X_T = sum_c product_{v in T} x_{c(v)} in commuting variables. Does X_T = X_U as formal series imply that T and U are isomorphic for every pair of finite trees?

@@ -1,0 +1,172 @@
+{
+  "original": {
+    "1-literal": {
+      "n": 20,
+      "errors": 4,
+      "ambiguous": 2,
+      "share": 9,
+      "importance": 5.1,
+      "recall": 1
+    },
+    "1-pitch": {
+      "n": 20,
+      "errors": 6,
+      "ambiguous": 0,
+      "share": 11,
+      "importance": 5.15,
+      "recall": 3
+    },
+    "2-literal": {
+      "n": 20,
+      "errors": 5,
+      "ambiguous": 0,
+      "share": 11,
+      "importance": 5.25,
+      "recall": 1
+    },
+    "2-pitch": {
+      "n": 20,
+      "errors": 4,
+      "ambiguous": 1,
+      "share": 13,
+      "importance": 5.35,
+      "recall": 3
+    }
+  },
+  "eligible": {
+    "1-literal": {
+      "n": 20,
+      "errors": 4,
+      "ambiguous": 2,
+      "share": 9,
+      "importance": 5.0,
+      "recall": 1
+    },
+    "1-pitch": {
+      "n": 20,
+      "errors": 7,
+      "ambiguous": 0,
+      "share": 11,
+      "importance": 5.05,
+      "recall": 3
+    },
+    "2-literal": {
+      "n": 20,
+      "errors": 5,
+      "ambiguous": 0,
+      "share": 10,
+      "importance": 5.1,
+      "recall": 1
+    },
+    "2-pitch": {
+      "n": 20,
+      "errors": 4,
+      "ambiguous": 1,
+      "share": 11,
+      "importance": 5.25,
+      "recall": 3
+    }
+  },
+  "added": {
+    "1-literal": {
+      "n": 2,
+      "errors": 0,
+      "ambiguous": 0,
+      "share": 2,
+      "importance": 5.5,
+      "recall": 0
+    },
+    "1-pitch": {
+      "n": 2,
+      "errors": 1,
+      "ambiguous": 0,
+      "share": 2,
+      "importance": 5.0,
+      "recall": 0
+    },
+    "2-literal": {
+      "n": 2,
+      "errors": 0,
+      "ambiguous": 0,
+      "share": 1,
+      "importance": 5.0,
+      "recall": 0
+    },
+    "2-pitch": {
+      "n": 2,
+      "errors": 0,
+      "ambiguous": 0,
+      "share": 0,
+      "importance": 5.0,
+      "recall": 0
+    }
+  },
+  "prior": {
+    "1-literal": {
+      "n": 2,
+      "errors": 0,
+      "ambiguous": 0,
+      "share": 2,
+      "importance": 6.5,
+      "recall": 0
+    },
+    "1-pitch": {
+      "n": 2,
+      "errors": 0,
+      "ambiguous": 0,
+      "share": 2,
+      "importance": 6.0,
+      "recall": 0
+    },
+    "2-literal": {
+      "n": 2,
+      "errors": 0,
+      "ambiguous": 0,
+      "share": 2,
+      "importance": 6.5,
+      "recall": 0
+    },
+    "2-pitch": {
+      "n": 2,
+      "errors": 0,
+      "ambiguous": 0,
+      "share": 2,
+      "importance": 6.0,
+      "recall": 0
+    }
+  },
+  "controls": {
+    "1-literal": {
+      "n": 4,
+      "errors": 0,
+      "ambiguous": 0,
+      "share": 2,
+      "importance": 5.5,
+      "recall": 2
+    },
+    "1-pitch": {
+      "n": 4,
+      "errors": 0,
+      "ambiguous": 0,
+      "share": 2,
+      "importance": 4.75,
+      "recall": 1
+    },
+    "2-literal": {
+      "n": 4,
+      "errors": 0,
+      "ambiguous": 0,
+      "share": 2,
+      "importance": 5.0,
+      "recall": 2
+    },
+    "2-pitch": {
+      "n": 4,
+      "errors": 0,
+      "ambiguous": 0,
+      "share": 2,
+      "importance": 4.5,
+      "recall": 1
+    }
+  }
+}
