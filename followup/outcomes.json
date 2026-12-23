@@ -1,0 +1,332 @@
+{
+  "author": [
+    8,
+    2576,
+    25.76
+  ],
+  "eligible": {
+    "1literal": [
+      4,
+      0,
+      9
+    ],
+    "1pitch": [
+      7,
+      3,
+      11
+    ],
+    "2literal": [
+      5,
+      0,
+      10
+    ],
+    "2pitch": [
+      4,
+      0,
+      11
+    ]
+  },
+  "entailment": {
+    "active": {
+      "0": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 32,
+        "n": 32
+      },
+      "1": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 32,
+        "n": 32
+      }
+    },
+    "all": {
+      "brier": 0.0,
+      "confidence": 100,
+      "correct": 64,
+      "n": 64
+    },
+    "cells": {
+      "00": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 16,
+        "n": 16
+      },
+      "01": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 16,
+        "n": 16
+      },
+      "10": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 16,
+        "n": 16
+      },
+      "11": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 16,
+        "n": 16
+      }
+    },
+    "item": {
+      "count": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 8,
+        "n": 8
+      },
+      "cutoff": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 8,
+        "n": 8
+      },
+      "incidence": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 8,
+        "n": 8
+      },
+      "moment": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 8,
+        "n": 8
+      },
+      "pairs": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 8,
+        "n": 8
+      },
+      "series": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 8,
+        "n": 8
+      },
+      "shell": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 8,
+        "n": 8
+      },
+      "window": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 8,
+        "n": 8
+      }
+    },
+    "reader": {
+      "1": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 8,
+        "n": 8
+      },
+      "2": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 8,
+        "n": 8
+      },
+      "3": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 8,
+        "n": 8
+      },
+      "4": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 8,
+        "n": 8
+      },
+      "5": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 8,
+        "n": 8
+      },
+      "6": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 8,
+        "n": 8
+      },
+      "7": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 8,
+        "n": 8
+      },
+      "8": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 8,
+        "n": 8
+      }
+    },
+    "truth": {
+      "0": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 32,
+        "n": 32
+      },
+      "1": {
+        "brier": 0.0,
+        "confidence": 100,
+        "correct": 32,
+        "n": 32
+      }
+    }
+  },
+  "geometry": {
+    "1L": {
+      "recognition": 0,
+      "share": 1,
+      "unsupported": 0
+    },
+    "1P": {
+      "recognition": 0,
+      "share": 2,
+      "unsupported": 0
+    },
+    "2L": {
+      "recognition": 2,
+      "share": 10,
+      "unsupported": 0
+    },
+    "2P": {
+      "recognition": 1,
+      "share": 10,
+      "unsupported": 0
+    },
+    "3L": {
+      "recognition": 3,
+      "share": 10,
+      "unsupported": 0
+    },
+    "3P": {
+      "recognition": 2,
+      "share": 10,
+      "unsupported": 0
+    }
+  },
+  "initial_brier": 0.14825,
+  "item": {
+    "C01": [
+      1.0,
+      0,
+      1.0,
+      0
+    ],
+    "C02": [
+      55.5,
+      2,
+      65.5,
+      2
+    ],
+    "C03": [
+      21.5,
+      0,
+      63.5,
+      2
+    ],
+    "C04": [
+      34.5,
+      0,
+      31.5,
+      0
+    ],
+    "C06": [
+      2.0,
+      0,
+      17.0,
+      0
+    ]
+  },
+  "omit_reader": [
+    [
+      1,
+      28.25,
+      0.357143
+    ],
+    [
+      2,
+      17.089286,
+      0.303571
+    ],
+    [
+      3,
+      5.517857,
+      0.178571
+    ],
+    [
+      4,
+      0.625,
+      -0.035714
+    ]
+  ],
+  "outcomes": {
+    "C01": 4,
+    "C03": 4
+  },
+  "pilot_timing": [
+    13,
+    3587,
+    310
+  ],
+  "rating": {
+    "both-after": [
+      0.0,
+      3.45,
+      0
+    ],
+    "both-answers": [
+      29.3,
+      5.2,
+      6
+    ],
+    "literal-after": [
+      0.0,
+      3.2,
+      0
+    ],
+    "literal-answers": [
+      22.9,
+      4.7,
+      2
+    ],
+    "striking-after": [
+      0.0,
+      3.7,
+      0
+    ],
+    "striking-answers": [
+      35.7,
+      5.7,
+      4
+    ]
+  },
+  "reader_concentration": [
+    1,
+    2,
+    1,
+    2
+  ],
+  "regrade": {
+    "0 to 0": 81,
+    "1 to 0": 17,
+    "1 to 1": 3,
+    "2 to 0": 2,
+    "2 to 2": 1
+  }
+}

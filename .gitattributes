@@ -1,2 +1,4 @@
 experiment/** -text
 *.pdf binary
+
+followup/source/*.csv -text whitespace=cr-at-eol

@@ -2,56 +2,60 @@
 
 **How many mathematical discoveries survive a check against prior work?**
 
-Four model sessions found the same promising bound in statistics. Four also found graph formulas already on page five of the paper that asked the question. A count of successful drafts would have a hard time telling these cases apart.
+Four model sessions found the same promising bound in statistics. Four also found graph formulas already on page five of the paper that asked the question. We kept both histories.
 
-[Read the study](papers/study/main.pdf) · [Browse the 25 questions](scale/README.md) · [See why we picked them](scale/LIMIT.md) · [Check the motivating claim](docs/claim-comparison.md)
+[Read the 37-page study](papers/study/main.pdf) · [Start with the random walk](papers/subsequences/main.pdf) · [Try the old-result test](scale/illustration/) · [Read the motivating comparison](docs/claim-comparison.md)
 
-## Three manuscripts
+## Ten mathematical papers and one study
 
-| Read | What to look for | Source |
-|---|---|---|
-| [What survives a check against prior work?](papers/study/main.pdf) | A five-page study of 100 drafts and 20 paired reader judgments. The same true statement can look very different once you see the earlier theorem. | [TeX](papers/study/main.tex) |
-| [The first return of a Friedman urn walk](papers/urn/main.pdf) | The pilot result. Half the trips end in two draws. The mean is about 10.32 and the variance is infinite. [Plain English](notes/000001-urn/) | [TeX](papers/urn/main.tex) |
-| [A lower bound on the number of spheres supporting a Gaussian mixing law](papers/shells/main.pdf) | A stronger lower bound compared with the cited vector result. The correct growth rate for the optimizer remains open. [Four attempts](notes/000002-p06/) | [TeX](papers/shells/main.tex) |
+The [study](papers/study/main.pdf) ([TeX](papers/study/main.tex)) integrates the methods, results, corrections and conclusions. Section 4 tests whether a true consequence of older work can sound new. Section 5 tests how readers handle an insufficient citation. Section 6 follows the ten papers. Section 7 explains what a list of successes can tell us about research productivity when attempts go unreported.
 
-These are private research drafts generated and reviewed with GPT-family models. Independent human review and priority checks are outstanding. [Publication notes](docs/SUBMISSION.md)
+The ten research papers total 52 pages. All eleven manuscripts are private drafts for review. GPT-family model sessions generated the documents and checks. Human authorship, independent mathematical review and priority remain open. No journal or preprint submission has been made.
 
-## Where the numbers come from
+| # | Paper | What the draft contributes | Source |
+|---|---|---|---|
+| 01 | [The first return of a Friedman urn walk](papers/urn/main.pdf) | Half the trips end in two draws. The mean is about 10.32 and the variance is infinite. [Plain English](notes/000001-urn/) | [TeX](papers/urn/main.tex) |
+| 02 | [Spheres supporting a Gaussian mixing law](papers/shells/main.pdf) | A stronger lower bound on occupied radii. The matching construction works for a wider class than the optimizer. | [TeX](papers/shells/main.tex) |
+| 03 | [Entropy of bounded integer sums](papers/entropy/main.pdf) | Quantifies the cost of moving away from optimal input laws when all but one obey symmetry and centering conditions. | [TeX](papers/entropy/main.tex) |
+| 04 | [Increasing subsequences of random walks](papers/subsequences/main.pdf) | A proposed answer to both parts of [Question 5.1](https://arxiv.org/pdf/1407.2860#page=17). The sharp logarithmic factor remains open. | [TeX](papers/subsequences/main.tex) |
+| 05 | [Local times of a reinforced walk](papers/reinforcement/main.pdf) | Controls occupation over sites and intervals chosen after the walk. The range and limit shape remain unresolved. | [TeX](papers/reinforcement/main.tex) |
+| 06 | [Odd projection counts](papers/parity/main.pdf) | A count for generic scales and an explicit exceptional scale with infinitely many odd directions. | [TeX](papers/parity/main.tex) |
+| 07 | [Graceful labelings of binary trees](papers/trees/main.pdf) | An explicit family with independent choices of branching sites. The construction covers restricted tree shapes. | [TeX](papers/trees/main.tex) |
+| 08 | [Square-free cube graphs](papers/cube/main.pdf) | Counts maximum graphs under a fixed block symmetry and bounds the effect of departures from symmetry. | [TeX](papers/cube/main.tex) |
+| 09 | [Distinct differences near a full star](papers/differences/main.pdf) | A transition between two constructions, equality cases under a diversity restriction and a separate solution for triples using a published classification. | [TeX](papers/differences/main.tex) |
+| 10 | [Blocking sets in finite planes](papers/planes/main.pdf) | Improves a logarithmic upper bound for the largest line count. An absolute bound remains open. | [TeX](papers/planes/main.tex) |
 
-The repository keeps its original name from the [ten-question pilot](experiment/Frontier-10.md). Note 000001 belongs to that pilot. The new run consists of notes 000002 through 000026. The cap includes the historical controls. Unissued packets remain archived for accountability.
+The [development record](followup/README.md) links each manuscript to its original assignment, associated checks and outstanding review question. The [five-page preliminary report](https://github.com/shuib420/frontier-10/blob/c6568691b4beb931e478c6abf2f3a8a709eae653/papers/study/main.pdf) remains available by revision.
 
-| Current run | Questions | Drafts | Distinct questions with a full answer claimed |
-|---|---:|---:|---:|
-| Screened research targets | 20 | 80 | 0 |
-| Previously answered controls | 5 | 20 | 2 |
+## What the study found
 
-Eight author sessions attempted two packets from four angles. All four approaches recovered the same two controls, [monochromatic lines](notes/000022-c01/) and [set differences](notes/000024-c03/). A fresh model reviewed the eight full arguments. We have not established the correctness of every partial draft. [Graph rediscovery](notes/000003-g08/) shows why this matters.
+**A quick screen missed the strongest lead.** In the [25-question study](scale/README.md), eight author sessions attempted two packets from four angles. None of the 80 attempts on 20 research targets claimed a complete solution. Eight complete drafts on the five controls recovered the same two known answers. The authors reported a combined 42 minutes 56 seconds for drafting, with overlapping intervals. Preparation, review, later research and writing are outside this figure.
 
-The author intervals total 42 minutes 56 seconds, with overlap. The first start and last finish were 17 minutes 25 seconds apart. These figures omit preparation, review and writing. They cannot be compared to another lab's costs or discovery rate.
+[All four initial attempts](notes/000012-p01/) on increasing subsequences were partial. A focused follow-up produced paper 04. A [fresh model review](followup/reviews/subsequences.md) found no blocking error. A finite check covered 393,750 cases of one deterministic step. The probability argument still needs specialist review.
 
-## Can an old result look new?
+**An older result changed what readers would share.** Four model readers saw five true consequences of known theorems under two accurate headline styles. They would have shared six of twenty as research. After seeing the older theorems and deductions, none. One item accounts for the whole difference between titles. No human sharing behavior was observed.
 
-We deliberately wrote five true consequences of older theorems. Four model readers saw each statement once, with one of two accurate headlines. Before seeing the older result and its implication, the readers would have shared six of twenty summaries as research. Afterward, none. Every reader picked the same [interval result](scale/reader/first1.json) regardless of title. A single other item accounts for the full sharing difference between titles. There were no human readers in this test.
+**Readers could reject bad comparisons.** Eight fresh model contexts judged eight short comparisons each. They accepted all 32 valid implications and rejected all 32 insufficient ones. They were given the candidate comparison. Finding the right paper in the first place is a separate task. [Raw reasons and frozen key](followup/trial/)
 
-For a concrete example, [three forbidden patterns reduce factorial growth to an exponential bound](scale/illustration/). The bound is true. Lean checks the last deduction. The exact count was known by 2015. This demonstration and the [claim about Anthropic note 18](docs/claim-comparison.md) have different outcomes. The older result subsumes our demonstration. We found no such implication for note 18.
+**The initial suspicion received a mixed answer.** [Our example](scale/illustration/) has a formal conditional proof and a bound entirely implied by an exact count known by 2015. Our [historical comparison](docs/claim-comparison.md) did not establish that the same criticism applies to Anthropic's note 18.
 
 ## Audit trail
 
-- [Protocol](scale/PROTOCOL.md) and [scope amendment](scale/LIMIT.md) · [questions and sources](scale/sources/) · [issued packets](scale/packets/) · [unused packets](scale/unused/)
-- [Unedited drafts](scale/raw/) · [100 author records](scale/attempts.csv) · [proof reviews](scale/reviews/) · [finite checks](scale/checks/)
-- [Reader assignments and reasons](scale/reader/) · [before and after ratings](scale/responses.csv) · [sensitivity calculations](scale/sensitivity.py)
-- [Pilot archive](experiment/INDEX.md) · [timed urn argument](experiment/blind/A/body.md) · [correction](experiment/supplement/errata-A.md) · [numerical certificates](notes/000001-urn/certificate.md)
+- [Geometry pilot and correction](followup/source/) · [Literature pilot](experiment/INDEX.md) · [160-second attempt](experiment/blind/A/body.md) · [Erratum](experiment/supplement/errata-A.md)
+- [Survey protocol](scale/PROTOCOL.md) · [Selection amendment](scale/LIMIT.md) · [Sources](scale/sources/) · [Issued packets](scale/packets/) · [Unissued packets](scale/unused/)
+- [Original drafts](scale/raw/) · [100 attempt records](scale/attempts.csv) · [Reviews](scale/reviews/) · [Historical judgments](scale/responses.csv) · [Sensitivity](scale/sensitivity.py)
+- [Follow-up plan](followup/PLAN.md) · [Comparison design](followup/trial/PROTOCOL.md) · [64 judgments](followup/trial/ratings.csv) · [Computed results](followup/outcomes.json) · [Review notes](followup/reviews/)
+- [Preprint preparation and remaining checks](docs/SUBMISSION.md)
 
 ## Reproduce the checks
 
-From the repository root, use Python 3.12 and Lean 4.24.0 with its standard library. No API key, third-party Python packages or model calls are needed.
+From the root of a clean checkout with Python 3.12, run the following commands before rebuilding the PDFs.
 
 ```sh
-python3 -IS tools/reproduce.py --require-lean
+shasum -a 256 -c MANIFEST.sha256
+python3 -IS tools/verify_collection.py
 ```
 
-Omit `--require-lean` for machines without Lean. The program reports any skipped formal checks. It checks the pilot archive, runs the certificates and small examples, verifies the issued packets, reconstructs both data tables and prints the sensitivity calculations. The scripts execute archived Python locally. Review them before running. The recorded outputs are fixed observations. New model sessions need not reproduce them.
+The replay runs local scripts with the Python standard library. No API key, network or model call is required. It rechecks the archive, reconstructs tables, reruns finite examples and reports the status of optional Lean checks. For a strict run with Lean 4.24.0 and its standard library use `python3 -IS tools/verify_collection.py --require-lean`.
 
-The Lean coverage is limited to the [quadratic inequality and conditional cutoff induction](notes/000001-urn/lean/Cutoff.lean) and [permutation bound from a recurrence](scale/illustration/Six.lean). Each file prints its axioms. The probability arguments, combinatorial identification and Gaussian paper rely on written mathematics.
-
-Each manuscript has a self-contained TeX source. For example, `tectonic papers/study/main.tex` builds the study. The bundled PDFs are the reviewed rendering of this draft. Verify the file checksums before rebuilding with `shasum -a 256 -c MANIFEST.sha256`.
+Formal coverage is limited to [two parts of the urn bound](notes/000001-urn/lean/Cutoff.lean) and [a permutation bound conditional on a recurrence](scale/illustration/Six.lean). The Gaussian paper has an analytic proof. Its earlier finite diagnostics do not establish the proof. Every manuscript is independently buildable from its own main.tex, for example with `tectonic papers/study/main.tex`. Rebuilt PDF bytes can vary by environment.

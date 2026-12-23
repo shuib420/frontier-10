@@ -89,7 +89,7 @@ def main():
         for q in (2, 3, 5, 8):
             z, w, choices = parameters(c, q)
             flat = [k for pair in choices for k in pair]
-            if len(set(flat)) != 2*c or min(flat) < z+2*c-2:
+            if len(set(flat)) != 2*c or min(flat) <= z+2*c-2:
                 raise AssertionError(('locations', c, q, choices))
             for h in (w+max(flat), w+max(flat)+1, w+max(flat)+17):
                 shapes = {construct(c, q, h, mask) for mask in range(1 << c)}

@@ -64,3 +64,11 @@ if __name__=='__main__':
     assert abs(max(rates)-3-sqrt(5))<1e-10
     assert [i for i,v in enumerate(rates) if v==max(rates)]==[3,5,10,12]
     print('All 16 profile products:',rates)
+
+    # Compare the refined leading expression to the exact counts, using integers.
+    a,b=1,1
+    fib=[0,a,b]
+    for i in range(3,104):fib.append(fib[-1]+fib[-2])
+    for m in [4,10,40,99,100]:
+        main=4*((1<<(m//2))+(1<<((m+1)//2)))*fib[m+3]
+        print('m, residual / 2^m:',m,(formula(m,m)-main)/(1<<m))

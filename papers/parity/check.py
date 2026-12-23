@@ -104,6 +104,11 @@ def main():
     for v in {sub(a, b) for a, b in combinations(P, 2)}:
         if len({det(v, p) for p in P}) % 2:
             raise AssertionError(('seed', v))
+    degenerate = lift(P, (1,), (2, 1))
+    count = len({cross((0, 1, 1), y) for y in degenerate})
+    if count != 31:
+        raise AssertionError(('exception', count))
+    print('Base 2 exception: occupied parallel lines', count)
     cases = [
         ((1,), (4, 3), (266, 3217, 1752)),
         ((1,), (101, 1), (270, 3447, 1897)),

@@ -73,12 +73,12 @@ If some \(|c_i|<1\), then \(\E g(T)\le-\Delta\Prob(T\in\mathbb Z)\). If every \(
 \end{lemma}
 
 \begin{proof}
-First suppose no sign choice gives an integer. Put \(Y=\lfloor T\rfloor\). For \(\lceil n/2\rceil\le j\le n-1\) consider the signs with \(\sum_i c_i\varepsilon_i>2j-n\). If two such strings differ in \(s\) places, their average signed sum is at most \(n-s\). Consequently \(s\le2(n-j)-1\). Kleitman's diameter theorem \cite{diam} bounds a family of binary strings of length \(n\) and diameter at most \(2b+1<n\) by \(2\sum_{\ell=0}^b\binom{n-1}{\ell}\). The endpoint diameter \(n-1\) also follows by complementary pairs. Taking \(b=n-j-1\) gives
+First suppose no sign choice gives an integer. Put \(Y=\lfloor T\rfloor\). For \(\lceil n/2\rceil\le j\le n-1\) consider the signs with \(\sum_i c_i\varepsilon_i>2j-n\). If two such strings differ in \(s\) places, their average signed sum is at most \(n-s\). Consequently \(s\le2(n-j)-1\). Kleitman's diameter theorem \cite{diam} bounds a family of binary strings of length \(n\) and diameter at most \(2b+1<n\) by \(2\sum_{\ell=0}^b\binom{n-1}{\ell}\). Diameter one follows directly since three distinct binary strings cannot all have pairwise distance one. The endpoint diameter \(n-1\) also follows by complementary pairs. Taking \(b=n-j-1\) gives
 \[
  \Prob(Y\ge j)\le 2^{-(n-1)}\sum_{\ell=0}^{n-j-1}\binom{n-1}{\ell}
  =\Prob(B_{n-1}\ge j),\qquad B_{n-1}\sim p_{n-1}.
 \]
-Both variables are symmetric about \((n-1)/2\). Thus the absolute deviation of \(Y\) from that point is stochastically dominated by the binomial deviation. The score \(G_{n-1}\) increases with this deviation, so its expectation is at most its binomial expectation, zero.
+This tail comparison for positive threshold is also Ordentlich's signed interval comparison as stated by Yu \cite[Lemma 1.1]{yu}, by symmetry with index \(n-j\). Threshold zero follows by symmetry when no integer is attained. The additional step here is the loss at integer hits. Both variables are symmetric about \((n-1)/2\). Thus the absolute deviation of \(Y\) from that point is stochastically dominated by the binomial deviation. The score \(G_{n-1}\) increases with this deviation, so its expectation is at most its binomial expectation, zero.
 
 Now perturb one unsaturated coefficient by \(+\eta\) and \(-\eta\). Finiteness permits a single \(\eta>0\) for which both perturbed vectors remain admissible, avoid every integer and leave all formerly noninteger values in the same intervals. An original integer is interior, and its two new values lie on opposite sides. Averaging the two bounds and using \eqref{jump} proves the asserted loss. Saturated coefficients give \(T\sim p_n\) directly.
 \end{proof}
@@ -118,7 +118,7 @@ The crossing term cannot be inferred by applying the sign lemma to arbitrary ind
 \begin{thebibliography}{9}
 \bibitem{K} M. Kova\v{c}evi\'c. On the maximum entropy of a sum of independent discrete random variables. \href{https://arxiv.org/abs/2008.01138}{arXiv:2008.01138}, Sec.~2.
 \bibitem{ternary} M. Kova\v{c}evi\'c. Maximum entropy of sums of independent ternary random variables. \href{https://arxiv.org/abs/2605.11831}{arXiv:2605.11831}, Theorem 7.
-\bibitem{yu} Y. Yu. Maximum entropy for sums of symmetric and bounded random variables, a short derivation. IEEE Trans. Inform. Theory 54 (2008).
+\bibitem{yu} Y. Yu. Maximum entropy for sums of symmetric and bounded random variables, a short derivation. \href{https://doi.org/10.1109/TIT.2008.917660}{IEEE Trans. Inform. Theory 54 (2008)}.
 \bibitem{diam} Y. Wu et al. Stabilities of the Kleitman diameter theorem. \href{https://arxiv.org/abs/2411.08325}{arXiv:2411.08325}, introduction.
 \end{thebibliography}
 \end{document}

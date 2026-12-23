@@ -126,6 +126,13 @@ A row or column & 4 & \(3+\sqrt5\)\\
 For example a full row gives eigenvalue 2, while its transformed set is a column with eigenvalue \((3+\sqrt5)/2\). For \(m=2k\), \(W_m(S)\) is the sum of the entries of \((M_0M_1)^k\). It is at least \(\rho(S)^k\) by the maximum row sum bound and at most \(O_S((k+1)\rho(S)^k)\) by the two-dimensional Jordan form. For \(m=2k+1\), the additional factor \(M_0\) multiplies the sum by a factor between one and two. For each maximizing shape both matrices of two-step transitions have distinct eigenvalues, so the polynomial factors are unnecessary there. All other products have smaller exponential base, which absorbs their polynomial factors. Summing sixteen upper bounds and taking one maximizing lower bound proves the theorem.
 \end{proof}
 
+\paragraph{A leading term.}
+With \(F_1=F_2=1\) the Fibonacci numbers, the argument yields
+\[
+ N(m,m)=4\big(2^{\lfloor m/2\rfloor}+2^{\lceil m/2\rceil}\big)F_{m+3}+O(2^m).
+\]
+Indeed a row allows either transition at each index of one parity, forcing a flip elsewhere. The number of words is twice two to the power of the number of free transitions. A column forbids two consecutive copies of one bit. Splitting by the last bit gives \(F_{m+3}\) words of length \(m+1\). The involution \(S\mapsto S^*\) pairs each row with a column. Summing the four corresponding products gives the displayed main term. In an overlap of two different maximizing products both records are restricted to at most one cell. Each side then has at most \(O(m)\) choices by the trace calculation. Of the remaining shapes, the empty and full records give a combined product of order \(2^m\), with no Jordan factor since the two-step matrices are the identity and a rank-one matrix respectively. All other products have strictly smaller exponential rate.
+
 \section{An estimate without exact exchange symmetry}
 
 For an arbitrary square-free graph let \(p_i\) denote its retained fraction in direction \(i\). Choose a uniform face in directions \(i,j\). Let \(D_{ij}\) be the expected number of mismatches when the two lower edges are compared and the two upper edges are compared, divided by two. Under transposition symmetry both comparisons always agree. If \(r\) of the four edges are retained and there are \(d\) mismatches, then \(r\le2+d\). Indeed \(r=3\) forces a mismatch, and \(r=4\) is excluded. Averaging gives

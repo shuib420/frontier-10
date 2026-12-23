@@ -18,7 +18,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-Kalmanovich and Nivasch lift planar configurations to spatial sets meeting an even number of parallel lines in every direction. They ask whether such sets can grow with only boundedly many directions of odd plane count. We count these exceptional directions in their lifts after raising all absolute scales to a common positive power. Outside finitely many powers the answer is a sum of three terms determined by the seed and additive triples of logarithmic scales. Geometric progressions minimize the count, and sum-free logarithms maximize it. The minimum is at least a constant times the square of the lifted size, uniformly over the seed. Special powers can decrease the count, as their published forty-point example illustrates.
+Kalmanovich and Nivasch lift planar configurations to spatial sets meeting an even number of parallel lines in every direction. They ask whether such sets can grow with only boundedly many directions of odd plane count. We count these exceptional directions in their lifts after raising all absolute scales to a common positive power. Outside finitely many powers the answer is a sum of three terms determined by the seed and additive triples of logarithmic scales. Positive exponents of the form \(a,2a,\ldots,ma\) minimize the generic count. Sum-free positive exponents maximize it. The minimum is at least a constant times the square of the lifted size, uniformly over the seed. Special powers can decrease the count, as their published forty-point example illustrates.
 \end{abstract}
 
 \section{Directions and the count}
@@ -41,7 +41,7 @@ There is a nonnegative integer \(B(P)\), computed in Section~\ref{two}, such tha
 \begin{equation}\label{count}
  H_s=1+mB(P)+4t\big[6m(2m-1)-2T\big].
 \end{equation}
-In particular these sets are line-all-even. For fixed \(P,m\) the sharp bounds on the generic count are
+In particular the lifts are line-all-even for generic \(s\). For fixed \(P,m\) the sharp bounds on the generic count are
 \[
  1+mB(P)+24tm^2\ \le H_s\le\ 1+mB(P)+24tm(2m-1).
 \]
@@ -119,7 +119,9 @@ Use the seed of \cite[Eq.~(1)]{lift},
 \[
  P=\{(0,-1),(3,-1),(-4,0),(0,0),(6,0),(-1,1),(2,1),(0,2)\}.
 \]
-It has \(t=54\). The distinct arrays in Section~\ref{two} have respectively three, four and five nonisolated vertices with frequencies \(592,12,8\), giving \(B(P)=600\). The table compares the generic formula with direct counts at \(b=e^s\). Here \(L\) counts secant directions, and \(M\) counts projective normals to noncollinear triples of the lift.
+It has \(t=54\). One must check line parity at exceptional powers before computing a finite answer. For \(A=\{1\}\) and \(e^s=2\), the direction \(v=(0,1,1)\) gives 31 occupied lines. Indeed for the five scales \(k\in\{1,2,-2,1/2,-1/2\}\) the pairs \((kx,k(y-1))\) give 31 distinct values. The three seed images off the axes have distinct slopes, each contributing five pairs. Each axis contributes eight pairs, with nonzero coordinate in \(\{\pm1/2,\pm1,\pm2,\pm4\}\). Their equality is precisely equivalence along \(v\). Infinitely many functionals vanishing on \(v\) separate these lines, so \(H_s\) is infinite in this case.
+
+ The distinct arrays in Section~\ref{two} have respectively three, four and five nonisolated vertices with frequencies \(592,12,8\), giving \(B(P)=600\). The table compares the generic formula with direct counts at \(b=e^s\). Here \(L\) counts secant directions, and \(M\) counts projective normals to noncollinear triples of the lift.
 \begin{center}
 \begin{tabular}{ccccrrr}
 \toprule

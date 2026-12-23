@@ -2,11 +2,9 @@
 
 **Status on 24 December 2026.** This repository is private. No paper has been submitted, assigned a human author or licensed for redistribution.
 
-| Draft | Main review question | Suggested subject to check |
-|---|---|---|
-| [Urn](../papers/urn/main.tex) | Is there a direct prior proof for this precise starting condition and stopping event? Verify the weighted extension and the shared assumptions behind the two numerical computations. | Probability, math.PR |
-| [Gaussian shells](../papers/shells/main.tex) | Independently check the smoothing estimate, the example and prior work on dimension-dependent sphere counts. The matching example applies to the general class. The optimizer question remains open. | Mathematical statistics, math.ST |
-| [Study](../papers/study/main.tex) | Confirm the scope amendment and timing against the records. Check attribution for the historical controls. Keep model ratings separate from human behavior. | Research evaluation or AI methods, depending on venue |
+The [ten-paper review table](../followup/README.md) records the main question for a specialist on each draft. Prioritize [the increasing subsequences argument](../papers/subsequences/main.pdf). A referee should assess its uniform approximation, martingale estimates, embedding and relation to the published question before any claim of a solution. The [urn](../papers/urn/main.pdf) is a good independent check of the study's original timed claim.
+
+For the [study](../papers/study/main.tex), confirm the scope amendments, citations, timing and sample counts against the private records. Keep the descriptive model ratings separate from human behavior. The monograph is a dissertation-style research draft. It has no university affiliation, examination or acceptance. Its question-level study, selected mathematical developments and prospective replication design have distinct evidentiary status.
 
 ## Before sending
 
