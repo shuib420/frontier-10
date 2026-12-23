@@ -1,0 +1,149 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.04in,letterpaper]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{13pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\author{\small Research draft for review \(\boldsymbol{\cdot}\) Human authorship pending}
+\date{24 December 2026}
+\title{Odd projection counts in multiplicative lifts\\[3pt]\large A sharp quadratic bound for generic dilations of the layer scales}
+\begin{document}
+\maketitle
+\begin{abstract}
+Kalmanovich and Nivasch lift planar configurations to spatial sets meeting an even number of parallel lines in every direction. They ask whether such sets can grow with only boundedly many directions of odd plane count. We count these exceptional directions in their lifts after raising all absolute scales to a common positive power. Outside finitely many powers the answer is a sum of three terms determined by the seed and additive triples of logarithmic scales. Geometric progressions minimize the count, and sum-free logarithms maximize it. The minimum is at least a constant times the square of the lifted size, uniformly over the seed. Special powers can decrease the count, as their published forty-point example illustrates.
+\end{abstract}
+
+\section{Directions and the count}
+A finite nonempty set is \emph{all-even} if every nonzero linear functional takes an even number of distinct values on it. In three dimensions these values index occupied parallel planes. Functionals proportional by a nonzero real scalar represent one direction. Seoane-Sep\'ulveda's question asks if there is any all-even set in three dimensions \cite{KN}. A necessary condition, called \emph{line-all-even}, is that the number of occupied lines parallel to any fixed direction be even. Indeed, a generic functional vanishing on the direction separates the occupied lines.
+
+Kalmanovich and Nivasch \cite[Lemmas 2.1--2.2]{lift} give a multiplicative construction for the line condition. They report families with \(O(N^2)\) odd plane directions and ask if \(O(1)\) is possible \cite[Problem 5.6]{lift}. We examine the following variation within their construction. Let \(P\subset\mathbb R^2\) be all-even, \(p=|P|\), and let \(t\) count its unordered noncollinear triples. For a finite nonempty \(A\subset(0,\infty)\), put
+\[
+ m=|A|,\qquad D=A\cup(-A),\qquad
+ T=|\{(d,e)\in D^2:d-e\in D\}|.
+\]
+For \(s>0\) define
+\[
+ K_s=\{1\}\cup\{\pm e^{sd}:d\in D\},\qquad
+ S_s=\{(kx,ky,k):(x,y)\in P,\ k\in K_s\}.
+\]
+The seed spans the plane, since otherwise some projection is constant. Hence \(S_s\) spans space and has size \(N=(4m+1)p\). Write \(H_s\) for its number of odd plane directions.
+
+\begin{theorem}\label{main}
+There is a nonnegative integer \(B(P)\), computed in Section~\ref{two}, such that for all but finitely many \(s>0\),
+\begin{equation}\label{count}
+ H_s=1+mB(P)+4t\big[6m(2m-1)-2T\big].
+\end{equation}
+In particular these sets are line-all-even. For fixed \(P,m\) the sharp bounds on the generic count are
+\[
+ 1+mB(P)+24tm^2\ \le H_s\le\ 1+mB(P)+24tm(2m-1).
+\]
+Equality on the left holds exactly for \(A=\{a,2a,\ldots,ma\}\). Equality on the right holds exactly when \(A\) contains no solution of \(a+b=c\), allowing \(a=b\).
+\end{theorem}
+
+Here and below generic means outside a finite set depending on \(P,A\). The conclusion about lines follows from finiteness of \(H_s\). An odd count of lines in one direction would give infinitely many separating functionals with odd plane count. The vertical functional always has \(4m+1\) levels. Thus the question within this family is how many more odd directions must occur.
+
+\section{A graph on distinct values}
+Write the functional on the lift as \((kx,ky,k)\mapsto kf(x,y)\), where \(f\) is a nonzero affine form. A constant \(f\) gives the vertical direction. Otherwise \(X=f(P)\) has even size. On \(X\) form a simple graph joining two nonzero values if their absolute ratio lies in \(\{e^{sd}:d\in D\}\). In particular zero is isolated.
+
+\begin{lemma}\label{graph}
+The parity of \(|K_s X|\) equals that of the number of nonisolated vertices. If this number is odd there are distinct \(a,b,c\in P\) with, after scaling,
+\begin{equation}\label{star}
+ f(a)=1,\qquad f(b)=\epsilon e^{sd},\qquad f(c)=\eta e^{se},
+ \qquad d,e\in D,\quad \epsilon,\eta\in\{1,-1\},
+\end{equation}
+where the last two values differ.
+\end{lemma}
+\begin{proof}
+The contribution from all scales except \(1\) is symmetric under negation and contains zero exactly when \(X\) does. Adding \(X\) introduces just the isolated nonzero values. Thus the parity is that of all isolated vertices, which agrees with that of their complement. A graph of maximum degree one has an even number of nonisolated vertices. Otherwise a vertex and two neighbors give \eqref{star}.
+\end{proof}
+
+For generic \(s\), all tests of these candidate triples can be carried out formally. Use symbols \(Z^r\) for real \(r\), multiplied by adding exponents. A nonzero finite sum of distinct such powers with real coefficients has only finitely many zeros on substituting \(Z^r=e^{sr}\). Divide by the term of least exponent and apply Rolle's theorem and induction to the derivative. The same observation applies to comparisons of quotients after clearing denominators.
+
+No collinear triple supports \eqref{star} generically. For \(d\ne e\) the three monomials are linearly independent. For \(d=e\) the opposite values at \(b,c\) force the whole line through them to have values proportional over \(\mathbb R\) to \(Z^d\), excluding \(1\). Each noncollinear triple specifies a unique formal affine form by interpolation. There are finitely many such forms. Whether two values coincide, whether a value is zero, whether two values are adjacent, and whether two forms are proportional can all be tested by finite sums as above, using cross products for proportionality. Excluding the finite union of exceptional powers makes every test agree with the formal test. This justifies counting formal projective classes for the rest of the proof.
+
+\begin{lemma}\label{span}
+If two candidate value arrays on \(P\) are proportional over the fraction field of the formal sums, their proportionality factor is a nonzero real scalar times a monomial. In particular, their sets of exponents differ by a translation.
+\end{lemma}
+\begin{proof}
+Each array contains a monomial as an entry and all its entries are finite sums. The factor and its inverse are therefore finite sums. In a product the largest exponents add, and so do the smallest, since each extreme term has a unique source. A product equal to \(1\) forces both exponent ranges to have width zero. This argument also shows that the formal sums have no zero divisors.
+\end{proof}
+
+\section{Three distinct exponents}
+Suppose \(d\ne e\) in \eqref{star}. Every point has a unique affine combination of the three anchors. Its value has exactly the corresponding nonzero coefficients as its support, up to signs. In particular the values are distinct, and the only monomial values occur at the three anchors.
+
+An edge translates one support to another by a nonzero element of \(D\). Each vertex supported on two or more exponents has degree at most one. Indeed if a support \(U\) and two distinct nontrivial translates lie in a three-element set, their union has at least \(|U|+2\) elements, by ordering the three translates and considering their maxima. For a fixed translate there is at most one choice of sign, since opposite value arrays at two points would have opposite barycentric coordinates, each summing to one. Thus all edges outside the three anchors are disjoint and contribute even parity. The three monomial vertices are connected and give odd parity.
+
+Conversely, fix an unordered noncollinear triple and order it once. Subtract the first assigned exponent from all three, and choose its sign positive. For the exponent triple \((0,u,v)\) to be connected, at least one anchor must be adjacent to both others. For each choice of central anchor there are \(2m(2m-1)\) ways of assigning its two distinct increments to the others. A triangle was counted three times, and there are \(T\) triangles in this ordering, with \(u,v,u-v\in D\). Hence the number of connected assignments is
+\[
+ 3\cdot 2m(2m-1)-2T .
+\]
+Each permits four relative sign choices. The three monomial points recover the triple and Lemma~\ref{span} makes the normalization unique. This gives the last term of \eqref{count}.
+
+\section{Two exponents and the seed coefficient}\label{two}
+The remaining case in \eqref{star} has two opposite neighbors. Normalize its support to \(\{0,r\}\) by a monomial shift, where \(r\in A\). Write the array as \(U(q)+Z^r V(q)\) for \(q\in P\), with \(U,V\) real affine forms. Here is a finite computation of \(B(P)\) independent of \(r\).
+
+\begin{enumerate}
+\item For each unordered pair \(a,b\) and each \(c\) off their line, interpolate the two coordinates of \((U,V)\) at \(a,b,c\) from
+\[
+ (1,0),\quad(-1,0),\quad(0,\pm1).
+\]
+Include both signs and both choices of swapping the two coordinates simultaneously at every point.
+\item Retain the arrays \(((U(q),V(q)))_{q\in P}\) up to a common nonzero real factor, discarding duplicates.
+\item For each array, let \(L_j,R_j\) count points represented by \((\pm j,0)\) and \((0,\pm j)\), respectively, for \(j>0\). Count this array once toward \(B(P)\) if
+\[
+ \sum_{j:\ L_jR_j>0}(L_j+R_j)\equiv 1\pmod 2.
+\]
+\end{enumerate}
+
+The interpolation is an invertible affine map into the coefficient plane, so all values are distinct. Only the two singleton supports can be shifted into each other. Their graph consists of complete bipartite graphs at the matched magnitudes \(j\), with all other points isolated. The last step is precisely Lemma~\ref{graph}. Every two-exponent candidate occurs in the list because its opposite pair can be used first. By Lemma~\ref{span}, different \(r\)'s are disjoint, and for a fixed \(r\) only common real factors are possible. Thus the contribution is \(mB(P)\), completing the count.
+
+\section{Extrema and the size of the obstruction}
+Write \(A=\{a_1<\cdots<a_m\}\). The number of ordered positive solutions to \(x+y=z\) in \(A\) is
+\[
+ R=\sum_{i=1}^m |\{j<i:a_i-a_j\in A\}|\le\binom m2.
+\]
+For \(d,e\) both positive, \(d-e\in D\) gives \(2R\) possibilities. The same holds for both negative, and opposite signs contribute \(2R\) more. Thus \(T=6R\). Equality in the upper bound for \(R\) means closure under positive differences. Repeated subtraction of \(a_1\) shows that every element is a multiple of \(a_1\), and starting from the maximum shows that no multiple is skipped. Conversely this progression realizes equality. At the other extreme \(R=0\) exactly for sum-free sets, for instance any finite subset of \((1,2)\). Substitution proves Theorem~\ref{main}.
+
+In particular \(H_s\ge (8/75)N^2\) generically. To see this, start with three noncollinear points. Adding a point to \(j\) existing points creates at least \(j-1\) new noncollinear triples, since the lines through the new point partition the old points into at least two groups and there are at least \(j-1\) cross-group pairs. Thus \(t\ge\binom{p-1}{2}\ge p^2/9\) for \(p\ge3\), and \(N\le5mp\). For a fixed seed the order in \(N\) is sharp. When the seed varies, the formula retains the actual triple count, which can give a larger bound.
+
+\section{An exceptional forty-point set}
+Use the seed of \cite[Eq.~(1)]{lift},
+\[
+ P=\{(0,-1),(3,-1),(-4,0),(0,0),(6,0),(-1,1),(2,1),(0,2)\}.
+\]
+It has \(t=54\). The distinct arrays in Section~\ref{two} have respectively three, four and five nonisolated vertices with frequencies \(592,12,8\), giving \(B(P)=600\). The table compares the generic formula with direct counts at \(b=e^s\). Here \(L\) counts secant directions, and \(M\) counts projective normals to noncollinear triples of the lift.
+\begin{center}
+\begin{tabular}{ccccrrr}
+\toprule
+\(A\)&\(b\)&\(N\)&\(L\)&\(M\)&Generic&Observed\\
+\midrule
+\(\{1\}\)&\(4/3\)&40&266&3217&1897&1752\\
+\(\{1\}\)&101&40&270&3447&1897&1897\\
+\(\{1,2\}\)&101&72&494&11959&6385&6385\\
+\(\{1,3\}\)&101&72&606&16863&8977&8977\\
+\(\{1,2,3\}\)&101&104&718&25655&13465&13465\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first row uses the published scales divided by \(12\). For direct verification, \texttt{check.py} clears denominators and tests line parity for every secant direction \(v\) by counting distinct cross products \(v\times q\). Other directions give \(N\) lines. It then counts levels for each of the \(M\) normals. This suffices by \cite[Prop.~5.5]{lift}. Indeed, if every level of a functional is collinear, its total loss from \(N\) is a sum of line-count losses over the distinct directions of its nonsingleton levels. Each loss is even, since lines in those directions stay in a level. The computation uses integer arithmetic throughout.
+
+The first row shows why the exceptional powers matter. The theorem gives no uniform quadratic bound at specially chosen powers. Neither boundedly many odd directions in arbitrary line-all-even sets nor the existence of an all-even set in space is decided here.
+
+\paragraph{Provenance.}
+GPT-family agents prepared the argument, exposition and code following the G10 projection question in the project archive. The graph count and the tests here are follow-up work. The lifting construction and seed are due to Kalmanovich and Nivasch. No priority, formal verification or human review is claimed.
+
+\begin{thebibliography}{9}
+\bibitem{KN} D. Kalmanovich and G. Nivasch. All-even sets in \(\mathbb R^2\) and \(\mathbb R^3\).
+\href{https://arxiv.org/abs/2610.38864}{arXiv:2610.38864}, 2026.
+\bibitem{lift} D. Kalmanovich and G. Nivasch. Line-all-even sets in all dimensions.
+\href{https://arxiv.org/abs/2612.11566}{arXiv:2612.11566}, v1, 2026.
+\end{thebibliography}
+\end{document}

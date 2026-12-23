@@ -1,0 +1,190 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.04in,letterpaper]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{13pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\author{\small Research draft for review \(\boldsymbol{\cdot}\) Human authorship pending}
+\date{24 December 2026}
+\title{Trimming and repairing blocking sets\\[3pt]\large A logarithmic bound with leading constant \(e\) in arbitrary finite planes}
+\begin{document}
+\maketitle
+\begin{abstract}
+In every projective plane of order \(q\), some point set meets each line at least once and at most \(e\log q-\tfrac12\log\log q+O(1)\) times. More generally, prescribing a fixed minimum of \(r\) points increases the bound by \((e-1)(r-1)\log\log q+O_r(1)\). We sample points independently, trim excess points on crowded lines, and fill remaining deficits by a greedy rule. The main estimate bounds simultaneous deletions on a given line even when many of the lines causing the deletions are concurrent. The proof works for linear set systems and allows a prescribed set of unavailable points. The absolute-constant question remains open in this work.
+\end{abstract}
+
+\section{The bounds}
+All logarithms are natural. A projective plane of order \(q\) has \(q^2+q+1\) points and as many lines. Each point lies on \(q+1\) lines, each line has \(q+1\) points, and distinct lines meet once. A blocking set meets every line. Erd\H{o}s asked for an absolute upper bound on the number of points per line one must allow in such a set, uniformly over the planes \cite[p.~247]{ESS}.
+
+\begin{theorem}\label{plane}
+Fix an integer \(r\ge1\). In every plane of order \(q\) there is a point set \(S\) such that on every line \(F\),
+\[
+ r\le |S\cap F|\le e\log q+
+ \big((e-1)(r-1)-\tfrac12\big)\log\log q+O_r(1),
+\]
+provided \(q+1\ge r\). Moreover
+\[
+ |S|=q\big(\log q+(r-1)\log\log q+O_r(1)\big).
+\]
+\end{theorem}
+
+For \(r=1\), the corollary on p.~255 of Erd\H{o}s, Silverman and Stein \cite{ESS} gives an upper bound \(c\log q\) for any fixed \(c>2e\) and sufficiently large \(q\). A different approach uses conics in Galois planes of odd order and yields any \(c>2/\log 2\), as discussed by Asgarli, Ghioca and Yip \cite[Sec.~1]{AGY}. Some special classes of planes admit constant bounds \cite[Sec.~1]{AGY}. Our comparison concerns the stated logarithmic results. We make no claim of priority or optimality.
+
+The proof exploits the fact that two distinct lines have at most one common point. Call a family of finite sets with this property \emph{linear} and call its members lines. Put
+\[
+ L=\log q,\qquad b=r-1,\qquad \mu=L+b\log L,\qquad
+ K=\left\lceil eL+\big((e-1)b-\tfrac12\big)\log L+A\right\rceil .
+\]
+The auxiliary constant \(A\ge0\) will be chosen after all other constants.
+
+\begin{theorem}\label{linear}
+Fix \(r\ge1\) and \(B\ge2\). For sufficiently large \(q\), let a linear family have at most \(Bq^2\) lines, each point on at most \(Bq\) lines, with
+\[
+ q-Bq/L\le |F|\le q+1
+\]
+for each line. There is a choice of \(A=A(r,B)\) for which some point set meets every line between \(r\) and \(K\) times, inclusive.
+\end{theorem}
+
+For example, one may first forbid any points of a projective plane provided each line loses at most \(Bq/L\) points. The truncated lines still satisfy the hypotheses for large \(q\). Similarly the result applies to affine planes. The estimates below hold for fixed \(A\) and all sufficiently large \(q\), where the starting value of \(q\) may depend on \(A\). Constants denoted by \(C\) may change from line to line and depend only on \(B,r\), unless indicated otherwise.
+
+\section{Sampling and local estimates}
+Select each point independently with probability \(p=\mu/q\), obtaining \(R\). Put \(X_F=|R\cap F|\). Independently on each line, conditional on \(R\), mark a uniformly random subset of \((X_F-K)_+\) of its selected points, where \(u_+=\max(u,0)\). Delete the union of the marked sets to obtain \(T\). Thus \(T\) meets no line more than \(K\) times. The choices on different lines all use the original sample.
+
+We first record an estimate that retains the factor \(L^{-1/2}\) in a tail probability. This factor accounts for the negative half in the coefficient of \(\log L\).
+
+\begin{lemma}\label{local}
+If \(W\) is binomial with parameters \(m,p\), \(q/2\le m\le q+1\), then for every integer \(j\),
+\[
+ \Prob(W=j)\le \frac{C e^{-A}}q\,e^{K-j}.
+\]
+In particular, for each integer \(z\ge0\),
+\begin{align}
+ \E[(W+z+1-K)_+]&\le C e^{-A} e^z/q,\label{excess}\\
+ \E[4^{\min(W,K)-K}]&\le C e^{-A}/q.\label{potest}
+\end{align}
+\end{lemma}
+\begin{proof}
+Write \(p'=ep/(1+(e-1)p)\). The binomial mass at \(j\) is \(e^{-j}(1+(e-1)p)^m\) times the mass at \(j\) for parameters \(m,p'\). The latter mass is \(O(L^{-1/2})\) uniformly. Indeed, extracting its coefficient by integration on the unit circle bounds it by
+\[
+ \frac1{2\pi}\int_{-\pi}^{\pi}
+ \exp\big(-2mp'(1-p')\sin^2(t/2)\big)\,dt=O(L^{-1/2}),
+\]
+since \(mp'(1-p')\) is of order \(L\) and \(|\sin(t/2)|\ge |t|/\pi\). Now
+\[
+ (e-1)mp-K\le (e-1)\mu-K+o(1)
+ \le -L+\tfrac12\log L-A+o(1).
+\]
+This proves the first assertion. For \eqref{excess} take \(j=K-z+d\), \(d\ge0\), and sum using \(\sum_{d\ge0}(d+1)e^{-d}<\infty\). For \eqref{potest}, sum above \(K\) with ratio \(1/e\) and below \(K\) with ratio \(e/4\).
+\end{proof}
+
+\section{How many points can other lines delete?}
+Consider one line \(F\). Condition on the sample on \(F\) and its own marks. This leaves the sample off \(F\) independent with parameter \(p\). A point retained locally can still be lost through a mark on another line.
+
+\begin{lemma}\label{joint}
+Put \(h=\lfloor L/2\rfloor\). For any \(1\le t\le h\) distinct locally retained points \(x_1,\ldots,x_t\) of \(F\), the conditional probability that all are marked by other lines is at most
+\[
+ 2\left(\frac{C e^{-A}}L\right)^t.
+\]
+\end{lemma}
+\begin{proof}
+Choose a witness line \(F_i\ne F\) through each \(x_i\). These lines are distinct by linearity, and there are at most \((Bq)^t\) choices. Let \(H\) consist of the points off \(F\) on at least two witness lines. For \(y\in H\) write \(d_y\) for its multiplicity. Then
+\[
+ |H|\le\sum_{y\in H}\binom{d_y}2\le\binom t2,\qquad 2\le d_y\le t.
+\]
+Reveal the sample on \(H\). Write \(z_i=|R\cap H\cap F_i|\). The number \(W_i\) of selected points on \(F_i\) outside \(F\cup H\) is binomial on at least \(q-Bq/L-1-(t-1)\ge q/2\) trials. The sets used for these counts are disjoint, so the \(W_i\) are conditionally independent.
+
+Given \(W_i\), the probability of the specified mark on \(F_i\) is
+\[
+ \frac{(1+z_i+W_i-K)_+}{1+z_i+W_i}
+ \le \frac{(1+z_i+W_i-K)_+}{K}.
+\]
+Using independence of the marking choices and \eqref{excess}, the probability of all specified marks, still conditional on the sample on \(H\), is at most
+\[
+ \left(\frac{C e^{-A}}{qK}\right)^t \exp\left(\sum_i z_i\right).
+\]
+Averaging the last factor gives
+\[
+ \prod_{y\in H}\big(1+p(e^{d_y}-1)\big)
+ \le \exp\big(p t^2 e^t\big)\le 2
+\]
+for large \(q\), since \(e^t\le\sqrt q\). This estimate also covers full concurrency. Sum over the witness choices and use \(K\ge L\).
+\end{proof}
+
+\begin{lemma}\label{def}
+For \(D(T)=\sum_F(r-|T\cap F|)_+\), one has \(\E D(T)\le Cq\).
+\end{lemma}
+\begin{proof}
+Fix \(F\). If \(X_F\ge b+h\), select any \(b+h\) of the locally retained points by a fixed ordering, possible since \(K\ge b+h\). To finish with at most \(b\) points, some \(h\) of these must be marked by other lines. By Lemma~\ref{joint} this case contributes at most
+\[
+ 2\binom{b+h}{h}(C/L)^h=o(q^{-1})
+\]
+to the probability of a deficient line.
+
+For \(s=X_F<b+h\), all \(s\) points survive the local trim. Write \(m=|F|\) and \(\nu=mp/(1-p)\). The probability of \(X_F=s\) is at most \(e^{-mp}\nu^s/s!\). Conditional on this count and the sampled points, if at most \(b\) remain, then for some \(0\le j\le\min(b,s)\) all but a designated \(j\) are marked externally. When \(s>b\) it suffices to take \(j=b\), and otherwise take \(j=s\). In these cases \(s-j\le h\). Applying the lemma, allowing a trivial bound of 2 for zero marks, and extending the resulting positive sums gives
+\[
+ 2e^{-mp}\sum_{j=0}^b\frac{\nu^j}{j!}
+ \sum_{d\ge0}\frac{(C\nu/L)^d}{d!}
+ =O(q^{-1}).
+\]
+Here \(mp\ge\mu-O_B(1)\), \(\nu=O(L)\), and \(e^{-\mu}=q^{-1}L^{-b}\). Multiply by \(r\) and sum over at most \(Bq^2\) lines.
+\end{proof}
+
+\section{Filling the deficits}
+For a point set \(U\) define
+\[
+ \Phi(U)=\sum_F 4^{|U\cap F|-K}.
+\]
+Every line already at capacity contributes one unit. By \eqref{potest} and \(|T\cap F|\le \min(X_F,K)\), we have \(\E\Phi(T)\le C e^{-A}q\).
+
+\begin{lemma}\label{repair}
+Fix \(M>0\). If \(D(T)\le Mq\), \(\Phi(T)\le q e^{-6M}/8\), and all initial counts are at most \(K\), one can add at most \(Mq\) points so that all counts lie in \([r,K]\), for large enough \(q\).
+\end{lemma}
+\begin{proof}
+With current set \(U\), choose a deficient line \(F\). There are at least \(q/2\) candidates \(x\in F\setminus U\). Minimize
+\[
+ w(x)=\sum_{G\ne F,\ x\in G}4^{|U\cap G|-K}.
+\]
+Each other line contributes to at most one candidate. Thus \(\min w(x)\le 2\Phi(U)/q\). Whenever \(\Phi(U)<q/2\), a minimizer avoids all saturated lines. Adjoin that point. The new potential satisfies
+\[
+ \Phi(U\cup\{x\})\le(1+6/q)\Phi(U)+3\cdot 4^{b-K}.
+\]
+The total deficit drops by at least one. Through \(Mq\) steps the iterated bound is at most
+\[
+ e^{6M}\big(\Phi(T)+3Mq\,4^{b-K}\big)<q/2
+\]
+for large \(q\). Induction therefore validates every step until all deficits vanish.
+\end{proof}
+
+\begin{proof}[Proof of Theorems~\ref{linear} and \ref{plane}]
+First choose \(M\) large enough that \(\Prob(D(T)>Mq)\le1/8\) by Lemma~\ref{def}. Then choose \(A\) sufficiently large that \(\Prob(\Phi(T)>qe^{-6M}/8)\le1/8\), again by Markov's inequality. These choices are possible in this order because the deficit estimate is uniform in fixed \(A\ge0\). Lemma~\ref{repair} proves Theorem~\ref{linear}.
+
+In the plane, \(\E|R|=q\mu+O(\mu)\) and \(\operatorname{Var}|R|=O(q\mu)\). Thus \(|R|=q\mu+O(q)\) except with probability \(o(1)\). The total number of marks has expectation \(O(q)\) by \eqref{excess} with \(z=0\). With failure probability at most \(1/8\) it too is \(O(q)\). All four requirements therefore hold together with positive probability. The deletions and repairs each change the size by \(O(q)\). This proves Theorem~\ref{plane} for large \(q\). The remaining orders with \(q+1\ge r\) can use all points, enlarging the constants.
+\end{proof}
+
+\section{Scope and checks}
+The sampling mean is near the point where the expected number of lines below the prescribed minimum is of order \(q\). The repair argument can afford that many insertions because a change on one line affects each other line at most once across all its candidate points. Trimming every sampled point on an overloaded line would lose the factor \(1/K\) in Lemma~\ref{joint}. The proof gives no uniform constant bound, and the implicit additive constant need not be useful for small planes.
+
+The accompanying \texttt{check.py} checks the greedy step with integer weights, tests the construction in prime-order planes, and computes exact small examples of the conditional marking calculation. These are checks of the mechanism. The asymptotic estimates and the existence theorem rely on the proofs above.
+
+\paragraph{Provenance.}
+GPT-family agents developed the argument, code and exposition for review. The proof has no end-to-end formal verification or human referee approval. The literature comparison is limited to the cited results.
+
+\begin{thebibliography}{9}
+\bibitem{ESS} P. Erd\H{o}s, R. Silverman and A. Stein.
+Intersection properties of families containing sets of nearly the same size.
+\emph{Ars Combinatoria} 15 (1983), 247--259.
+\href{https://users.renyi.hu/~p_erdos/1983-07.pdf}{Author archive}.
+\bibitem{AGY} S. Asgarli, D. Ghioca and C. H. Yip.
+Blocking sets from a union of plane curves.
+\emph{Designs, Codes and Cryptography} (2026).
+\href{https://doi.org/10.1007/s10623-026-01958-z}{doi:10.1007/s10623-026-01958-z}.
+\end{thebibliography}
+\end{document}

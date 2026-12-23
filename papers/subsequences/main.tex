@@ -1,0 +1,237 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.04in,letterpaper]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{13pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\author{\small Research draft for review \(\boldsymbol{\cdot}\) Human authorship pending}
+\date{24 December 2026}
+\title{A polylogarithmic bound for increasing\\subsequences of random walks}
+\newcommand{\F}{\mathcal F}
+\newcommand{\A}{\mathcal A}
+\newcommand{\Z}{\mathbb Z}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a one-dimensional walk with independent identically distributed centered increments of finite positive variance, we obtain an upper bound of order \(\sqrt n\log^2(2n)\) on the expected length of its longest weakly increasing subsequence. This would answer both parts of Question 5.1 of Angel, Balka and Peres. The key estimate concerns occupation of a tube around a nondecreasing function chosen after seeing the path. We approximate this function by predictable rules that change levels after specified numbers of visits. A count of these rules yields a martingale bound. An embedding handles unbounded increments. The lower bound for the simple walk still differs by one logarithm.
+\end{abstract}
+
+\section{Statement and approach}
+For a sequence \(S_0,\ldots,S_{n-1}\) of real numbers let
+\[
+ L_n(S)=\max\{k:0\le i_1<\dots<i_k<n,\ S_{i_1}\le\dots\le S_{i_k}\}.
+\]
+Write \(S_0=0\) and \(S_i=X_1+\cdots+X_i\). All logarithms without a base are natural.
+
+\begin{theorem}\label{main}
+Suppose the \(X_i\) are independent with common law \(\mu\), mean zero and variance \(\sigma^2\in(0,\infty)\). There is a constant \(C_\mu<\infty\) such that for all \(n,k\ge1\) integral,
+\[
+ \Prob\{L_n(S)\ge k\lceil C_\mu\sqrt n\log^2(2n)\rceil\}\le 2^{-k}.
+\]
+Consequently \(\E L_n(S)=O_\mu(\sqrt n\log^2(2n))\). For each \(a>2\), the probability that \(L_n(S)\le\sqrt n(\log n)^a\) tends to one.
+\end{theorem}
+
+Angel, Balka and Peres \cite[Theorems 1 and 2]{ABP} give the upper scale
+\(\sqrt n\exp(O_\mu(\sqrt{\log n\log\log n}))\) and an expectation lower bound of order \(\sqrt n\log n\) for symmetric unit steps. Their Question 5.1 asks whether some fixed logarithmic power suffices for the upper bound, even just for unit steps. We use multiscale occupation estimates as in their work, with an important change in what is counted.
+
+A nondecreasing subsequence lies on a nondecreasing graph. A convex function of the distance from that graph gains a positive expected amount at each contact with a fixed target. The problem is that a graph chosen to maximize contacts uses future information. We approximate all such graphs by a small family of rules that use only the observed past, then bound martingale sums simultaneously over the family. At spatial resolution \(s\), two neighboring levels give identical centered increments unless the walk is in a band of width \(s+O(1)\). We can therefore record a change of level by the number of visits to this band, ignoring all steps outside it.
+
+\section{An independent argument for the simple walk}
+For symmetric unit steps one can first answer the logarithmic-power question using only a deterministic grid. This gives \(\E L_n=O(\sqrt n\log^3(2n))\). The remaining sections prove the sharper Theorem~\ref{main} independently.
+
+Let \(R\) be the least power of two at least \(4\sqrt n\), and write \(L=L_n(S)\). With probability at least \(15/16\) all positions through \(n\) lie in \([-R,R]\), by the maximal inequality for \(S_t^2\). On this event a maximizing subsequence extends to nondecreasing integer labels \(g_t\in[-R,R]\), \(0\le t<n\), by keeping the labels constant between selected indices. There are exactly \(L\) contacts \(S_t=g_t\), since all contacts themselves form an admissible subsequence. Put
+\[
+ U(h)=\sum_{t<n}\operatorname{sgn}(S_t-h_t)X_{t+1},\qquad
+ \operatorname{sgn}(0)=0.
+\]
+For any fixed integer \(a\), the change in \(|S_t-a|\) in one step is \(\operatorname{sgn}(S_t-a)X_{t+1}+\ind_{\{S_t=a\}}\). Telescoping and charging each change in \(g\) by its magnitude gives \(L\le 4R+|U(g)|\).
+
+For \(s=1,2,\ldots,4R\) restricted to powers of two let \(g^s_t=-R+s\lfloor(g_t+R)/s\rfloor\). Then \(g^1=g\), \(g^{4R}=-R\). For a deterministic grid path \(h=g^s\), let \(h'\) be its rounding to mesh \(2s\), and let \(D_t\) be the difference of the two signs in \(U(h)-U(h')\). It is known at time \(t\). Pathwise,
+\[
+ V=\sum_{t<n}D_t^2\le4\sum_{j=0}^s\#\{t<n:S_t=h'_t+j\}\le8sL.
+\]
+Indeed the signs can differ only between the two levels, and contacts with each shifted graph form a nondecreasing subsequence. For any \(\lambda,x>0\),
+\[
+ \Prob\{|U(h)-U(h')|>\lambda V/2+x/\lambda\}\le 2e^{-x}.
+\]
+This follows by iterating \(\E[\exp(\lambda D_tX_{t+1})\mid S_0,\ldots,S_t]=\cosh(\lambda D_t)\le e^{\lambda^2D_t^2/2}\) and using Markov's inequality for both signs.
+
+Put \(J=\log_2(4R)\). For each \(s<4R\) at most \((n+1)^{2R/s}\) paths \(h\) occur, since one can specify when each grid boundary is first reached or passed. Use
+\[
+ \lambda=(8sJ)^{-1},\qquad x=(2R/s)\log(n+1)+\log(32J).
+\]
+A union bound costs at most \(1/16\) over all paths and scales. Only now select \(g\) from the observed walk. The total of the variance terms is at most \(L/2\). Summing \(x/\lambda\) costs \(O(RJ^2\log(2n))\), using \(\sum_{s<4R}s<4R\) on dyadic scales. Finally \(\E U(-R)^2\le n\) by orthogonality, so \(|U(-R)|\le4\sqrt n\) except with probability \(1/16\). Thus with probability at least \(13/16\),
+\[
+ L\le4R+4\sqrt n+L/2+O(RJ^2\log(2n)).
+\]
+This proves a median bound of order \(\sqrt n\log^3(2n)\). If \(h\) is an integer with \(\Prob(L\ge h)\le1/2\), cut after the first prefix attaining \(h\). To obtain \(kh\) contacts, at least \((k-1)h\) must then come from the remainder, which after translation uses fresh increments. Induction gives \(\Prob(L\ge kh)\le2^{-k}\). Summation gives the asserted expectation bound.
+
+\section{A bounded martingale and its contacts}
+Let \(Y=(Y_t)_{t\ge0}\) be a real martingale for a filtration \((\F_t)\), started at zero. Assume, for a constant \(v>0\), that
+\begin{equation}\label{hyp}
+ |Y_{t+1}-Y_t|\le1,\qquad
+ \E[(Y_{t+1}-Y_t)^2\mid\F_t]\ge v .
+\end{equation}
+A rule \(h\) is called predictable here if its level \(h_t\) for the step from \(t\) to \(t+1\) is \(\F_t\)-measurable. Define
+\[
+ T_p=\max_{g_0\le\cdots\le g_{p-1},\ g_t\in\Z}
+       \sum_{t=0}^{p-1}\ind_{\{|Y_t-g_t|\le1\}},\qquad T_0=0.
+\]
+The maximum is attained since scores are integers between 0 and \(p\). Rounding selected values down and extending the labels monotonically to the other times gives \(L_p(Y)\le T_p\). Also \(T_{p+1}-T_p\in\{0,1\}\). We repeatedly use the pathwise bound
+\begin{equation}\label{band}
+ \#\{t<p:Y_t-h_t\in [a,b]\}\le(b-a+1)T_p
+ \quad (a,b\in\Z,\ a\le b)
+\end{equation}
+for any nondecreasing integer labels \(h_t\). Indeed each integer shift \(h_t+j\), \(a\le j\le b\), accounts for at most \(T_p\) contacts and the shifts cover the interval.
+
+\begin{lemma}\label{mart}
+For every fixed \(\epsilon\in(0,1)\) there is \(C=C(v,\epsilon)\) such that
+\[
+ \Prob\{T_n\ge\lceil C\sqrt n\log^2(2n)\rceil\}\le\epsilon
+ \qquad(n\ge1).
+\]
+\end{lemma}
+
+We prove the lemma in Sections 3--5. Set \(f(x)=x^2/2\) on \([-2,2]\) and \(f(x)=2|x|-2\) outside. For \(a\in\Z\) write
+\[
+ F_t(a)=f(Y_{t+1}-a)-f(Y_t-a),\quad
+ D_t(a)=\E[F_t(a)\mid\F_t],\quad Z_t(a)=F_t(a)-D_t(a).
+\]
+Convexity gives \(D_t(a)\ge0\). If \(|Y_t-a|\le1\) the entire step lies in the quadratic part, so \(D_t(a)\ge v/2\). Since \(f\) is 2-Lipschitz, \(|Z_t(a)|\le4\). For integers \(a\le b\),
+\begin{equation}\label{agree}
+ Z_t(a)=Z_t(b)\quad\text{if}\quad Y_t\notin[a-3,b+3].
+\end{equation}
+Both functions then have the same constant slope throughout every possible step. These assertions hold simultaneously outside one null set since there are countably many indices and labels.
+
+Let \(R\) be the least power of two at least \(\sqrt{2n/\epsilon}\), and \(B=2R\). The probability of \(\max_{t\le n}|Y_t|>R\) is at most \(n/R^2\le\epsilon/2\) by the maximal inequality for \(Y_t^2\). On the complementary event any maximizing graph may be clamped to \([-R,R]\). For every such nondecreasing graph \(g\) on a prefix of length \(p\),
+\[
+ \sum_{t<p} F_t(g_t)\le 4R+2\sum_{t=1}^{p-1}(g_t-g_{t-1})\le 8R.
+\]
+This follows by telescoping, retaining the terminal value \(f(Y_p-g_{p-1})\) and using the Lipschitz bound at the changes of level. In particular if \(T_p=H\ge1\) and \(g\) maximizes this score, then
+\begin{equation}\label{drift}
+ vH/2\le 8R+\left|\sum_{t<p} Z_t(g_t)\right|.
+\end{equation}
+Here \(Z_t(g_t)\) means evaluation of the array \((Z_t(a))_{a\in\Z}\). We do not take a conditional expectation at a level chosen using the future.
+
+\section{Recording changes of level by visits}
+Fix the integer \(H\ge1\) in advance and put \(\eta=v/64\). For each \(s=1,2,4,\ldots,B\), set
+\[
+ K=B/s,\qquad x_j=-R+js\quad(0\le j\le K),\qquad
+ m=\left\lceil \eta s^2H/B\right\rceil .
+\]
+At level \(x_j\), \(j<K\), count visits to \(I_j=[x_j-3,x_{j+1}+3]\). A code is a vector of nonnegative integers \(c_0,\ldots,c_{K-1}\) with
+\begin{equation}\label{budget}
+ \sum_{j<K}c_j\le 8K/\eta .
+\end{equation}
+Starting at \(x_0\), stay at \(x_j\) until \(c_jm\) visits have been counted there, using \(x_j\) on the step of the last counted visit. Switch at the next time. Skip levels with quota zero immediately, and stay at \(x_K\) forever once it is reached. Each fixed code defines a predictable nondecreasing integer process on the full time horizon. Denote the family by \(\A_s\). Counting weak compositions with one slack variable gives
+\begin{equation}\label{entropy}
+ |\A_s|\le {K+\lfloor 8K/\eta\rfloor\choose K}\le \exp(C_v K).
+\end{equation}
+
+\begin{lemma}\label{cover}
+On any realization and prefix \(p\le n\) with \(T_p\le H\), each nondecreasing integer graph \(g\) in \([-R,R]\) on that prefix admits \(h^s\in\A_s\) for which the arrays \(Z_t(h^s_t)\) and \(Z_t(g_t)\) agree for \(t<p\) outside at most \(9sH\) indices. For \(s=1\) at most \(\eta H\) exceptions are needed. For unequal labels the exceptional indices can be taken to be those where \(Y_t\) belongs to the closed interval between the two levels enlarged by 3 on each side.
+\end{lemma}
+
+\begin{proof}
+Round \(g_t\) down to the grid, obtaining \(q_t\). For \(j<K\), let \(b_j\) be the first index at which \(q_t>x_j\), taking \(b_j=p\) if there is none. Start with \(a_{-1}=0\). Inductively \(a_{j-1}\le b_j\). Let \(N_j\) count the visits to \(I_j\) on \([a_{j-1},b_j)\). Set \(c_j=\lfloor N_j/m\rfloor\) and let \(a_j\) be the time just after the \(c_jm\)-th such visit, taking \(a_j=a_{j-1}\) for zero quota. Thus
+\[
+ a_j\le b_j,\qquad
+ \#\{a_j\le t<b_j:Y_t\in I_j\}<m .
+\]
+Running this code moves beyond \(x_j\) at time \(a_j\). Its output \(h^s\) therefore dominates \(q\). On the disjoint intervals \([a_{j-1},a_j)\) the level is \(x_j\). By \eqref{band},
+\[
+ m\sum_{j<K}c_j\le(s+7)H\le8sH,
+\]
+so the constructed code satisfies \eqref{budget}.
+
+Whenever \(q_t\le x_j<h^s_t\), the time \(t\) lies in \([a_j,b_j)\). The interval between \(q_t\) and \(h^s_t\), enlarged by 3, is thus covered, when the labels differ, by the bands \(I_j\) for these intervening switches. There are at most \(K(m-1)\le\eta sH\) indices in this union of time-restricted bands. Passing from \(q_t\) to \(g_t\) costs at most another \((s+7)H\) indices by \eqref{band}, since \(0\le g_t-q_t<s\). At \(s=1\) there is no rounding cost. In counting exceptions we always omit equal labels. Equation \eqref{agree} completes the proof.
+\end{proof}
+
+\section{A simultaneous martingale estimate}
+For two predictable rules \(h,l\), define the predictable indicator
+\[
+ A_t(h,l)=\ind_{\{h_t\ne l_t,\ \min(h_t,l_t)-3\le Y_t\le\max(h_t,l_t)+3\}}.
+\]
+The differences \(W_t=Z_t(h_t)-Z_t(l_t)\) have conditional mean zero and satisfy \(|W_t|\le8A_t(h,l)\). For deterministic \(V,u>0\),
+\begin{equation}\label{mgf}
+ \Prob\left\{\exists p\le n:\sum_{t<p} A_t(h,l)\le V,\
+ \left|\sum_{t<p} W_t\right|\ge 8\sqrt{2Vu}\right\}\le2e^{-u}.
+\end{equation}
+Indeed by the chord bound for the exponential on \([-8,8]\) and \(\cosh x\le e^{x^2/2}\), the conditional exponential moment is at most \(\exp(32\lambda^2 A_t(h,l))\). Stop the resulting exponential supermartingale at the first crossing in the display for the positive sign, using \(\lambda=\sqrt{2u/V}/8\), then repeat for the negative sign. The same bound holds for \(W_t=Z_t(h_t)\) with \(A_t=1\).
+
+Apply \eqref{mgf} to every pair from \(\A_s,\A_{2s}\) for \(s<B\) with \(V=27sH\). Also apply the single-rule version to \(\A_B\) with \(V=n\). Taking \(u=D B/s\), with \(D\) depending only on \(v,\epsilon\), bounds the total failure probability by \(\epsilon/2\). Indeed \eqref{entropy} gives a sum bounded by
+\(2\sum_{j\ge0}\exp(-(D-2C_v)2^j)\).
+On the resulting simultaneous event, the cover of Lemma~\ref{cover} can be chosen \emph{after} seeing the walk. For each adjacent pair of chosen rules,
+\[
+ \sum_{t<p} A_t(h^s,h^{2s})\le 9sH+18sH.
+\]
+To see this, if the two levels differ, their enlarged intervening interval lies in the union of the enlarged intervals joining each to \(g_t\), omitting any equal pair. This gives the predictable count required by the exponential estimate.
+
+The finest rule contributes an error at most \(8\eta H\) in the sum along \(g\). Telescoping through the scales, with \(\log_2 B\) adjacent pairs, yields
+\[
+ \left|\sum_{t<p} Z_t(g_t)\right|
+ \le 8\eta H+8\sqrt{2Dn}+8\sqrt{54DBH}\log_2 B .
+\]
+If \(T_n\ge H\), take the first prefix \(p\) with \(T_p=H\) and choose a maximizing graph there. Outside events of total probability at most \(\epsilon\), \eqref{drift} gives
+\[
+ (3v/8)H\le 8R+8\sqrt{2Dn}+8\sqrt{54DBH}\log_2 B .
+\]
+Absorbing half the left side by the inequality \(ab\le(a^2+b^2)/2\) bounds \(H\) by a constant times \(B(1+\log^2 B)\). Since \(B=O_\epsilon(\sqrt n)\), choosing \(H=\lceil C\sqrt n\log^2(2n)\rceil\) with \(C\) sufficiently large rules out this event. This proves Lemma~\ref{mart}. For symmetric unit steps it applies directly with \(v=1\).
+
+\section{An embedding for finite variance}
+We now embed the original observations into a martingale with steps bounded by one. Short steps near the boundary of an interval may have very small variance. Sampling the martingale at each parity separately resolves this difficulty.
+
+Let \(\mu_-\) and \(\mu_+\) be the measures on \((0,\infty)\) of the magnitudes of the negative and positive increments respectively, without normalizing. Write \(r=\E X_1^+=\E X_1^->0\). Use the mixture on pairs \(a,b>0\) with measure
+\begin{equation}\label{mixture}
+ \frac{a+b}{r}\,\mu_-(da)\mu_+(db)
+\end{equation}
+and add a separate zero outcome of mass \(\mu(\{0\})\). The pair measure has mass \(1-\mu(\{0\})\). Given the pair, choose \(-a,b\) with respective probabilities \(b/(a+b),a/(a+b)\). Integrating gives exactly \(\mu\), and the integral of \(ab\) under \eqref{mixture} is \(\sigma^2\). Such decompositions into centered two-point laws are classical, see for example \cite{P}.
+
+Realize each pair choice by a martingale segment starting at zero in \([-a,b]\). At an interior position \(y\) put
+\[
+ d=\min(1,y+a),\qquad e=\min(1,b-y).
+\]
+Move by \(-d\) with probability \(e/(d+e)\), and by \(e\) otherwise. End the segment at an endpoint. For the separate zero outcome use one zero step. The conditional variance inside a pair is \(de\). Up to any deterministic cutoff, the expected sum of these variances before absorption is at most \(ab\). Indeed it is the expected square of the stopped position, which has mean zero and satisfies \(y^2\le (b-a)y+ab\). Thus the expected number of steps with \(d=e=1\) is at most \(ab\). Whenever \(\min(d,e)<1\) the nearer endpoint is reached with probability at least \(1/2\). Summing these conditional absorption probabilities gives an expected number of such steps at most two. Hence absorption is almost sure and the mean duration is at most \(ab+2\). Bounded convergence gives the asserted fair endpoint law.
+
+Concatenate independent translated segments to form \(M_t\), starting at 0. At a segment boundary the pair for the next segment is sampled together with its first move, so it is unknown to the filtration \(\mathcal G_t\) at that boundary. Inside a segment its pair is known. With this filtration \(M\) is a martingale. The variance of a fresh first move is
+\[
+ w=\int\min(1,a)\min(1,b)\,\frac{a+b}{r}\,\mu_-(da)\mu_+(db)>0.
+\]
+At any time, conditional on \(\mathcal G_t\), the next move either has variance \(w\) at a boundary, has variance one in a full step, or ends the segment with probability at least \(1/2\). In this last case the following move contributes at least \(w/2\) in conditional expected variance. Orthogonality gives
+\[
+ \E[(M_{t+2}-M_t)^2\mid\mathcal G_t]\ge w/2.
+\]
+Thus both \(Y_i^{(j)}=(M_{2i+j}-M_j)/2\), \(j=0,1\), satisfy \eqref{hyp} with \(v=w/8\) in their sampled filtrations.
+
+Let \(\tau_i\) denote the end time of segment \(i\), with \(\tau_0=0\). Then \((M_{\tau_i})\) has the law of \(S\), with strictly increasing times, even for zero increments. Since \(\E\tau_n\le n(\sigma^2+2)\), the event \(\tau_n>N=\lceil8n(\sigma^2+2)\rceil\) has probability at most \(1/8\). On its complement every selected subsequence splits by parity, giving
+\[
+ L_n((M_{\tau_i})_i)\le L_{N+1}(Y^{(0)})+L_{N+1}(Y^{(1)}).
+\]
+Apply Lemma~\ref{mart} at deterministic horizon \(N+1\) with \(\epsilon=1/8\) twice. This gives \(\Prob\{L_n(S)\ge h\}\le 1/2\) for \(h=\lceil C_\mu\sqrt n\log^2(2n)\rceil\) with a sufficiently large constant.
+
+Finally, cut the original walk just after the first prefix achieving length \(h\). If the full length is at least \(kh\), the remaining observations must admit length at least \((k-1)h\), since the prefix has length score exactly \(h\). Conditional on reaching the cut, the remaining walk after translation to its first observation has fresh increments and at most \(n\) observations. Induction yields the stated geometric tail. Summing the tail and applying Markov's inequality proves the remaining assertions of Theorem~\ref{main}.
+
+\section*{Scope and verification}
+The argument establishes no matching lower estimate for general increments. Even for the unit walk it leaves the logarithmic gap described in Section 1. The accompanying \texttt{check.py} tests the code construction on exhaustive small paths and checks the embedding on finite laws. These tests address indexing and algebra. The probability estimates rely on the written proofs.
+
+GPT-family agents developed the argument, exposition and checks in a follow-up to the archived attempts on Question 5.1. This draft has no independent human review or formal verification. No priority claim is made.
+
+\begin{thebibliography}{9}
+\bibitem{ABP} O. Angel, R. Balka and Y. Peres.
+Increasing subsequences of random walks.
+\emph{Math. Proc. Cambridge Philos. Soc.} 163 (2017), 173--185.
+\href{https://doi.org/10.1017/S0305004116000797}{doi:10.1017/S0305004116000797}.
+Question numbering follows \href{https://arxiv.org/abs/1407.2860}{arXiv:1407.2860v3}.
+\bibitem{P} I. Pinelis.
+Optimal two-value zero-mean disintegration of zero-mean random variables.
+\href{https://arxiv.org/abs/0803.2068}{arXiv:0803.2068}.
+\end{thebibliography}
+\end{document}

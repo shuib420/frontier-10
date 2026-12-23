@@ -1,0 +1,149 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.04in,letterpaper]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{13pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\author{\small Research draft for review \(\boldsymbol{\cdot}\) Human authorship pending}
+\date{24 December 2026}
+\title{How many block-symmetric square-free cube graphs\\ attain maximum size?}
+\newcommand{\ex}{\operatorname{ex}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Consider the binary cube with its coordinates divided into blocks. We require invariance under every permutation within each block. If there are no singleton blocks, the largest square-free edge sets have density one half. For two blocks we give a finite formula counting all labeled maximizers. For two equal blocks of size \(m\) the number grows as \(\Theta((3+\sqrt5)^{m/2})\). In particular many extremizers differ from the familiar choice of alternate layers. We also give the exact reduction when singleton blocks are permitted and a directional estimate under approximate exchange symmetry.
+\end{abstract}
+
+\section{What symmetry buys}
+
+A vertex of \(Q_n\) is a subset of \([n]\). An edge adds one coordinate. A square is a two-dimensional face, equivalently a cycle of length four, since each changed bit must be restored and successive steps of a simple cycle have different directions. The unrestricted problem asks whether every square-free subgraph has density at most \(1/2+o(1)\) among the \(n2^{n-1}\) edges. For background see Thomason and Wagner \cite{tw} and the finite investigations of Minamoto \cite{min}. Peng \cite[Theorem 1.1]{peng} studies the different restriction of quadratic Boolean edge indicators. Our assumption concerns permutations. We make no degree restriction.
+
+Fix a partition into labeled blocks. An edge set is invariant if applying any permutation separately in the blocks preserves membership. We count different edge sets on the given labeled cube, even if isomorphic. Write \(e(s)=\ex(Q_s,C_4)\) for the unrestricted maximum on \(s\) coordinates, including \(e(0)=0\).
+
+\begin{theorem}\label{reduce}
+If \(s\) coordinates form singleton blocks, the maximum invariant square-free edge count is
+\[
+ (n-s)2^{n-2}+2^{n-s}e(s).
+\]
+In every maximizer, fix all bits outside any nonsingleton block. Within this fiber exactly one parity of the lower endpoint's weight in that block determines the retained edges.
+\end{theorem}
+
+\begin{proof}
+Fix a block of size \(b\ge2\) and the other bits. Each layer of edges between weights \(i\) and \(i+1\) in this fiber has a single indicator \(u_i\), by transitivity. Two consecutive layers cannot both be selected, since the two added coordinates would give a square. The fraction of edges selected in the block is
+\[
+ 2^{1-b}\sum_{i=0}^{b-1}\binom{b-1}i u_i
+ =2^{1-b}\sum_{i=0}^{b-2}\binom{b-2}i(u_i+u_{i+1})\le\tfrac12.
+\]
+Equality requires alternation at every index. The singleton directions split into disjoint \(s\)-cubes, each contributing at most \(e(s)\).
+
+For attainment place a copy of the same optimal \(s\)-cube graph at each choice of nonsingleton bits. Retain every nonsingleton-direction edge whose lower vertex has even \emph{total} weight. Every square involving such a direction lacks one of its two parallel edges. The count follows, and equality in the summed upper bounds forces equality in each fiber.
+\end{proof}
+
+For example with two singleton directions one can take three of the four edges in each free square. Even with one free direction the maximum density becomes \(1/2+1/(2n)\). Thus treating all singleton coordinates as symmetric would change the answer.
+
+\section{A finite formula for two blocks}
+
+Let the block sizes be \(p,q\ge2\) and denote the number of maximizers by \(N(p,q)\). Write \(i,j\) for the two weights. By Theorem~\ref{reduce}, the edge from \((i,j)\) to \((i+1,j)\) is present exactly when \(i\bmod2=A_j\), for a word \(A\) of length \(q+1\) indexed from zero. The other direction uses \(j\bmod2=B_i\) for a word \(B\) of length \(p+1\). Each pair of words defines a different invariant edge set. Squares in one block have already been excluded. A mixed square survives precisely when
+\[
+ A_j=A_{j+1}=i\bmod2,\qquad B_i=B_{i+1}=j\bmod2.
+\]
+Thus a global obstruction can be tested from two four-bit records.
+
+For a word \(W\) of length \(m+1\), set
+\[
+ D(W)=\{(j\bmod2,x):0\le j<m,\ W_j=W_{j+1}=x\}
+ \ \subseteq\ U=\{0,1\}^2 .
+\]
+Write \(S^\top\) for the transpose of a set of pairs and \(S^*=U\setminus S^\top\).
+Two words are compatible exactly when \(D(B)\subseteq D(A)^*\). For \(S\subseteq U\), define
+\[
+ M_i(S)=
+ \begin{pmatrix}\ind_{(i,0)\in S}&1\\1&\ind_{(i,1)\in S}\end{pmatrix},
+\quad
+ W_m(S)=(1,1)\Big(\prod_{j=0}^{m-1} M_{j\bmod2}(S)\Big)(1,1)^\top.
+\]
+The matrices are multiplied in increasing order from left to right.
+
+\begin{theorem}\label{count}
+The number of maximum invariant square-free graphs on two nonsingleton blocks is
+\[
+ N(p,q)=\sum_{S\subseteq U} W_p(S^*)\sum_{T\subseteq S}(-1)^{|S|-|T|}W_q(T).
+\]
+\end{theorem}
+
+\begin{proof}
+A change of bit is always allowed. A stay at \(x\) is allowed at index \(j\) precisely when \((j\bmod2,x)\in S\). Thus \(W_m(S)\) counts words with record contained in \(S\). Inclusion-exclusion in the inner sum counts those with record exactly \(S\). Each such word \(A\) admits precisely \(W_p(S^*)\) choices for \(B\).
+\end{proof}
+
+The computation requires a fixed number of two-by-two matrix powers. Repeated squaring takes \(O(\log(p+q))\) arithmetic operations on integers with \(O(p+q)\) bits. This is an arithmetic count. Printing the answer alone can take linear time.
+
+\begin{center}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+\(m\)&2&3&4&5&6&10\\
+\midrule
+\(N(m,m)\)&48&147&388&1,047&2,480&73,216\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{The growth rate}
+
+\begin{theorem}
+As \(m\to\infty\),
+\[
+ N(m,m)=\Theta\big((3+\sqrt5)^{m/2}\big).
+\]
+\end{theorem}
+\begin{proof}
+For any \(S\), all pairs of words counted by \(W_m(S)W_m(S^*)\) are compatible. Conversely every compatible pair occurs in at least one such product. This gives
+\[
+ \max_S W_m(S)W_m(S^*)\le N(m,m)\le \sum_S W_m(S)W_m(S^*).
+\]
+Write \(a,b,c,d\) for the membership bits of \(S\) in row order \(00,01,10,11\). The matrix \(M_0M_1\) has trace \(2+ac+bd\) and determinant \((1-ab)(1-cd)\). Its larger eigenvalue \(\rho(S)\) is given by the positive square-root choice in the quadratic formula. Both eigenvalues are nonnegative since the trace is at least two and the determinant is zero or one. The possibilities for the product are as follows.
+
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Shape of \(S\) in the two-by-two array & Number & \(\rho(S)\rho(S^*)\)\\
+\midrule
+Empty or full & 2 & 4\\
+One or three cells & 8 & 3\\
+Diagonal or opposite diagonal & 2 & 1\\
+A row or column & 4 & \(3+\sqrt5\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For example a full row gives eigenvalue 2, while its transformed set is a column with eigenvalue \((3+\sqrt5)/2\). For \(m=2k\), \(W_m(S)\) is the sum of the entries of \((M_0M_1)^k\). It is at least \(\rho(S)^k\) by the maximum row sum bound and at most \(O_S((k+1)\rho(S)^k)\) by the two-dimensional Jordan form. For \(m=2k+1\), the additional factor \(M_0\) multiplies the sum by a factor between one and two. For each maximizing shape both matrices of two-step transitions have distinct eigenvalues, so the polynomial factors are unnecessary there. All other products have smaller exponential base, which absorbs their polynomial factors. Summing sixteen upper bounds and taking one maximizing lower bound proves the theorem.
+\end{proof}
+
+\section{An estimate without exact exchange symmetry}
+
+For an arbitrary square-free graph let \(p_i\) denote its retained fraction in direction \(i\). Choose a uniform face in directions \(i,j\). Let \(D_{ij}\) be the expected number of mismatches when the two lower edges are compared and the two upper edges are compared, divided by two. Under transposition symmetry both comparisons always agree. If \(r\) of the four edges are retained and there are \(d\) mismatches, then \(r\le2+d\). Indeed \(r=3\) forces a mismatch, and \(r=4\) is excluded. Averaging gives
+\[
+ p_i+p_j\le 1+D_{ij}.
+\]
+Take any nonnegative weights \(w_{ij}\) on unordered pairs with \(\sum_{j\ne i} w_{ij}=1\) at every coordinate. Summation gives
+\[
+ \frac{|E|}{n2^{n-1}}\le\frac12+\frac1n\sum_{i<j}w_{ij}D_{ij}.
+\]
+For blocks of sizes \(b\ge2\), weights \(1/(b-1)\) within each block and zero across blocks recover the half-density upper bound in the symmetric case. The coefficient is sharp even on one square with a single missing edge. This estimate alone cannot force a small weighted mismatch for arbitrary graphs.
+
+\paragraph{Verification and status.}
+The supplied script enumerates all invariant graphs before imposing maximality for \((p,q)=(2,2),(2,3)\), obtaining 48 and 86 maximizers. Independent enumeration of word pairs agrees with the formula for every pair of sizes from two through seven. These tests check boundary conventions and counts. The asymptotic argument is analytic. The symmetry condition is essential to the reduction. This manuscript was generated with GPT-family models as a follow-up to a previously unused problem. Neither historical priority nor independent human review is claimed.
+
+\begin{thebibliography}{9}
+\bibitem{tw} A. Thomason and P. Wagner. Bounding the size of square-free subgraphs of the hypercube. Discrete Math. 309 (2009), 1730--1735. \href{https://doi.org/10.1016/j.disc.2008.02.015}{DOI}.
+\bibitem{min} M. Minamoto. \href{https://arxiv.org/abs/2603.29127}{arXiv:2603.29127}, 2026.
+\bibitem{peng} L. Peng. Sharp density bounds for quadratic Boolean edge rules in square-free hypercubes. \href{https://hexagonmath.org/pdf/2612.01960v1}{Hexagon 2612.01960v1}, 2026.
+\end{thebibliography}
+\end{document}

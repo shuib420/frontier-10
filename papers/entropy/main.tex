@@ -1,0 +1,124 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.04in,letterpaper]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{13pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\author{\small Research draft for review \(\boldsymbol{\cdot}\) Human authorship pending}
+\date{24 December 2026}
+\title{A stability bound for entropy of bounded integer sums\\[3pt]\large Symmetric inputs with one unrestricted law}
+\newcommand{\Law}{\mathcal L}
+\newcommand{\TV}{\lVert\cdot\rVert_1}
+\begin{document}
+\maketitle
+\begin{abstract}
+For the maximum entropy problem on a finite interval of integers we consider independent inputs, all but one symmetric about centers whose average is the midpoint. We prove the proposed entropy bound and quantify two distinct losses. One measures how far the sum law lies from the candidate. The other counts exact returns to the zero residue in the presence of an interior input. Together they control the distance of the individual input laws to the proposed family of optimizers. The quadratic order of this stability bound is sharp for each fixed alphabet and number of inputs. The unrestricted global question remains outside the argument.
+\end{abstract}
+
+\section{Question and comparison}
+
+All logarithms are to base two unless indicated. Take integers \(n,r\ge3\) and independent \(X_i\) supported on \(\{0,\dots,r\}\). Which input laws maximize the entropy of \(S=\sum_iX_i\)? The largest spread alone is a poor guide. If all inputs choose only the endpoints then the sum omits every nonzero residue modulo \(r\). Kova\v{c}evi\'c \cite[Theorem 2.1]{K} proposed a way to fill these gaps using a single different law. Theorem 2.3(a) there proves the optimum when \(n-2\) inputs already use only endpoints. A later paper settles the ternary alphabet \cite{ternary}. The continuous symmetric problem has its own literature \cite{yu}. Our argument works directly on the integer grid, where equality at a multiple of \(r\) requires specific care.
+
+Write \(p_m(j)=2^{-m}\binom mj\), \(h_m=H(p_m)\), and put
+\[
+ Z=2^{h_n}+(r-1)2^{h_{n-1}},\quad
+ L=\log Z,\quad w=2^{h_n}/Z,\quad v=2^{h_{n-1}}/Z.
+\]
+Let \(A\) be the fair law on \(\{0,r\}\). Give \(B\) mass \(w/2\) at each endpoint and mass \(v\) at each interior point. Let \(\mathcal O\) consist of permutations of \((A,\ldots,A,B)\). Write \(P_*\) for their common sum law and \(P=\Law(S)\). Define
+\[
+ d=\min_{(Q_i)\in\mathcal O}\sum_i\|\Law(X_i)-Q_i\|_1,\qquad
+ J=\{r\mid S,\ \exists i:\ 0<X_i<r\}.
+\]
+Here \(r\mid S\) denotes divisibility. The distance uses full \(\ell^1\) norms.
+
+\begin{theorem}\label{thm}
+Suppose \(n-1\) inputs have reflection-symmetric laws with centers averaging \(r/2\). The remaining law is arbitrary. With \(\Delta=h_n-h_{n-1}>0\),
+\[
+ L-H(P)\ \ge\ D(P\Vert P_*)+\Delta\Prob(J).
+\]
+In particular the maximizers in this class are exactly \(\mathcal O\). For each \(n,r\) there exists \(c_{n,r}>0\) such that \(L-H(P)\ge c_{n,r}d^2\). No smaller exponent works uniformly even in a neighborhood of \(\mathcal O\).
+\end{theorem}
+
+The hypotheses permit all inputs to put positive mass in the interior. They can also hold for laws with different centers. Conversely, biased endpoint laws generally break symmetry. The earlier two-free-input result and this one impose different conditions.
+
+\section{The score of a multiple}
+
+For residues \(a=0,\ldots,r-1\), put \(m(0)=n\), \(m(a)=n-1\) for \(a>0\). Conditioning on the residue of the special variable gives
+\[
+ P_*(rj+a)=2^{h_{m(a)}}p_{m(a)}(j)/Z.
+\]
+The distribution is positive throughout \(0,\ldots,nr\), and its entropy is \(L\). Define \(G_m(j)=-\log p_m(j)-h_m\). On \([0,n]\) put \(g(k)=G_n(k)\) at integers, and \(g(t)=G_{n-1}(\lfloor t\rfloor)\) elsewhere. Expanding relative entropy gives
+\begin{equation}\label{score}
+ H(P)=L+\E g(S/r)-D(P\Vert P_*).
+\end{equation}
+The function \(g\) is symmetric about \(n/2\). At an interior integer \(k\),
+\begin{equation}\label{jump}
+ \frac{G_{n-1}(k-1)+G_{n-1}(k)}2-G_n(k)
+ =\Delta-\frac12\log\frac{4k(n-k)}{n^2}\ \ge\ \Delta .
+\end{equation}
+This follows by taking ratios of consecutive binomial masses at the two sizes. Strict concavity of entropy under mixing a binomial law with its unit translate gives \(\Delta>0\).
+
+\begin{lemma}\label{signs}
+For independent fair signs \(\varepsilon_i\), \(|c_i|\le1\), set
+\(T=n/2+\tfrac12\sum_i c_i\varepsilon_i\).
+If some \(|c_i|<1\), then \(\E g(T)\le-\Delta\Prob(T\in\mathbb Z)\). If every \(|c_i|=1\), the expectation is zero.
+\end{lemma}
+
+\begin{proof}
+First suppose no sign choice gives an integer. Put \(Y=\lfloor T\rfloor\). For \(\lceil n/2\rceil\le j\le n-1\) consider the signs with \(\sum_i c_i\varepsilon_i>2j-n\). If two such strings differ in \(s\) places, their average signed sum is at most \(n-s\). Consequently \(s\le2(n-j)-1\). Kleitman's diameter theorem \cite{diam} bounds a family of binary strings of length \(n\) and diameter at most \(2b+1<n\) by \(2\sum_{\ell=0}^b\binom{n-1}{\ell}\). The endpoint diameter \(n-1\) also follows by complementary pairs. Taking \(b=n-j-1\) gives
+\[
+ \Prob(Y\ge j)\le 2^{-(n-1)}\sum_{\ell=0}^{n-j-1}\binom{n-1}{\ell}
+ =\Prob(B_{n-1}\ge j),\qquad B_{n-1}\sim p_{n-1}.
+\]
+Both variables are symmetric about \((n-1)/2\). Thus the absolute deviation of \(Y\) from that point is stochastically dominated by the binomial deviation. The score \(G_{n-1}\) increases with this deviation, so its expectation is at most its binomial expectation, zero.
+
+Now perturb one unsaturated coefficient by \(+\eta\) and \(-\eta\). Finiteness permits a single \(\eta>0\) for which both perturbed vectors remain admissible, avoid every integer and leave all formerly noninteger values in the same intervals. An original integer is interior, and its two new values lie on opposite sides. Averaging the two bounds and using \eqref{jump} proves the asserted loss. Saturated coefficients give \(T\sim p_n\) directly.
+\end{proof}
+
+Reflect the unrestricted input about \(r/2\) with probability one half. The other inputs have sum symmetric about \((n-1)r/2\). Consequently the new sum law is the average of \(P\) and its reflection. For shifted centers the reflection of the other inputs could exchange endpoints with interior values. We handle divisibility separately in this case.
+
+Condition in the symmetrized experiment on all absolute deviations from the centers. The new normalized sum has the form of Lemma~\ref{signs}, with \(c_i=2|X_i-a_i|/r\) for the corresponding centers \(a_i\). Every coefficient is at most one. If any center differs from \(r/2\), \emph{every} realization has an unsaturated coefficient. Hence the score loss is at least \(\Delta\) times the probability of divisibility alone, preserved by reflection of the sum and sufficient to bound \(\Delta\Prob(J)\). If all centers equal \(r/2\), unsaturation is precisely the presence of an interior point, preserved by reflection. In either case the score expectation is unchanged by symmetry of \(g\). Equation~\eqref{score} proves the first bound.
+
+\section{From the sum law back to the inputs}
+
+Identify a probability law with its generating polynomial. At \(\zeta=\exp(\pi i/r)\), any such polynomial on our alphabet has nonnegative imaginary part. The imaginary part vanishes only for laws supported on the endpoints. Of these only \(A\) vanishes there, and its zero is simple. Since \(B(\zeta)\ne0\), the sum polynomial \(A^{n-1}B\) has that zero with multiplicity exactly \(n-1\). Independence and polynomial division force the input laws to belong to \(\mathcal O\) whenever \(P=P_*\). This proves the equality statement.
+
+\paragraph{Local estimate.}
+Choose the nearest permutation and denote its special index by \(n\) after relabeling. In a sufficiently small neighborhood each input has both endpoints in its support, so each symmetric input has center \(r/2\). Write \(U=\Law(X_n)\) and \(b_i=\Prob(0<X_i<r)\) for \(i<n\). We can assume every interior atom of \(U\) has mass at least \(v/2\) and \(\sum_{i<n}b_i\le1/2\). The disjoint events with exactly one ordinary interior value \(x\) and special value \(r-x\) give
+\[
+ \Prob(J)\ \ge\ \frac v2\sum_{i<n}b_i\prod_{\ell<n,\,\ell\ne i}(1-b_\ell)
+ \ \ge\ \frac v4\sum_{i<n}b_i .
+\]
+Replace each ordinary law by its conditional endpoint law. The sum changes by at most \(2\sum b_i\) in \(\ell^1\) by telescoping convolutions. At most one ordinary law is biased after replacement. Calling it \(A+t(z^r-1)\), with \(t=0\) permitted, the new polynomial is
+\[
+ Q=A^{n-2}(A+t(z^r-1))U.
+\]
+Division by \(A^{n-2}\) on its image is bounded in coefficient norm by finite dimensionality. Evaluating the quotient of \(Q-P_*\) at \(\zeta\) gives \(-2tU(\zeta)\). The last factor stays bounded away from zero by proximity to \(B\). Hence \(|t|\le C\|Q-P_*\|_1\). Subtracting the bias term and using bounded division by \(A^{n-1}\) gives \(\|U-B\|_1\le C'\|Q-P_*\|_1\). It follows that
+\[
+ d\ \le\ C''\big(\|P-P_*\|_1+\Prob(J)\big).
+\]
+Constants here depend only on \(n,r\). Pinsker's inequality in bits gives \(D(P\Vert P_*)\ge\|P-P_*\|_1^2/(2\ln 2)\). Together with \(\Prob(J)^2\le\Prob(J)\), this proves the local quadratic estimate.
+
+\paragraph{Global estimate and order.}
+The admissible class is compact. Each nonempty finite symmetric support determines its center from its extreme points, so there are finitely many possible centers and the remaining constraints are closed. Off the neighborhoods of \(\mathcal O\), the continuous deficit has a positive minimum, while \(d\le2n\). For sharpness replace \(B\) by \(B+t(z^r-1)\). For small \(t\), \(d=2|t|\). The sum law changes linearly in an antisymmetric direction, so the first variation at the positive symmetric \(P_*\) is zero and the second variation is finite and strictly negative. The deficit has order \(t^2\).
+
+\section{Checks and scope}
+For \(n=r=3\), \(h_2=3/2\) and \(h_3=3-\tfrac34\log 3\). The fair endpoint laws alone give \(h_3\). Taking the third law to be \(B\) adds the two nonzero residue classes and gives \(\log(2^{h_3}+2^{5/2})\). The accompanying calculation enumerates small signed grids, displaced centers and biased inputs, and checks the quadratic scaling. It is a diagnostic for the proof.
+
+The crossing term cannot be inferred by applying the sign lemma to arbitrary independent inputs. For instance, all inputs constantly zero give \(g(0)=n-h_n>0\). This defeats the score argument without refuting the proposed maximum. The pilot supplied the score and symmetry argument. The present development retains the jump loss and derives stability of the individual factors. We make no priority claim. GPT-family models generated the argument, code and manuscript. Independent mathematical review remains necessary.
+
+\begin{thebibliography}{9}
+\bibitem{K} M. Kova\v{c}evi\'c. On the maximum entropy of a sum of independent discrete random variables. \href{https://arxiv.org/abs/2008.01138}{arXiv:2008.01138}, Sec.~2.
+\bibitem{ternary} M. Kova\v{c}evi\'c. Maximum entropy of sums of independent ternary random variables. \href{https://arxiv.org/abs/2605.11831}{arXiv:2605.11831}, Theorem 7.
+\bibitem{yu} Y. Yu. Maximum entropy for sums of symmetric and bounded random variables, a short derivation. IEEE Trans. Inform. Theory 54 (2008).
+\bibitem{diam} Y. Wu et al. Stabilities of the Kleitman diameter theorem. \href{https://arxiv.org/abs/2411.08325}{arXiv:2411.08325}, introduction.
+\end{thebibliography}
+\end{document}
