@@ -1,0 +1,140 @@
+{
+  "utc": "2026-12-23T17:42:37.626609+00:00",
+  "packet": "21d7e4aac708097aa56270653a41fd6d714258ffb3f69bdab6e37b9a7224124b",
+  "protocol": "22c4015c10d044aec008927d82da55e81dc5a0f30ddb3b81ac6387655782bbff",
+  "brief": "e7a36906f974c8a3cf4fab5505d4281bfb564187fad1c898cf1a9a3381b95b9e",
+  "records": [
+    {
+      "id": "E100",
+      "label": "Separated distances",
+      "question": "For a set of n points in the Euclidean plane assume any two distinct values among their pairwise distances, including zero, differ by at least one. Must the diameter be at least cn for some absolute c>0 and all sufficiently large n?",
+      "source": "https://www.erdosproblems.com/100",
+      "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/100.lean#L43",
+      "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 100 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+      "scope": "Named problem in two curated registers. Separated distances. No presumption of equal difficulty."
+    },
+    {
+      "id": "P07",
+      "label": "Agreement of nonlinear harmonic functions",
+      "question": "Let Ω be a connected open subset of ℝᵈ, d≥3, and 1<p<∞ with p≠2. Suppose u and v are real C¹ functions on Ω. For each w in {u,v} and every smooth φ compactly supported in Ω assume ∫_Ω |∇w|^(p−2)∇w·∇φ dx=0, with |z|^(p−2)z interpreted as zero at z=0. If u=v on a nonempty open subset of Ω, must u=v throughout Ω?",
+      "source": "https://arxiv.org/pdf/1105.1241#page=1",
+      "locator": "Granlund and Marola, §1, question immediately following equation (1.1), restricted to the nonlinear, higher-dimensional cases.",
+      "status_check": "Searched '\"p-harmonic\" \"unique continuation\" higher dimensions 2026 proof vanishing p-Laplacian'. https://arxiv.org/abs/2611.06694 treats axial symmetry in higher dimensions. No unrestricted two-solution result surfaced.",
+      "scope": "The planar argument uses properties of the complex gradient. In higher dimensions even continuation from an open zero set is delicate, and subtracting two solutions need not yield another solution."
+    },
+    {
+      "id": "C02",
+      "label": "Mass away from zero in signed sums",
+      "question": "For an integer n ≥ 1 let a₁,…,aₙ be real numbers with ∑ᵢ aᵢ² = 1. If ε₁,…,εₙ are independent signs taking each of −1 and 1 with probability 1/2, must P(|∑ᵢ aᵢεᵢ| ≥ 1/√7) ≥ 1/2?",
+      "source": "https://mathoverflow.net/questions/366894/a-rademacher-root-7-anti-concentration-inequality",
+      "locator": "Lowther, A Rademacher ‘root 7’ anti-concentration inequality (29 July 2020), displayed question (*) and its finite formulation.",
+      "status_check": "Yes. Hollom and Portier, Tight lower bounds for anti-concentration of Rademacher sums and Tomaszewski's counterpart problem (2023), Theorem 5.1, p. 17. https://arxiv.org/pdf/2306.07811#page=17",
+      "scope": "Equality at the threshold counts toward the tail. Seven equal coefficients show why this endpoint matters.",
+      "weaker": "For any integer n ≥ 1 and real a₁,…,aₙ with ∑ᵢ aᵢ² = 1, every closed interval of length 3/4 contains ∑ᵢ aᵢεᵢ for at most 2^(n−1) of the 2^n sign vectors ε ∈ {−1,1}ⁿ.",
+      "implication": "Let S be the uniformly random signed sum, t the interval midpoint and η an independent fair sign. Apply Theorem 5.1 to (S−tη)/√(1+t²). By symmetry |S−tη| has the law of |S−t|. With probability at least half this exceeds 3/8 since √(1+t²)/√7 > 3/8.",
+      "year": 2023
+    },
+    {
+      "id": "G09",
+      "label": "Planes bisecting a point set in space",
+      "question": "For odd n ≥ 5 let S be n points in Euclidean R³ with no four coplanar. Count planes through three points of S with exactly (n−3)/2 points of S in each open half-space. For every ε > 0 does there exist Cε independent of S and n such that this count is at most Cε n^(2+ε)?",
+      "source": "https://hexagonmath.org/pdf/2612.02442v3#page=23",
+      "locator": "Qiyuan Gu, §8, p. 23, Question 8.2 and the paragraph just above it.",
+      "status_check": "Searched “three dimensional halving planes n^(2+o(1)) k-sets proof general position 2026 December 3D upper bound December 2026”. https://hexagonmath.org/pdf/2612.02442v2#page=32 and the current v3 leave the spatial case open. No subsequent resolution located. The preprint is very recent and indexing may lag.",
+      "scope": "The source records an upper bound of order n^(5/2) and a lower bound n² exp(Ω(√log n)). The proposed bound would settle the exponent while allowing the known superquadratic factor."
+    },
+    {
+      "id": "G10",
+      "label": "Even cardinality in every one-dimensional projection",
+      "question": "Does there exist a finite nonempty set S in Euclidean R³ such that for every nonzero vector u in R³, the number of distinct real values in {u·x : x in S} is even, where · denotes the usual inner product?",
+      "source": "https://arxiv.org/abs/2610.38864",
+      "locator": "Kalmanovich and Nivasch, abstract, first two sentences, existence question for all-even sets with d = 3. Each distinct value corresponds to one occupied parallel plane.",
+      "status_check": "Searched “\"all-even sets\" dimension three solution disproof Santos 2026 arxiv December”. https://arxiv.org/abs/2612.11566 constructs sets with even numbers of occupied parallel lines. https://mathworld.wolfram.com/All-EvenSet.html still lists the parallel-plane problem as open. No later resolution located.",
+      "scope": "In three dimensions the new constructions establish a necessary condition. The target asks for parity under every scalar projection, including directions with coincident values. Planar constructions are known."
+    },
+    {
+      "id": "P10",
+      "label": "Matching patterns in every permutation",
+      "question": "Is there an absolute c>0 such that, for every sufficiently large n and every permutation π of {1,…,n}, one can find two disjoint lists of indices i₁<⋯<iₖ and j₁<⋯<jₖ with k≥c n^(2/3) for which π(iₐ)<π(i_b) if and only if π(jₐ)<π(j_b) for every 1≤a,b≤k? The lists may interleave.",
+      "source": "https://arxiv.org/pdf/2001.05589#page=3",
+      "locator": "Dudek, Grytczuk and Ruciński, Conjecture 1.1 (Gawron). This asks for the missing universal lower bound.",
+      "status_check": "Searched '\"Gawron\" twins in permutations 2026 conjecture solved lower bound n^(2/3)'. https://arxiv.org/abs/2003.00363 shows a universal exponent 3/5 and exponent 2/3 for random permutations. https://arxiv.org/abs/2510.04335 treats variants. No universal 2/3 result surfaced.",
+      "scope": "Random permutations establish sharpness of the proposed order. The universal guarantee must also handle exceptional permutations with highly structured order patterns."
+    },
+    {
+      "id": "E120",
+      "label": "Avoidable affine patterns",
+      "question": "For every infinite subset A of the real line, does there exist a Lebesgue measurable set E of positive measure containing no copy aA+b for any real a≠0 and b?",
+      "source": "https://www.erdosproblems.com/120",
+      "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/120.lean#L47",
+      "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 120 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+      "scope": "Named problem in two curated registers. Avoidable affine patterns. No presumption of equal difficulty."
+    },
+    {
+      "id": "C01",
+      "label": "Monochromatic lines in the plane",
+      "question": "Is there an integer N such that every finite set of at least N distinct points in the real plane, with no four collinear and each point given one of three colors, determines a monochromatic line? A line qualifies if it contains at least two points of the set and all points of the set on it have the same color.",
+      "source": "https://arxiv.org/pdf/0912.1150#page=7",
+      "locator": "Pór and Wood, On Visibility and Blockers (2009 preprint), §8, Conjecture 10, k = 3 and ℓ = 4.",
+      "status_check": "No. Gruslys, A counterexample to a geometric Hales-Jewett type conjecture (2014), Theorem 3, p. 2, gives examples for every n ≥ 2. https://arxiv.org/pdf/1409.0362#page=2",
+      "scope": "The line includes every point of the set on it. A pair of like-colored points can lie on a line of two colors.",
+      "weaker": "For every integer n ≥ 3 there exist n distinct points in the real plane with no four collinear and at least n(n−3)/6 distinct lines containing three of the points.",
+      "implication": "Take the coloring from Theorem 3. Each same-color pair lies on a line with exactly one further point of a different color. Such a line accounts for only one same-color pair. For color-class sizes a,b,c the number of these pairs is (a²+b²+c²−n)/2 ≥ (n²/3−n)/2.",
+      "year": 2014
+    },
+    {
+      "id": "P09",
+      "label": "Range of a walk after edge reinforcement",
+      "question": "Fix d≥2. Start a walk at the origin of ℤᵈ with every undirected nearest-neighbor edge of weight 1. At each step choose an incident edge with probability proportional to its current weight and traverse it. On its first traversal set that edge's weight permanently to β>1. Let Rₙ be the number of distinct vertices visited from time 0 through time n. For each d, does a finite threshold b_d≥1 exist such that whenever β>b_d there is C=C(β,d)<∞ with E[Rₙ]≤C n^(d/(d+1)) for every n≥1?",
+      "source": "https://arxiv.org/pdf/2610.00090#page=13",
+      "locator": "Bou-Rabee and Peres, §9, Problem 1, first question only.",
+      "status_check": "Searched '2026 \"once-reinforced\" exact order expected range asymptotic upper bound large reinforcement conjecture'. The related-work discussion in §1 of https://arxiv.org/abs/2610.10162 distinguishes the centrally excited model. No matching upper bound for this walk surfaced.",
+      "scope": "The source proves a matching lower bound for all reinforcement strengths. The upper bound would characterize the predicted compact exploration regime at strong reinforcement."
+    },
+    {
+      "id": "P06",
+      "label": "Support of a least favorable distribution",
+      "question": "Fix an integer d≥2. For R>0 and a probability distribution μ on the closed radius-R Euclidean ball about 0 in ℝᵈ, let X have law μ and let Z be independent with d independent standard normal coordinates. Define b(μ)=E‖X−E[X | X+Z]‖₂². Let μᵣ be the unique maximizer of b over those distributions, and let K_d(R) be the number of distinct radii ‖x‖₂ represented in its support. Determine the asymptotic order of K_d(R) as R tends to infinity for every fixed d, by proving matching upper and lower bounds up to constants depending only on d.",
+      "source": "https://arxiv.org/pdf/2610.21726#page=20",
+      "locator": "Barletta and Dytso, §V, last paragraph before Appendix A, growth-rate question. See also Theorem 6, (205), p. 18. Verified via https://borowiecki.dev/pdf/2610.21726#page=20.",
+      "status_check": "Searched '\"shell\" \"least favorable prior\" vector bounded gaussian mean growth asymptotics Barletta Dytso December 2026'. https://hexagonmath.org/2612.02162v1 considers estimation of a single anisotropic linear functional. I found no matching rate for the vector problem.",
+      "scope": "The prior is rotationally invariant and supported on finitely many spheres. The source obtains a linear lower bound in R. The sharp order would quantify how many radii a distribution maximizing estimation risk needs."
+    },
+    {
+      "id": "P08",
+      "label": "Uniform counting error for boxes in three dimensions",
+      "question": "For N≥2 define D(N) as the infimum over N-point sets P⊂[0,1)³ of sup_{0≤x,y,z≤1} |#(P∩([0,x)×[0,y)×[0,z)))−Nxyz|. Determine the asymptotic order of D(N) by proving matching upper and lower bounds up to absolute constant factors as N tends to infinity.",
+      "source": "https://arxiv.org/pdf/1601.03978#page=131",
+      "locator": "Dũng, Temlyakov and Ullrich, Open problem 8.4, d=3. We use the unnormalized error, multiplying their discrepancy by N.",
+      "status_check": "Searched '\"star discrepancy\" 2026 upper bound three dimensions log 3/2 sharp Wengiel solved December'. https://arxiv.org/abs/2611.24934 claims a lower bound of order (log N)^(3/2) and an upper bound of order (log N)^(2−1/16). I found no matching pair.",
+      "scope": "The supremum over boxes asks for uniform accuracy. The sharp finite-moment estimates reported by the later preprint leave a gap at the supremum. The task asks for the order itself, avoiding an earlier proposed exponent contradicted by that preprint."
+    },
+    {
+      "id": "P05",
+      "label": "Total variation under centered averaging",
+      "question": "For g:ℝ→ℝ let V(g) be the supremum of ∑ᵢ₌₁ᵐ |g(xᵢ)−g(xᵢ₋₁)| over all finite strictly increasing lists x₀,…,xₘ. Suppose V(f)<∞ and write a₊ and a₋ for the respective limits of f at +∞ and −∞. Set M f(x)=sup_{r>0} (1/(2r))∫_{x−r}^{x+r}|f(y)|dy. Must V(M f)≤V(f)−(1/2)·abs(|a₊|−|a₋|) hold for every such f?",
+      "source": "https://arxiv.org/pdf/2407.06734#page=2",
+      "locator": "Hagelstein, Kosz and Stempak, §1, Conjecture Δ, inequality (1.1).",
+      "status_check": "Searched '\"variation\" \"centered maximal\" 2026 sharp conjecture solution BV real line discrete'. https://arxiv.org/abs/2610.18544 treats characteristic functions in dimension one. I found no proof of the full inequality with the endpoint term.",
+      "scope": "The source proves this sharper variation estimate for step functions with gaps. General inputs need not have gaps, and the supremum over all radii prevents an immediate argument by linearity."
+    },
+    {
+      "id": "E585",
+      "label": "Paired cycles",
+      "question": "What is the maximum number of edges possible in a simple graph on n vertices containing no two edge-disjoint simple cycles with identical vertex sets?",
+      "source": "https://www.erdosproblems.com/585",
+      "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/585.lean#L63",
+      "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 585 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+      "scope": "Named problem in two curated registers. Paired cycles. No presumption of equal difficulty."
+    },
+    {
+      "id": "E20",
+      "label": "Uniform petals",
+      "question": "For every integer k≥3 is there a constant C depending only on k such that any family of more than Cⁿ distinct n-element sets, n≥1, contains k members whose pairwise intersections are all the same set?",
+      "source": "https://www.erdosproblems.com/20",
+      "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/20.lean#L53",
+      "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 20 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+      "scope": "Named problem in two curated registers. Uniform petals. No presumption of equal difficulty."
+    }
+  ]
+}

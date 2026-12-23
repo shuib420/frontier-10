@@ -1,0 +1,272 @@
+[
+  {
+    "id": "E20",
+    "label": "Uniform petals",
+    "question": "For every integer k≥3 is there a constant C depending only on k such that any family of more than Cⁿ distinct n-element sets, n≥1, contains k members whose pairwise intersections are all the same set?",
+    "source": "https://www.erdosproblems.com/20",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/20.lean#L53",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 20 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Uniform petals. No presumption of equal difficulty."
+  },
+  {
+    "id": "E61",
+    "label": "Induced exclusions",
+    "question": "For every fixed finite simple graph H is there a c>0 such that every n-vertex graph with no induced copy of H has a clique or an independent set of size at least n^c?",
+    "source": "https://www.erdosproblems.com/61",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/61.lean#L48",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 61 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Induced exclusions. No presumption of equal difficulty."
+  },
+  {
+    "id": "E77",
+    "label": "Diagonal Ramsey limit",
+    "question": "Write R(k) for the smallest N such that every red-blue coloring of the edges of the complete graph on N vertices contains a monochromatic k-clique. Determine whether R(k)^(1/k) converges, and find its limit if so.",
+    "source": "https://www.erdosproblems.com/77",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/77.lean#L53",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 77 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Diagonal Ramsey limit. No presumption of equal difficulty."
+  },
+  {
+    "id": "E86",
+    "label": "Squares in the cube",
+    "question": "For each ε>0, must every sufficiently large n-dimensional binary cube graph subgraph with at least (1/2+ε)n 2^(n−1) edges contain a four-cycle? Cube edges join binary strings differing at just one position.",
+    "source": "https://www.erdosproblems.com/86",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/86.lean#L44",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 86 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Squares in the cube. No presumption of equal difficulty."
+  },
+  {
+    "id": "E87",
+    "label": "Chromatic Ramsey growth",
+    "question": "For a finite graph H write R(H) for the two-color diagonal edge Ramsey number for monochromatic copies of H. Given 0<ε<1, must R(H)>(1−ε)^k R(K_k) hold for all sufficiently large k and all k-chromatic graphs H?",
+    "source": "https://www.erdosproblems.com/87",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/87.lean#L44",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 87 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Chromatic Ramsey growth. No presumption of equal difficulty."
+  },
+  {
+    "id": "E89",
+    "label": "Distinct planar distances",
+    "question": "Is there c>0 such that all sufficiently large sets of n points in the Euclidean plane determine at least cn/√log n different positive distances?",
+    "source": "https://www.erdosproblems.com/89",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/89.lean#L49",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 89 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Distinct planar distances. No presumption of equal difficulty."
+  },
+  {
+    "id": "E99",
+    "label": "Equilateral contacts",
+    "question": "Among n points of the plane with minimum pairwise distance one, minimize the diameter. For every sufficiently large n must each minimizing configuration contain an equilateral triangle of side one?",
+    "source": "https://www.erdosproblems.com/99",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/99.lean#L47",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 99 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Equilateral contacts. No presumption of equal difficulty."
+  },
+  {
+    "id": "E100",
+    "label": "Separated distances",
+    "question": "For a set of n points in the Euclidean plane assume any two distinct values among their pairwise distances, including zero, differ by at least one. Must the diameter be at least cn for some absolute c>0 and all sufficiently large n?",
+    "source": "https://www.erdosproblems.com/100",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/100.lean#L43",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 100 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Separated distances. No presumption of equal difficulty."
+  },
+  {
+    "id": "E101",
+    "label": "Four-point lines",
+    "question": "Among n distinct planar points with no five collinear, is the maximum possible number of lines through four of the points o(n²)?",
+    "source": "https://www.erdosproblems.com/101",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/101.lean#L46",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 101 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Four-point lines. No presumption of equal difficulty."
+  },
+  {
+    "id": "E104",
+    "label": "Unit circles",
+    "question": "Do n distinct points of the Euclidean plane always determine o(n²) distinct unit circles containing at least three of the points, uniformly as n grows?",
+    "source": "https://www.erdosproblems.com/104",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/104.lean#L60",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 104 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Unit circles. No presumption of equal difficulty."
+  },
+  {
+    "id": "E120",
+    "label": "Avoidable affine patterns",
+    "question": "For every infinite subset A of the real line, does there exist a Lebesgue measurable set E of positive measure containing no copy aA+b for any real a≠0 and b?",
+    "source": "https://www.erdosproblems.com/120",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/120.lean#L47",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 120 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Avoidable affine patterns. No presumption of equal difficulty."
+  },
+  {
+    "id": "E159",
+    "label": "Square versus clique",
+    "question": "Do constants c,C>0 exist such that every red-blue edge coloring of the complete graph on ⌈Cn^(2−c)⌉ vertices yields a red cycle of length four or a blue clique of size n for all sufficiently large n?",
+    "source": "https://www.erdosproblems.com/159",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/159.lean#L42",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 159 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Square versus clique. No presumption of equal difficulty."
+  },
+  {
+    "id": "E174",
+    "label": "Euclidean monochromatic configurations",
+    "question": "Characterize the finite Euclidean configurations A for which every positive integer k admits a dimension d such that every coloring of real d-space with k colors has a monochromatic set congruent to A.",
+    "source": "https://www.erdosproblems.com/174",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/174.lean#L79",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 174 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Euclidean monochromatic configurations. No presumption of equal difficulty."
+  },
+  {
+    "id": "E213",
+    "label": "Integral configurations",
+    "question": "For every n≥4 does there exist a set of n points in the Euclidean plane with all pairwise distances integers, no three collinear and no four on one circle?",
+    "source": "https://www.erdosproblems.com/213",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/213.lean#L46",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 213 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Integral configurations. No presumption of equal difficulty."
+  },
+  {
+    "id": "E217",
+    "label": "Distance multiplicities",
+    "question": "Determine all n≥1 for which there are n points in the Euclidean plane, no three collinear and no four concyclic, with n−1 distinct positive distances occurring 1,2,…,n−1 times in some order among unordered pairs.",
+    "source": "https://www.erdosproblems.com/217",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/217.lean#L39",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 217 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Distance multiplicities. No presumption of equal difficulty."
+  },
+  {
+    "id": "E352",
+    "label": "Prescribed area",
+    "question": "Does some finite c>0 guarantee that every Lebesgue measurable subset of the Euclidean plane of area at least c contains the three vertices of a triangle of area one?",
+    "source": "https://www.erdosproblems.com/352",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/352.lean#L37",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 352 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Prescribed area. No presumption of equal difficulty."
+  },
+  {
+    "id": "E517",
+    "label": "Sparse entire functions",
+    "question": "Let f(z)=∑ₖ₌₁^∞ aₖz^(nₖ) be entire, with nonzero complex coefficients and strictly increasing nonnegative integer exponents satisfying nₖ/k→∞. Must every complex value have infinitely many distinct preimages?",
+    "source": "https://www.erdosproblems.com/517",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/517.lean#L37",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 517 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Sparse entire functions. No presumption of equal difficulty."
+  },
+  {
+    "id": "E544",
+    "label": "Triangle Ramsey gaps",
+    "question": "Let r(k) be the smallest N forcing a red triangle or blue k-clique in every red-blue edge coloring of the complete graph on N vertices. Does r(k+1)−r(k) tend to infinity?",
+    "source": "https://www.erdosproblems.com/544",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/544.lean#L41",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 544 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Triangle Ramsey gaps. No presumption of equal difficulty."
+  },
+  {
+    "id": "E572",
+    "label": "Even cycle extremal growth",
+    "question": "For each integer k≥3, is there c_k>0 such that for every sufficiently large n a simple graph on n vertices with at least c_k n^(1+1/k) edges contains no cycle of length exactly 2k? The request is for existence of such a graph.",
+    "source": "https://www.erdosproblems.com/572",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/572.lean#L45",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 572 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Even cycle extremal growth. No presumption of equal difficulty."
+  },
+  {
+    "id": "E585",
+    "label": "Paired cycles",
+    "question": "What is the maximum number of edges possible in a simple graph on n vertices containing no two edge-disjoint simple cycles with identical vertex sets?",
+    "source": "https://www.erdosproblems.com/585",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/585.lean#L63",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 585 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Paired cycles. No presumption of equal difficulty."
+  },
+  {
+    "id": "E640",
+    "label": "Chromatic odd cycle",
+    "question": "For each k≥3 does there exist f(k) such that every finite simple graph of chromatic number at least f(k) has an odd cycle whose vertex set induces a graph of chromatic number at least k? Chords count in the induced graph.",
+    "source": "https://www.erdosproblems.com/640",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/640.lean#L45",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 640 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Chromatic odd cycle. No presumption of equal difficulty."
+  },
+  {
+    "id": "E657",
+    "label": "Scalene triples",
+    "question": "Suppose every three points in a planar set of n points determine three different distances, including for collinear triples. Must the minimum possible number of distinct distances divided by n tend to infinity?",
+    "source": "https://www.erdosproblems.com/657",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/657.lean#L50",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 657 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Scalene triples. No presumption of equal difficulty."
+  },
+  {
+    "id": "E660",
+    "label": "Polyhedral distances",
+    "question": "For every ε>0 must the vertices of every convex polyhedron in three-dimensional Euclidean space with sufficiently many vertices n determine at least (1−ε)n/2 different positive distances?",
+    "source": "https://www.erdosproblems.com/660",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/660.lean#L55",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 660 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Polyhedral distances. No presumption of equal difficulty."
+  },
+  {
+    "id": "E713",
+    "label": "Bipartite extremal law",
+    "question": "For every fixed finite simple bipartite graph H with at least two edges do there exist c>0 and 1≤α<2 such that the maximum number of edges in an n-vertex simple graph containing no copy of H is asymptotic to c n^α?",
+    "source": "https://www.erdosproblems.com/713",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/713.lean#L48",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 713 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Bipartite extremal law. No presumption of equal difficulty."
+  },
+  {
+    "id": "E714",
+    "label": "Balanced bicliques",
+    "question": "For every integer r≥2, can one find c_r>0 so that for every sufficiently large n there exists a simple graph on n vertices with at least c_r n^(2−1/r) edges and no complete bipartite subgraph with r vertices on each side?",
+    "source": "https://www.erdosproblems.com/714",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/714.lean#L42",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 714 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Balanced bicliques. No presumption of equal difficulty."
+  },
+  {
+    "id": "E812",
+    "label": "Successive Ramsey ratios",
+    "question": "Write R(n) for the least N forcing a monochromatic clique of size n in every red-blue edge coloring of the complete graph on N vertices. Is there c>0 such that R(n+1)/R(n)≥1+c for all sufficiently large n?",
+    "source": "https://www.erdosproblems.com/812",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/812.lean#L42",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 812 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Successive Ramsey ratios. No presumption of equal difficulty."
+  },
+  {
+    "id": "E949",
+    "label": "Avoidance by a continuum",
+    "question": "If S is a subset of the reals with no solutions a+b=c in S, must there exist a subset A of its complement of cardinality continuum with A+A also disjoint from S? Repeated summands are allowed.",
+    "source": "https://www.erdosproblems.com/949",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/949.lean#L39",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 949 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Avoidance by a continuum. No presumption of equal difficulty."
+  },
+  {
+    "id": "E1035",
+    "label": "Spanning hypercube",
+    "question": "Is there an absolute c>0 such that every simple graph on 2^n vertices with minimum degree greater than (1−c)2^n contains as a subgraph the graph on all binary strings of length n joined at Hamming distance one?",
+    "source": "https://www.erdosproblems.com/1035",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/1035.lean#L41",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 1035 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Spanning hypercube. No presumption of equal difficulty."
+  },
+  {
+    "id": "E1120",
+    "label": "Polynomial sublevel paths",
+    "question": "For each complex monic polynomial f of degree n with all zeros in the closed unit disk take the infimum of lengths of paths from 0 to the unit circle inside {|f|≤1}, taking infinity if none exists. Determine the worst case over f as a function of n.",
+    "source": "https://www.erdosproblems.com/1120",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/1120.lean#L61",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 1120 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Polynomial sublevel paths. No presumption of equal difficulty."
+  },
+  {
+    "id": "E1159",
+    "label": "Bounded line intersections",
+    "question": "Is there a universal constant C>1 such that every finite projective plane contains a point set S with between 1 and C points of S on each line, inclusive?",
+    "source": "https://www.erdosproblems.com/1159",
+    "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/1159.lean#L42",
+    "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 1159 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+    "scope": "Named problem in two curated registers. Bounded line intersections. No presumption of equal difficulty."
+  }
+]

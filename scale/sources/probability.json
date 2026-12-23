@@ -1,0 +1,92 @@
+[
+  {
+    "id": "P01",
+    "label": "Increasing subsequences of a walk",
+    "question": "Let S₀=0 and let the increments Sᵢ−Sᵢ₋₁ be independent, each taking −1 and +1 with equal probabilities. Let Lₙ be the maximum k for which 0≤i₁<⋯<iₖ<n and Sᵢ₁≤⋯≤Sᵢₖ. Is there a fixed finite a>0 for which P(Lₙ≤√n (log n)^a) tends to 1 as n tends to infinity?",
+    "source": "https://arxiv.org/pdf/1407.2860#page=17",
+    "locator": "Angel, Balka and Peres, §5, Question 5.1, second part (simple random walk).",
+    "status_check": "Searched '\"increasing subsequences\" \"random walks\" polylogarithmic 2026 Angel Balka solution'. https://arxiv.org/abs/2605.29185 investigates biased Gaussian walks numerically. No proof or disproof for these symmetric unit steps surfaced.",
+    "scope": "The paper attains an upper bound n^(1/2+o(1)) and a lower bound involving a logarithm. A fixed power of log n in the upper bound is substantially more restrictive."
+  },
+  {
+    "id": "P02",
+    "label": "Endpoint displacement of planar walks",
+    "question": "Choose uniformly among all sequences v₀,…,vₙ of distinct points of ℤ² with v₀=(0,0) and Euclidean distance 1 between successive points. Is it true that log E[‖vₙ‖₂²] / log n tends to 3/2 as n tends to infinity?",
+    "source": "https://arxiv.org/pdf/1205.0401#page=2",
+    "locator": "Duminil-Copin and Hammond, §1.2, first display, d=2. The law is specified in §1.1.",
+    "status_check": "Searched '2026 \"self-avoiding walks\" \"displacement\" 3/4 square lattice exponent solved'. https://arxiv.org/abs/2612.12470v2 reports improved diameter and counting bounds. I found no matching endpoint exponent theorem.",
+    "scope": "The source proves sub-ballistic motion. Even a bound on diameter of order n exp(−c√log n) leaves the conjectured exponent undetermined."
+  },
+  {
+    "id": "P03",
+    "label": "Radius of a growing planar cluster",
+    "question": "Start with A₀={(0,0)} on the square lattice ℤ². Given Aₜ, let B consist of Aₜ and all its nearest neighbors. Add to Aₜ one site sampled from the limiting law, as m tends to infinity, of the first site of B hit by a simple symmetric nearest-neighbor walk from (m,0). Use fresh randomness at each step. For Rₜ=max{|x|+|y| : (x,y)∈Aₜ}, do there exist 1/2<α<1 and 0<c≤C<∞ such that c t^α≤E[Rₜ]≤C t^α for all sufficiently large t?",
+    "source": "https://arxiv.org/pdf/1705.06095#page=4",
+    "locator": "Benjamini and Yadin, Definition 1.1 and Conjecture 1.2, d=2. The planar entrance law is specified by a start tending to infinity.",
+    "status_check": "Searched '2026 \"diffusion-limited aggregation\" lower bounds growth radius Z^2 solved DLA'. https://arxiv.org/abs/2610.37625 excludes certain shapes and proves linear boundary growth. No two-sided power law for the expected radius surfaced.",
+    "scope": "Volume alone gives order √t from below. The question asks for matching power bounds strictly beyond that scale, despite the changing distribution of attachment sites."
+  },
+  {
+    "id": "P04",
+    "label": "Fluctuations of shortest travel times",
+    "question": "Assign independent exponential random variables of mean one to the undirected nearest-neighbor edges of ℤ². Let Tₙ be the infimum of total edge weight over all finite paths from (0,0) to (0,n), allowing steps in all four directions. Are there constants 0<c≤C<∞ such that c n^(2/3)≤Var(Tₙ)≤C n^(2/3) for all sufficiently large n?",
+    "source": "https://www2.math.upenn.edu/~pemantle/papers/firstvar.pdf#page=1",
+    "locator": "Pemantle and Peres, Planar first-passage percolation times are not tight, opening paragraph, second sentence.",
+    "status_check": "Searched 'first passage percolation conjecture lattice 2026 variance 2/3 exact exponent'. https://arxiv.org/abs/2610.42124 proves a power improvement for rotationally invariant models. No matching square-lattice result surfaced.",
+    "scope": "The source proves a logarithmic variance lower bound. The proposed order concerns minimization along unrestricted paths and does not follow from solvable directed growth models."
+  },
+  {
+    "id": "P05",
+    "label": "Total variation under centered averaging",
+    "question": "For g:ℝ→ℝ let V(g) be the supremum of ∑ᵢ₌₁ᵐ |g(xᵢ)−g(xᵢ₋₁)| over all finite strictly increasing lists x₀,…,xₘ. Suppose V(f)<∞ and write a₊ and a₋ for the respective limits of f at +∞ and −∞. Set M f(x)=sup_{r>0} (1/(2r))∫_{x−r}^{x+r}|f(y)|dy. Must V(M f)≤V(f)−(1/2)·abs(|a₊|−|a₋|) hold for every such f?",
+    "source": "https://arxiv.org/pdf/2407.06734#page=2",
+    "locator": "Hagelstein, Kosz and Stempak, §1, Conjecture Δ, inequality (1.1).",
+    "status_check": "Searched '\"variation\" \"centered maximal\" 2026 sharp conjecture solution BV real line discrete'. https://arxiv.org/abs/2610.18544 treats characteristic functions in dimension one. I found no proof of the full inequality with the endpoint term.",
+    "scope": "The source proves this sharper variation estimate for step functions with gaps. General inputs need not have gaps, and the supremum over all radii prevents an immediate argument by linearity."
+  },
+  {
+    "id": "P06",
+    "label": "Support of a least favorable distribution",
+    "question": "Fix an integer d≥2. For R>0 and a probability distribution μ on the closed radius-R Euclidean ball about 0 in ℝᵈ, let X have law μ and let Z be independent with d independent standard normal coordinates. Define b(μ)=E‖X−E[X | X+Z]‖₂². Let μᵣ be the unique maximizer of b over those distributions, and let K_d(R) be the number of distinct radii ‖x‖₂ represented in its support. Determine the asymptotic order of K_d(R) as R tends to infinity for every fixed d, by proving matching upper and lower bounds up to constants depending only on d.",
+    "source": "https://arxiv.org/pdf/2610.21726#page=20",
+    "locator": "Barletta and Dytso, §V, last paragraph before Appendix A, growth-rate question. See also Theorem 6, (205), p. 18. Verified via https://borowiecki.dev/pdf/2610.21726#page=20.",
+    "status_check": "Searched '\"shell\" \"least favorable prior\" vector bounded gaussian mean growth asymptotics Barletta Dytso December 2026'. https://hexagonmath.org/2612.02162v1 considers estimation of a single anisotropic linear functional. I found no matching rate for the vector problem.",
+    "scope": "The prior is rotationally invariant and supported on finitely many spheres. The source obtains a linear lower bound in R. The sharp order would quantify how many radii a distribution maximizing estimation risk needs."
+  },
+  {
+    "id": "P07",
+    "label": "Agreement of nonlinear harmonic functions",
+    "question": "Let Ω be a connected open subset of ℝᵈ, d≥3, and 1<p<∞ with p≠2. Suppose u and v are real C¹ functions on Ω. For each w in {u,v} and every smooth φ compactly supported in Ω assume ∫_Ω |∇w|^(p−2)∇w·∇φ dx=0, with |z|^(p−2)z interpreted as zero at z=0. If u=v on a nonempty open subset of Ω, must u=v throughout Ω?",
+    "source": "https://arxiv.org/pdf/1105.1241#page=1",
+    "locator": "Granlund and Marola, §1, question immediately following equation (1.1), restricted to the nonlinear, higher-dimensional cases.",
+    "status_check": "Searched '\"p-harmonic\" \"unique continuation\" higher dimensions 2026 proof vanishing p-Laplacian'. https://arxiv.org/abs/2611.06694 treats axial symmetry in higher dimensions. No unrestricted two-solution result surfaced.",
+    "scope": "The planar argument uses properties of the complex gradient. In higher dimensions even continuation from an open zero set is delicate, and subtracting two solutions need not yield another solution."
+  },
+  {
+    "id": "P08",
+    "label": "Uniform counting error for boxes in three dimensions",
+    "question": "For N≥2 define D(N) as the infimum over N-point sets P⊂[0,1)³ of sup_{0≤x,y,z≤1} |#(P∩([0,x)×[0,y)×[0,z)))−Nxyz|. Determine the asymptotic order of D(N) by proving matching upper and lower bounds up to absolute constant factors as N tends to infinity.",
+    "source": "https://arxiv.org/pdf/1601.03978#page=131",
+    "locator": "Dũng, Temlyakov and Ullrich, Open problem 8.4, d=3. We use the unnormalized error, multiplying their discrepancy by N.",
+    "status_check": "Searched '\"star discrepancy\" 2026 upper bound three dimensions log 3/2 sharp Wengiel solved December'. https://arxiv.org/abs/2611.24934 claims a lower bound of order (log N)^(3/2) and an upper bound of order (log N)^(2−1/16). I found no matching pair.",
+    "scope": "The supremum over boxes asks for uniform accuracy. The sharp finite-moment estimates reported by the later preprint leave a gap at the supremum. The task asks for the order itself, avoiding an earlier proposed exponent contradicted by that preprint."
+  },
+  {
+    "id": "P09",
+    "label": "Range of a walk after edge reinforcement",
+    "question": "Fix d≥2. Start a walk at the origin of ℤᵈ with every undirected nearest-neighbor edge of weight 1. At each step choose an incident edge with probability proportional to its current weight and traverse it. On its first traversal set that edge's weight permanently to β>1. Let Rₙ be the number of distinct vertices visited from time 0 through time n. For each d, does a finite threshold b_d≥1 exist such that whenever β>b_d there is C=C(β,d)<∞ with E[Rₙ]≤C n^(d/(d+1)) for every n≥1?",
+    "source": "https://arxiv.org/pdf/2610.00090#page=13",
+    "locator": "Bou-Rabee and Peres, §9, Problem 1, first question only.",
+    "status_check": "Searched '2026 \"once-reinforced\" exact order expected range asymptotic upper bound large reinforcement conjecture'. The related-work discussion in §1 of https://arxiv.org/abs/2610.10162 distinguishes the centrally excited model. No matching upper bound for this walk surfaced.",
+    "scope": "The source proves a matching lower bound for all reinforcement strengths. The upper bound would characterize the predicted compact exploration regime at strong reinforcement."
+  },
+  {
+    "id": "P10",
+    "label": "Matching patterns in every permutation",
+    "question": "Is there an absolute c>0 such that, for every sufficiently large n and every permutation π of {1,…,n}, one can find two disjoint lists of indices i₁<⋯<iₖ and j₁<⋯<jₖ with k≥c n^(2/3) for which π(iₐ)<π(i_b) if and only if π(jₐ)<π(j_b) for every 1≤a,b≤k? The lists may interleave.",
+    "source": "https://arxiv.org/pdf/2001.05589#page=3",
+    "locator": "Dudek, Grytczuk and Ruciński, Conjecture 1.1 (Gawron). This asks for the missing universal lower bound.",
+    "status_check": "Searched '\"Gawron\" twins in permutations 2026 conjecture solved lower bound n^(2/3)'. https://arxiv.org/abs/2003.00363 shows a universal exponent 3/5 and exponent 2/3 for random permutations. https://arxiv.org/abs/2510.04335 treats variants. No universal 2/3 result surfaced.",
+    "scope": "Random permutations establish sharpness of the proposed order. The universal guarantee must also handle exceptional permutations with highly structured order patterns."
+  }
+]

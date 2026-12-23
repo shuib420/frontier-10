@@ -1,0 +1,17 @@
+{
+  "1": "Do constants c,C>0 exist such that every red-blue edge coloring of the complete graph on ⌈Cn^(2−c)⌉ vertices yields a red cycle of length four or a blue clique of size n for all sufficiently large n?",
+  "2": "For each ε>0, must every sufficiently large n-dimensional binary cube graph subgraph with at least (1/2+ε)n 2^(n−1) edges contain a four-cycle? Cube edges join binary strings differing at just one position.",
+  "3": "For each k≥3 does there exist f(k) such that every finite simple graph of chromatic number at least f(k) has an odd cycle whose vertex set induces a graph of chromatic number at least k? Chords count in the induced graph.",
+  "4": "Among n points of the plane with minimum pairwise distance one, minimize the diameter. For every sufficiently large n must each minimizing configuration contain an equilateral triangle of side one?",
+  "5": "Among n distinct planar points with no five collinear, is the maximum possible number of lines through four of the points o(n²)?",
+  "6": "Let r(k) be the smallest N forcing a red triangle or blue k-clique in every red-blue edge coloring of the complete graph on N vertices. Does r(k+1)−r(k) tend to infinity?",
+  "7": "For every fixed finite simple graph H is there a c>0 such that every n-vertex graph with no induced copy of H has a clique or an independent set of size at least n^c?",
+  "8": "For each integer n ≥ 0 let aₙ count permutations of {1,…,n} that contain no subsequence with the same relative order as 2143, 3142 or 263514. Positions in a subsequence need not be consecutive. Set a₀ = 1. Is ∑_{n≥0} aₙ xⁿ = (3−x−√(1−6x+x²))/2 as formal power series, with square root of constant term 1?",
+  "9": "Is there c>0 such that all sufficiently large sets of n points in the Euclidean plane determine at least cn/√log n different positive distances?",
+  "10": "Characterize the finite Euclidean configurations A for which every positive integer k admits a dimension d such that every coloring of real d-space with k colors has a monochromatic set congruent to A.",
+  "11": "Write R(n) for the least N forcing a monochromatic clique of size n in every red-blue edge coloring of the complete graph on N vertices. Is there c>0 such that R(n+1)/R(n)≥1+c for all sufficiently large n?",
+  "12": "Let n and k be integers with n > 2k > 0. Let F be a family of k-element subsets of {1,…,n} such that every two members intersect. Count each distinct set A ∖ B with A,B ∈ F once, allowing A = B. Must the count be at most ∑_{j=0}^{k−1} binom(n−1,j)?",
+  "13": "Determine all n≥1 for which there are n points in the Euclidean plane, no three collinear and no four concyclic, with n−1 distinct positive distances occurring 1,2,…,n−1 times in some order among unordered pairs.",
+  "14": "Does some finite c>0 guarantee that every Lebesgue measurable subset of the Euclidean plane of area at least c contains the three vertices of a triangle of area one?",
+  "15": "Let f(z)=∑ₖ₌₁^∞ aₖz^(nₖ) be entire, with nonzero complex coefficients and strictly increasing nonnegative integer exponents satisfying nₖ/k→∞. Must every complex value have infinitely many distinct preimages?"
+}

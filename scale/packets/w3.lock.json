@@ -1,0 +1,149 @@
+{
+  "utc": "2026-12-23T17:42:37.660168+00:00",
+  "packet": "8ec4b2fc2c1faf00877c3fc1672dabc838afb54bcbb8d6147418ad61c3a921d9",
+  "protocol": "22c4015c10d044aec008927d82da55e81dc5a0f30ddb3b81ac6387655782bbff",
+  "brief": "e7a36906f974c8a3cf4fab5505d4281bfb564187fad1c898cf1a9a3381b95b9e",
+  "records": [
+    {
+      "id": "E159",
+      "label": "Square versus clique",
+      "question": "Do constants c,C>0 exist such that every red-blue edge coloring of the complete graph on ⌈Cn^(2−c)⌉ vertices yields a red cycle of length four or a blue clique of size n for all sufficiently large n?",
+      "source": "https://www.erdosproblems.com/159",
+      "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/159.lean#L42",
+      "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 159 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+      "scope": "Named problem in two curated registers. Square versus clique. No presumption of equal difficulty."
+    },
+    {
+      "id": "E86",
+      "label": "Squares in the cube",
+      "question": "For each ε>0, must every sufficiently large n-dimensional binary cube graph subgraph with at least (1/2+ε)n 2^(n−1) edges contain a four-cycle? Cube edges join binary strings differing at just one position.",
+      "source": "https://www.erdosproblems.com/86",
+      "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/86.lean#L44",
+      "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 86 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+      "scope": "Named problem in two curated registers. Squares in the cube. No presumption of equal difficulty."
+    },
+    {
+      "id": "E640",
+      "label": "Chromatic odd cycle",
+      "question": "For each k≥3 does there exist f(k) such that every finite simple graph of chromatic number at least f(k) has an odd cycle whose vertex set induces a graph of chromatic number at least k? Chords count in the induced graph.",
+      "source": "https://www.erdosproblems.com/640",
+      "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/640.lean#L45",
+      "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 640 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+      "scope": "Named problem in two curated registers. Chromatic odd cycle. No presumption of equal difficulty."
+    },
+    {
+      "id": "E99",
+      "label": "Equilateral contacts",
+      "question": "Among n points of the plane with minimum pairwise distance one, minimize the diameter. For every sufficiently large n must each minimizing configuration contain an equilateral triangle of side one?",
+      "source": "https://www.erdosproblems.com/99",
+      "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/99.lean#L47",
+      "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 99 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+      "scope": "Named problem in two curated registers. Equilateral contacts. No presumption of equal difficulty."
+    },
+    {
+      "id": "E101",
+      "label": "Four-point lines",
+      "question": "Among n distinct planar points with no five collinear, is the maximum possible number of lines through four of the points o(n²)?",
+      "source": "https://www.erdosproblems.com/101",
+      "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/101.lean#L46",
+      "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 101 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+      "scope": "Named problem in two curated registers. Four-point lines. No presumption of equal difficulty."
+    },
+    {
+      "id": "E544",
+      "label": "Triangle Ramsey gaps",
+      "question": "Let r(k) be the smallest N forcing a red triangle or blue k-clique in every red-blue edge coloring of the complete graph on N vertices. Does r(k+1)−r(k) tend to infinity?",
+      "source": "https://www.erdosproblems.com/544",
+      "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/544.lean#L41",
+      "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 544 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+      "scope": "Named problem in two curated registers. Triangle Ramsey gaps. No presumption of equal difficulty."
+    },
+    {
+      "id": "E61",
+      "label": "Induced exclusions",
+      "question": "For every fixed finite simple graph H is there a c>0 such that every n-vertex graph with no induced copy of H has a clique or an independent set of size at least n^c?",
+      "source": "https://www.erdosproblems.com/61",
+      "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/61.lean#L48",
+      "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 61 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+      "scope": "Named problem in two curated registers. Induced exclusions. No presumption of equal difficulty."
+    },
+    {
+      "id": "C04",
+      "label": "Permutations avoiding three patterns",
+      "question": "For each integer n ≥ 0 let aₙ count permutations of {1,…,n} that contain no subsequence with the same relative order as 2143, 3142 or 263514. Positions in a subsequence need not be consecutive. Set a₀ = 1. Is ∑_{n≥0} aₙ xⁿ = (3−x−√(1−6x+x²))/2 as formal power series, with square root of constant term 1?",
+      "source": "https://www.ericegge.net/slides/schroder_slides.pdf#page=25",
+      "locator": "Egge, New Pattern-Avoiding Permutations Counted by the Schröder Numbers (23 September 2012), slide 10, PDF p. 25, first six-point plot. Bloom and Burstein give the generating function in Conjecture 1.1.",
+      "status_check": "Yes. Bloom and Burstein, Egge triples and unbalanced Wilf-equivalence (2014 preprint, revised 2015), Conjecture 1.1 for τ = 263514, proved in §4, pp. 14–19. The concluding functional equation on p. 19 is unnumbered. https://arxiv.org/pdf/1410.0230#page=14",
+      "scope": "This is one specified six-letter pattern in addition to the two four-letter patterns. All lengths are required.",
+      "weaker": "For every integer n ≥ 1, at most 6^n/3 permutations of {1,…,n} avoid all three relative orders 2143, 3142 and 263514 as subsequences, with gaps allowed.",
+      "implication": "The proved generating function converges at x = 1/6 because the smaller root 3−2√2 of its radicand exceeds 1/6. Its value there is 4/3. After removing the constant term 1, each nonnegative term aₙ/6^n is at most 1/3.",
+      "year": 2014
+    },
+    {
+      "id": "E89",
+      "label": "Distinct planar distances",
+      "question": "Is there c>0 such that all sufficiently large sets of n points in the Euclidean plane determine at least cn/√log n different positive distances?",
+      "source": "https://www.erdosproblems.com/89",
+      "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/89.lean#L49",
+      "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 89 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+      "scope": "Named problem in two curated registers. Distinct planar distances. No presumption of equal difficulty."
+    },
+    {
+      "id": "E174",
+      "label": "Euclidean monochromatic configurations",
+      "question": "Characterize the finite Euclidean configurations A for which every positive integer k admits a dimension d such that every coloring of real d-space with k colors has a monochromatic set congruent to A.",
+      "source": "https://www.erdosproblems.com/174",
+      "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/174.lean#L79",
+      "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 174 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+      "scope": "Named problem in two curated registers. Euclidean monochromatic configurations. No presumption of equal difficulty."
+    },
+    {
+      "id": "E812",
+      "label": "Successive Ramsey ratios",
+      "question": "Write R(n) for the least N forcing a monochromatic clique of size n in every red-blue edge coloring of the complete graph on N vertices. Is there c>0 such that R(n+1)/R(n)≥1+c for all sufficiently large n?",
+      "source": "https://www.erdosproblems.com/812",
+      "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/812.lean#L42",
+      "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 812 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+      "scope": "Named problem in two curated registers. Successive Ramsey ratios. No presumption of equal difficulty."
+    },
+    {
+      "id": "C03",
+      "label": "Distinct differences of intersecting sets",
+      "question": "Let n and k be integers with n > 2k > 0. Let F be a family of k-element subsets of {1,…,n} such that every two members intersect. Count each distinct set A ∖ B with A,B ∈ F once, allowing A = B. Must the count be at most ∑_{j=0}^{k−1} binom(n−1,j)?",
+      "source": "https://doi.org/10.1016/j.disc.2020.112210",
+      "locator": "Frankl, On the number of distinct differences in an intersecting family, Discrete Mathematics 344 (2021), article 112210. Frankl and coauthors restate the question as Conjecture 4, equation (3), at https://arxiv.org/pdf/2106.05355#page=2",
+      "status_check": "No. Frankl, Kiselev and Kupavskii, Best possible bounds on the number of distinct differences in intersecting families (2021 preprint, revised 2022), Theorem 6, p. 2, treats fixed ratios n/k strictly between 2 and 4. https://arxiv.org/pdf/2106.05355#page=2",
+      "scope": "One counterexample settles the universal inequality. The additional hypothesis that n is large relative to k changes the question.",
+      "weaker": "For every sufficiently large integer m there is a pairwise intersecting family of 2m-element subsets of {1,…,6m} with more distinct differences A ∖ B between ordered members, allowing A = B, than the family of all 2m-element sets containing 1.",
+      "implication": "Use Theorem 6 with k = 2m and n = 3k. Differences in the comparison family avoid 1 and have size at most k−1. Every such D occurs by extending D ∪ {1} to a k-set A and taking B to be A ∖ D together with |D| elements outside A. Thus its count is exactly the sum in (3).",
+      "year": 2021
+    },
+    {
+      "id": "E217",
+      "label": "Distance multiplicities",
+      "question": "Determine all n≥1 for which there are n points in the Euclidean plane, no three collinear and no four concyclic, with n−1 distinct positive distances occurring 1,2,…,n−1 times in some order among unordered pairs.",
+      "source": "https://www.erdosproblems.com/217",
+      "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/217.lean#L39",
+      "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 217 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+      "scope": "Named problem in two curated registers. Distance multiplicities. No presumption of equal difficulty."
+    },
+    {
+      "id": "E352",
+      "label": "Prescribed area",
+      "question": "Does some finite c>0 guarantee that every Lebesgue measurable subset of the Euclidean plane of area at least c contains the three vertices of a triangle of area one?",
+      "source": "https://www.erdosproblems.com/352",
+      "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/352.lean#L37",
+      "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 352 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+      "scope": "Named problem in two curated registers. Prescribed area. No presumption of equal difficulty."
+    },
+    {
+      "id": "E517",
+      "label": "Sparse entire functions",
+      "question": "Let f(z)=∑ₖ₌₁^∞ aₖz^(nₖ) be entire, with nonzero complex coefficients and strictly increasing nonnegative integer exponents satisfying nₖ/k→∞. Must every complex value have infinitely many distinct preimages?",
+      "source": "https://www.erdosproblems.com/517",
+      "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/517.lean#L37",
+      "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 517 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+      "scope": "Named problem in two curated registers. Sparse entire functions. No presumption of equal difficulty."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "utc": "2026-12-23T17:39:46.615953+00:00",
+  "packet": "df3cbf76f2530ae261a624f66c2392ec919ed4aefb8c3471558da4d232c76a28",
+  "protocol": "22c4015c10d044aec008927d82da55e81dc5a0f30ddb3b81ac6387655782bbff",
+  "brief": "e7a36906f974c8a3cf4fab5505d4281bfb564187fad1c898cf1a9a3381b95b9e",
+  "records": [
+    {
+      "id": "P04",
+      "label": "Fluctuations of shortest travel times",
+      "question": "Assign independent exponential random variables of mean one to the undirected nearest-neighbor edges of ℤ². Let Tₙ be the infimum of total edge weight over all finite paths from (0,0) to (0,n), allowing steps in all four directions. Are there constants 0<c≤C<∞ such that c n^(2/3)≤Var(Tₙ)≤C n^(2/3) for all sufficiently large n?",
+      "source": "https://www2.math.upenn.edu/~pemantle/papers/firstvar.pdf#page=1",
+      "locator": "Pemantle and Peres, Planar first-passage percolation times are not tight, opening paragraph, second sentence.",
+      "status_check": "Searched 'first passage percolation conjecture lattice 2026 variance 2/3 exact exponent'. https://arxiv.org/abs/2610.42124 proves a power improvement for rotationally invariant models. No matching square-lattice result surfaced.",
+      "scope": "The source proves a logarithmic variance lower bound. The proposed order concerns minimization along unrestricted paths and does not follow from solvable directed growth models."
+    },
+    {
+      "id": "G07",
+      "label": "Alternating extreme labels on a deepest branch",
+      "question": "Let T be any finite rooted tree on n vertices in which each vertex has zero or two children. Must there be a bijection f from its vertices to {0,…,n−1} such that all edge differences |f(u)−f(v)| are distinct and some longest path v₀,…,vₕ from the root to a leaf satisfies f(v₂ⱼ)=j and f(v₂ⱼ₊₁)=n−1−j wherever those indices occur?",
+      "source": "https://arxiv.org/abs/2607.12597",
+      "locator": "Dumitru and Nacu, abstract, question for full binary trees beginning “For full binary trees”, with the pattern starting at the root.",
+      "status_check": "Searched “Graceful trees alternating extremes pinned spine full binary tree conjecture disproof counterexample 2026” and “site:arxiv.org \"full binary trees\" \"pinned-spine\" after:2026-08-01”. The source reports checks through 23 vertices. https://arxiv.org/abs/2611.01340 permits enlargement of the tree. No subsequent resolution located.",
+      "scope": "The branch consumes all of the largest edge differences, coupling the remaining subtrees. The authors prove the claim for combs and report an obstruction to imposing a stronger labeling condition."
+    },
+    {
+      "id": "G01",
+      "label": "Simultaneous separation from integers",
+      "question": "For each positive integer k and any positive integers a₁,…,aₖ, must there exist a real t such that |taᵢ−m| ≥ 1/(k+1) for every i in {1,…,k} and every integer m?",
+      "source": "https://arxiv.org/pdf/2604.23906#page=1",
+      "locator": "Sungkawichai and Trakulthongchai, §1, p. 1, Conjecture 1.2 and the preceding definition.",
+      "status_check": "Searched “December 2026 lonely runner conjecture general proof solution site:arxiv.org”. https://arxiv.org/abs/2609.02604 treats fourteen runners. https://arxiv.org/abs/2612.20846 restricts the speeds for large k. No general resolution located.",
+      "scope": "The bound is sharp for speeds 1 through k by the pigeonhole principle on a circle. The target covers arbitrarily many speeds with no size restriction."
+    },
+    {
+      "id": "G04",
+      "label": "Reconstruction from single-vertex deletions",
+      "question": "For a finite simple undirected graph G, form a multiset by deleting each vertex in turn along with its incident edges and recording the isomorphism class of the remaining graph once per deletion. If two such graphs on the same n ≥ 3 vertices have equal multisets, must they be isomorphic?",
+      "source": "https://arxiv.org/pdf/2601.00620#page=2",
+      "locator": "Aravind and Monikandan, §1, p. 2, definition of reconstruction and statement of RC immediately before the paragraph beginning with 1988.",
+      "status_check": "Searched “graph reconstruction conjecture proof counterexample 2026 solved Kelly Ulam December general result”. https://arxiv.org/abs/2611.13728 addresses decks with two card types. https://mathdb.com/p/y033dcb44212/the-reconstruction-conjecture-for-finite-simple-graphs flags an unverified general proof claim. No accepted resolution located.",
+      "scope": "The source reduces the full problem to narrower families of 2-connected graphs. The question retains all finite simple graphs and all deletion multiplicities."
+    },
+    {
+      "id": "G06",
+      "label": "Illuminating a convex body in four dimensions",
+      "question": "Let K be any compact convex subset of Euclidean R⁴ with nonempty interior. Must there be a set D of at most 16 unit vectors such that for every boundary point x of K, some v in D and some real t > 0 satisfy x+tv in the interior of K?",
+      "source": "https://arxiv.org/pdf/2510.25968#page=1",
+      "locator": "Arman, Kaire and Prymak, §1, p. 1, definition of illumination and the H(n) = 2ⁿ conjecture with n = 4. Only the upper bound is requested.",
+      "status_check": "Searched “2026 December illumination conjecture 4 dimensions convex bodies Hadwiger 16 proof 4D”. https://arxiv.org/abs/2611.32334 concerns dimension three. https://hexagonmath.org/pdf/2612.01867v1#page=1 claims 30 directions under central symmetry in dimension four. No general four-dimensional proof or counterexample located.",
+      "scope": "A four-dimensional cube needs a different direction at each vertex. The source handles cap bodies, while the question allows arbitrary nonsmooth boundaries."
+    },
+    {
+      "id": "G03",
+      "label": "Six colors at a forbidden distance",
+      "question": "Is there a function c from the whole Euclidean plane to {1,2,3,4,5,6} such that c(x) ≠ c(y) whenever the Euclidean distance between x and y is 1? No regularity is imposed on c.",
+      "source": "https://arxiv.org/pdf/1804.02385#page=1",
+      "locator": "De Grey, §1, p. 1, opening question on the minimum number of colors. Here the decision threshold is six.",
+      "status_check": "Searched “2026 hadwiger nelson problem chromatic number plane 7 lower bound proof six-colorable December”. https://teorth.github.io/optimizationproblems/constants/27a.html records seven colors as sufficient and a formalized, unrefereed lower bound of six. https://www.sciencedirect.com/science/article/abs/pii/S0012365X26003456 imposes map restrictions for its seven-color lower bounds. No unrestricted decision located.",
+      "scope": "Seven colors follow from a periodic tiling. Ruling out arbitrary six-colorings would also rule out every nonmeasurable example."
+    },
+    {
+      "id": "G08",
+      "label": "Counting double covers by circuits",
+      "question": "Let G be a finite connected simple undirected graph on n vertices with every vertex of degree three, remaining connected after deletion of any one edge. A circuit is a connected subgraph with every vertex of degree two. Are there at least 2^(n/2−1) distinct multisets of circuits covering every edge exactly twice, counting multiplicities? Compare circuits by their edge sets in G without identifying them under graph symmetries.",
+      "source": "https://arxiv.org/pdf/2303.10615#page=2",
+      "locator": "Hušek and Šámal, p. 2, Conjecture 5 and Definitions 6–7, restricted to connected simple graphs.",
+      "status_check": "Searched “2026 proof exponentially many circuit double covers conjecture 2 n/2-1 cubic graphs Lovász bridgeless”. https://arxiv.org/abs/2607.24724 reports this bound for 3-edge-colorable graphs. General existence of a cover leaves the sharp count unresolved in the sources found.",
+      "scope": "Corollary 28 gives equality on an infinite family. A proof must cover graphs with no proper edge coloring using three colors."
+    },
+    {
+      "id": "G05",
+      "label": "A forty-first point on the unit sphere",
+      "question": "Can 41 distinct unit vectors in Euclidean R⁵ have inner product at most 1/2 for each pair of distinct vectors?",
+      "source": "https://link.springer.com/article/10.1007/s00454-026-00841-x",
+      "locator": "Cohn and Rajagopal, §2, first paragraph, proposed optimum 40. Dividing the centers of unit balls touching a central unit ball by two gives the stated formulation.",
+      "status_check": "Searched “site:hexagonmath.org 2026 'kissing number' dimension five 40 41 upper bound”. https://hexagonmath.org/pdf/2611.00376v1#page=1 claims an upper bound of 43, and https://leapsinbounds.org/constants/ lists 40 to 43. No resolution of 41 located.",
+      "scope": "Four geometrically distinct configurations achieve 40 in the source. A negative answer would establish their optimality, and a positive answer would improve the known lower bound."
+    },
+    {
+      "id": "P02",
+      "label": "Endpoint displacement of planar walks",
+      "question": "Choose uniformly among all sequences v₀,…,vₙ of distinct points of ℤ² with v₀=(0,0) and Euclidean distance 1 between successive points. Is it true that log E[‖vₙ‖₂²] / log n tends to 3/2 as n tends to infinity?",
+      "source": "https://arxiv.org/pdf/1205.0401#page=2",
+      "locator": "Duminil-Copin and Hammond, §1.2, first display, d=2. The law is specified in §1.1.",
+      "status_check": "Searched '2026 \"self-avoiding walks\" \"displacement\" 3/4 square lattice exponent solved'. https://arxiv.org/abs/2612.12470v2 reports improved diameter and counting bounds. I found no matching endpoint exponent theorem.",
+      "scope": "The source proves sub-ballistic motion. Even a bound on diameter of order n exp(−c√log n) leaves the conjectured exponent undetermined."
+    },
+    {
+      "id": "G02",
+      "label": "Density of triples avoiding a complete four-set",
+      "question": "Let M(n) be the maximum size of a family of three-element subsets of {1,…,n} such that no four-element subset has all four of its triples in the family. Is lim_{n→∞} M(n)/binom(n,3) = 5/9?",
+      "source": "https://arxiv.org/pdf/1110.4287#page=10",
+      "locator": "Baber and Talbot, §4, p. 10, first sentence, asymptotic part of the conjecture preceding Theorem 24.",
+      "status_check": "Searched “arxiv Turán tetrahedron problem 5/9 solved exact value December 2026 ordinary 0.557”. https://teorth.github.io/optimizationproblems/constants/107a.html lists upper bounds still above 5/9, including an unrefereed December claim. https://arxiv.org/abs/2609.08336 settles a version with a uniformity condition. No ordinary-density resolution located.",
+      "scope": "Multiple inequivalent constructions attain the proposed asymptotic lower bound. The source gives exact results under additional forbidden configurations."
+    },
+    {
+      "id": "P03",
+      "label": "Radius of a growing planar cluster",
+      "question": "Start with A₀={(0,0)} on the square lattice ℤ². Given Aₜ, let B consist of Aₜ and all its nearest neighbors. Add to Aₜ one site sampled from the limiting law, as m tends to infinity, of the first site of B hit by a simple symmetric nearest-neighbor walk from (m,0). Use fresh randomness at each step. For Rₜ=max{|x|+|y| : (x,y)∈Aₜ}, do there exist 1/2<α<1 and 0<c≤C<∞ such that c t^α≤E[Rₜ]≤C t^α for all sufficiently large t?",
+      "source": "https://arxiv.org/pdf/1705.06095#page=4",
+      "locator": "Benjamini and Yadin, Definition 1.1 and Conjecture 1.2, d=2. The planar entrance law is specified by a start tending to infinity.",
+      "status_check": "Searched '2026 \"diffusion-limited aggregation\" lower bounds growth radius Z^2 solved DLA'. https://arxiv.org/abs/2610.37625 excludes certain shapes and proves linear boundary growth. No two-sided power law for the expected radius surfaced.",
+      "scope": "Volume alone gives order √t from below. The question asks for matching power bounds strictly beyond that scale, despite the changing distribution of attachment sites."
+    },
+    {
+      "id": "P01",
+      "label": "Increasing subsequences of a walk",
+      "question": "Let S₀=0 and let the increments Sᵢ−Sᵢ₋₁ be independent, each taking −1 and +1 with equal probabilities. Let Lₙ be the maximum k for which 0≤i₁<⋯<iₖ<n and Sᵢ₁≤⋯≤Sᵢₖ. Is there a fixed finite a>0 for which P(Lₙ≤√n (log n)^a) tends to 1 as n tends to infinity?",
+      "source": "https://arxiv.org/pdf/1407.2860#page=17",
+      "locator": "Angel, Balka and Peres, §5, Question 5.1, second part (simple random walk).",
+      "status_check": "Searched '\"increasing subsequences\" \"random walks\" polylogarithmic 2026 Angel Balka solution'. https://arxiv.org/abs/2605.29185 investigates biased Gaussian walks numerically. No proof or disproof for these symmetric unit steps surfaced.",
+      "scope": "The paper attains an upper bound n^(1/2+o(1)) and a lower bound involving a logarithm. A fixed power of log n in the upper bound is substantially more restrictive."
+    }
+  ]
+}
