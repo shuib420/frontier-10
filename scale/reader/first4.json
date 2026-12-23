@@ -1,0 +1,22 @@
+{
+  "a84bcfe4": [
+    "Even every set through one point loses the race for most distinct differences",
+    "For every sufficiently large integer m there is a pairwise intersecting family of 2m-element subsets of {1,…,6m} with more distinct differences A ∖ B between ordered members, allowing A = B, than the family of all 2m-element sets containing 1."
+  ],
+  "4c179e13": [
+    "A local upper bound on five-cycle counts in a triangle-free graph on 5q+2 vertices",
+    "For each integer q ≥ 1, every simple undirected triangle-free graph on 5q+2 vertices has a vertex belonging to at most ⌊5q³(q+1)²/(5q+2)⌋ distinct cycles of length five, counted up to rotation and reversal."
+  ],
+  "47ac6f08": [
+    "A quadratic lower bound on three-point lines with no four collinear",
+    "For every integer n ≥ 3 there exist n distinct points in the real plane with no four collinear and at least n(n−3)/6 distinct lines containing three of the points."
+  ],
+  "48e7bd8b": [
+    "An exponential upper bound on the count of permutations avoiding three specified patterns",
+    "For every integer n ≥ 1, at most 6^n/3 permutations of {1,…,n} avoid all three relative orders 2143, 3142 and 263514 as subsequences, with gaps allowed."
+  ],
+  "a1b83fa9": [
+    "No sliding window of width 0.75 can capture a majority of normalized sign sums",
+    "For any integer n ≥ 1 and real a₁,…,aₙ with ∑ᵢ aᵢ² = 1, every closed interval of length 3/4 contains ∑ᵢ aᵢεᵢ for at most 2^(n−1) of the 2^n sign vectors ε ∈ {−1,1}ⁿ."
+  ]
+}

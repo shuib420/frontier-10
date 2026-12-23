@@ -1,0 +1,27 @@
+{
+  "0b7c8a4b": [
+    "No. Gruslys, A counterexample to a geometric Hales-Jewett type conjecture (2014), Theorem 3, p. 2, gives examples for every n ≥ 2. https://arxiv.org/pdf/1409.0362#page=2",
+    "For each size there is a configuration with three colors, no four collinear and no same-color pair spanning a line containing only points of their color.",
+    "Take the coloring from Theorem 3. Each same-color pair lies on a line with exactly one further point of a different color. Such a line accounts for only one same-color pair. For color-class sizes a,b,c the number of these pairs is (a²+b²+c²−n)/2 ≥ (n²/3−n)/2."
+  ],
+  "8be6947b": [
+    "No. Frankl, Kiselev and Kupavskii, Best possible bounds on the number of distinct differences in intersecting families (2021 preprint, revised 2022), Theorem 6, p. 2, treats fixed ratios n/k strictly between 2 and 4. https://arxiv.org/pdf/2106.05355#page=2",
+    "For fixed 2<c<4 and sufficiently large k with n=ck there is an intersecting k-uniform family with strictly more than ∑(i=0..k−1) binom(n−1,i) differences.",
+    "Use Theorem 6 with k = 2m and n = 3k. Differences in the comparison family avoid 1 and have size at most k−1. Every such D occurs by extending D ∪ {1} to a k-set A and taking B to be A ∖ D together with |D| elements outside A. Thus its count is exactly the sum in (3)."
+  ],
+  "286d4aa4": [
+    "Yes. Lidický and Pfender, Pentagons in triangle-free graphs (2017), Theorem 2, p. 2, gives the maximum for every n. https://arxiv.org/pdf/1712.08869#page=2",
+    "The maximum total count of pentagons is the product of five integers as equal as possible with sum n, for n≥5.",
+    "Theorem 2 bounds the total by q³(q+1)². Summing the cycle counts at vertices counts each cycle five times. The minimum is an integer at most the average."
+  ],
+  "68a55ba2": [
+    "Yes. Hollom and Portier, Tight lower bounds for anti-concentration of Rademacher sums and Tomaszewski's counterpart problem (2023), Theorem 5.1, p. 17. https://arxiv.org/pdf/2306.07811#page=17",
+    "The absolute value of a variance-one random sign sum is at least 1/√7 with probability at least 1/2.",
+    "Let S be the uniformly random signed sum, t the interval midpoint and η an independent fair sign. Apply Theorem 5.1 to (S−tη)/√(1+t²). By symmetry |S−tη| has the law of |S−t|. With probability at least half this exceeds 3/8 since √(1+t²)/√7 > 3/8."
+  ],
+  "eea29da1": [
+    "Yes. Bloom and Burstein, Egge triples and unbalanced Wilf-equivalence (2014 preprint, revised 2015), Conjecture 1.1 for τ = 263514, proved in §4, pp. 14–19. The concluding functional equation on p. 19 is unnumbered. https://arxiv.org/pdf/1410.0230#page=14",
+    "The exact generating function, including the empty permutation, is (3−x−√(1−6x+x²))/2.",
+    "The proved generating function converges at x = 1/6 because the smaller root 3−2√2 of its radicand exceeds 1/6. Its value there is 4/3. After removing the constant term 1, each nonnegative term aₙ/6^n is at most 1/3."
+  ]
+}
