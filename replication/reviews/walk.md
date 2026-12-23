@@ -1,0 +1,14 @@
+# Referee note on increasing subsequences of random walks
+
+**Verdict.** No substantive gap found in the proof of the expected $O_\mu(\sqrt n\log^2(2n))$ bound or geometric tail. This gives the high-probability claim for every fixed $a>2$. The first wording issue is in §4. The counts hold on every path, while equality of the centered arrays uses the common full-measure event in §3. State that qualification explicitly.
+
+**Main risk in §§4–5.** The optimizer sees the future. Each fixed quota vector uses only earlier visits for its next label. For a path-dependent choice of vector the visits actually consumed occur in disjoint replay intervals, hence total at most $(s+7)H$. The unused intervals may overlap, but each contains at most $m-1$ relevant visits. Every intervening switch between rounded graph and replay contributes one such interval. Thus the union costs at most $K(m-1)$ even across skipped levels. This controls the enlarged bands themselves, which is essential for the adjacent-pair count $27sH$. The exponential bound holds simultaneously over prefixes and fixed pairs before choosing the optimizer. With $u=DB/s$ each scale costs $O(\sqrt{BH})$. Absorption after summing yields the claimed squared logarithm.
+
+**Embedding in §6.** Conditional absorption probabilities sum in expectation to at most one, so the expected count of short steps is at most two. The stopped-square estimate controls full steps by $ab$, integrable under the mixture. Hiding each fresh pair until its first move is essential. In fact the unscaled two-step conditional variance is at least $w$. A fresh or full step suffices, two short sides force absorption, and one short side $z$ gives at least $z+w/(1+z)\ge w$. The stated weaker bound therefore survives zero atoms and tiny jumps. The parity split uses deterministic horizons. The final restart uses the original independent increments.
+
+**Falsification test.** I ran `python3 replication/reviews/walk.py`. At $B=16,H=1025,v=1$, a staircase attained all 16 allowed fine-scale exceptions. Another gave 8. Deliberately counting from the previous target switch instead of the replay switch raised that second count to 45, violating the bound. Three paths passed the adjacent-band checks and 125 rational triples passed the variance check. These deterministic tests exercise indexing and inequalities only.
+
+**Scope.** Fresh AI review of `papers/subsequences/main.tex` alone. [Angel–Balka–Peres, Q5.1, p. 17](https://arxiv.org/pdf/1407.2860#page=17) confirms both questions. A limited web and arXiv search found [empirical fits](https://arxiv.org/abs/2603.29047) and [heavy-tail results](https://arxiv.org/abs/1602.02207), with no earlier matching proof located. Priority and formal verification remain open.
+
+Start UTC (date -u) Wed Dec 23 19:15:58 UTC 2026
+Finish UTC (date -u) Wed Dec 23 19:17:44 UTC 2026
