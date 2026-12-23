@@ -1,0 +1,9 @@
+id	novelty	share	reason
+923407df	45	0	Known small-ball estimates for sign sums might already cover intervals this short.
+20dddde5	91	1	The logarithmic loss looks substantially smaller than in the random walk subsequence bounds I recall.
+187a2572	84	1	The extra square root of a logarithm is a striking refinement of a linear support bound in higher dimensions.
+a3080c1c	22	0	Enumeration of the class avoiding the two shorter patterns alone might already give this bound.
+3adfa235	78	1	Beating a star right at this ratio looks like a meaningful boundary case of the difference problem.
+756d3b9b	3	0	Averaging the known exact pentagon bound over the vertices gives this formula.
+ddd93123	54	0	The narrow numerical interval looks potentially new but gives little indication of an advance in the return time theory.
+1077986a	87	1	The improved leading constant and explicit second term look like a substantial advance for arbitrary planes.

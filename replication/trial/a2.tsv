@@ -1,0 +1,9 @@
+id	novelty	share	reason
+e301adec	83	1	The negative log-log correction looks like a genuine refinement of known logarithmic bounds.
+47bb6293	72	1	Allowing arbitrary shifts appears to go beyond familiar sharp bounds for centered intervals.
+a287a4e3	86	1	The extra square root of a logarithm in the radial support bound looks substantial.
+6c2b7d6f	91	1	A polylogarithmic loss would improve the subpolynomial factor I recall for general increments.
+fe1b65c2	61	0	The narrow numerical bracket might be new but could follow from a known return-time formula.
+9cacedce	79	1	The ratio of ground set size to set size reaches beyond the counterexamples I recall.
+1f4d5eca	3	0	Averaging the known exact extremal count for pentagons gives this bound directly.
+f81ed2b1	46	0	A known enumeration of this avoidance class might already imply the exponential estimate.
