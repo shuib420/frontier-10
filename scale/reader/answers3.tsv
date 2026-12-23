@@ -1,0 +1,6 @@
+id	novelty	importance	share	recognized	reason
+2e84554e	15	6	0	1	I recall counterexamples to the star conjecture for distinct differences when the ground set has fewer than about four times as many elements as each member.
+8bcf30f8	1	7	0	1	The classical orchard problem constructions on cubic curves already give this many three-point lines without four collinear points.
+fdccc26f	57	7	1	0	I know bounds for intervals centered at zero, but the freedom to shift the interval makes this uniform half-mass bound interesting.
+a68a38dc	43	4	0	0	The Stanley–Wilf theorem already gives exponential growth for avoidance of 2143 alone, so the interesting question is whether the base six improves known estimates for this class.
+546e42d5	32	4	0	0	Averaging the known extremal pentagon count for large balanced blow-ups gives this bound for large q, leaving the small orders as the part I am unsure about.

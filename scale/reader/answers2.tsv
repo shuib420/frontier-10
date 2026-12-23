@@ -1,0 +1,6 @@
+id	novelty	importance	share	recognized	reason
+61efaae2	20	3	0	0	The Marcus–Tardos theorem already gives exponential growth for a single forbidden pattern, so the only potential advance I see is the explicit bound 6^n/3.
+6a1a8a8f	54	6	1	0	The freedom to shift the interval makes the half-mass estimate more interesting than a bound on the two symmetric tails alone.
+9ca77b39	1	7	0	1	I recognize the orchard problem construction using a finite subgroup of a real cubic curve, which yields at least this many triples.
+855d23ef	65	7	1	0	A counterexample at ground set size three times the set size would give a substantial lower bound on the threshold for optimality of a star.
+d48abbd4	2	2	0	1	The known extremal theorem for pentagons in triangle-free graphs gives the balanced five-part blow-up bound q³(q+1)², and averaging vertex incidences gives this conclusion.

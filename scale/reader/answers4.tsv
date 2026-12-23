@@ -1,0 +1,6 @@
+id	novelty	importance	share	recognized	reason
+a84bcfe4	62	7	1	0	I would share a construction that beats the star at a ground set three times the uniformity, where the star still maximizes the family size.
+4c179e13	2	2	0	1	Averaging the known balanced pentagon blow-up bound on the total number of five-cycles gives exactly this floor.
+47ac6f08	1	4	0	1	I recognize the orchard problem construction using a finite subgroup of a real cubic curve, which already achieves this many triples.
+48e7bd8b	37	3	0	0	The explicit base six improves on merely asserting exponential growth, but I cannot tell how close it comes to the growth rate of this particular class.
+a1b83fa9	74	8	1	0	Allowing the interval to move makes the sharp half-mass bound especially interesting because estimates for symmetric intervals do not immediately settle it.
