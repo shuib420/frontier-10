@@ -1,0 +1,9 @@
+id	novelty	share	reason
+bde4de89	58	1	The uniform bound for shifted intervals looks stronger than familiar estimates for centered sign sums.
+0669f69d	73	1	The exact ratio of three looks like a plausible new boundary for counterexamples to star optimality.
+e02bb94f	89	1	A fixed logarithmic power would improve the subpolynomial loss I recall for general finite-variance walks.
+5bff850e	12	0	Averaging the known extremal pentagon count seems likely to give this bound.
+ac0c9f0a	29	0	The exponential base six may already follow from an enumeration of this permutation class.
+481ac3f9	85	1	The square-root logarithmic gain on the number of radii looks substantial in higher dimensions.
+b071be6b	80	1	The smaller leading constant and explicit second term suggest a real improvement for arbitrary planes.
+b079ae10	45	0	The narrow numerical interval might refine a known urn calculation without adding much insight.

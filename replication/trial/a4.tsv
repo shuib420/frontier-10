@@ -1,0 +1,9 @@
+id	novelty	share	reason
+1930e2a1	81	1	The logarithmic gain over a linear count looks substantial for radial priors in higher dimensions.
+6125dc80	80	1	The claimed improvement in the leading constant comes with a precise second-order correction.
+bfe4ef3d	90	1	A polylogarithmic loss would sharpen the subpolynomial bounds I recall for general increments.
+42e4129b	24	0	Known enumeration methods for permutation classes may already give a smaller exponential base.
+182549ba	8	0	Averaging the known extremal pentagon count gives exactly this expression.
+28fdbec3	53	0	The interval width looks close to the range of existing sharp concentration estimates for sign sums.
+4acd8814	36	0	The narrow numerical bracket may refine an expectation already computed for the Friedman urn.
+3f44c9a1	74	1	A counterexample at ratio three appears to extend constructions near ratio two.
