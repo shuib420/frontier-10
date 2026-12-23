@@ -1,0 +1,51 @@
+id,field,stage,A,B,validity,originality,significance,practicality,verification,titles,closest,contribution,group,paper,core_claim,core_origin,extension,extension_origin,initial_validity,draft_issue
+01,G,locked,supported,rediscovered,supported,rediscovered,2,2,"author examples and finite tests, fresh Python run",both pass,"Layng, Miscellaneous Examples IV, p. 83, https://upload.wikimedia.org/wikipedia/commons/7/75/Euclid%27s_Elements_of_geometry-_books_I._II._III._IV.%2C_VI_and_portions_of_books_V._and_XI.%2C_with_notes%2C_examples%2C_exercises%2C_appendices_and_a_collection_of_examination_papers_%28IA_layngeuclid00euclrich%29.pdf#page=91 and Kubota via Ftouhi, §4.1.1, second bullet, https://link.springer.com/article/10.1007/s00245-025-10250-w","Sharp all-height guarantee under bounded displacement, including an interior optimizer for small positive caps and two transitions. Priority remains open.",,notes/01/revision.md,Fixed-area longest-side optimum,rediscovered,Bounded lateral displacement across heights,unresolved,supported,Earlier attribution added
+02,G,locked,supported,candidate,supported,apparently original,2,2,"author examples and finite tests, fresh Python run",both pass,"Andreescu, Mushkarov and Stoyanov, Problem 1.1.33, solution pp. 116–117, Fig. 94, https://umtk.info/index.php?Itemid=2&gid=37&option=com_docman&task=doc_download#page=126","Exact edge selection and monotone adjustment at fixed largest fractional error, including the critical endpoint cubic and perimeter expansion. The unrestricted minimum is classical.",G-A,notes/02/draft.md,Unrestricted minimum and a two-offset lower bound,rediscovered,Exact optimum at prescribed largest error and critical asymptotics,apparently original,supported,No change
+03,G,locked,supported,rediscovered,supported,rediscovered,1,2,"author examples and finite tests, fresh Python run",both pass,"MathWorld, Triangle Centroid, (10), (13), https://mathworld.wolfram.com/TriangleCentroid.html and CMU Lecture 22, Claim 3, p. 8, https://www.cs.cmu.edu/~15451-s24/lectures/lecture22-geometry2.pdf#page=8","Elementary fixed-q ranges and simultaneous extremizers, particularly the monotonicity of acute covering-radius inflation. Priority of this refinement is unresolved.",,notes/03/draft.md,Global centroid separation and radius bounds,rediscovered,Joint ranges at a fixed squared-side statistic,unresolved,supported,No change
+04,G,locked,supported,rediscovered,supported,rediscovered,2,2,"author examples and finite tests, fresh Python run",both pass,"Kawohl and Lachand-Robert, Fig. 2, (9), (11) and proof of Theorem 3 at (17)–(18), https://www.mi.uni-koeln.de/mi/Forschung/Kawohl/kawohl/CheegerConvexR-2.pdf#page=7","Exact coefficient range and endpoint attainability for specified cyclic survivor labels, side count, perimeter and first-loss width. Priority remains unresolved.",,notes/04/revision.md,Inner area and first edge loss,rediscovered,Inverse coefficient range from labeled edge losses,unresolved,supported,Earlier attribution added
+05,G,locked,supported,rediscovered,supported,rediscovered,2,2,"author examples and finite tests, fresh Python run",corrected,"Fejes Tóth, §3, p. 8, (2) and equality condition, https://www.renyi.hu/~gfejes/Book.pdf#page=8 and Labouré et al., §III.1, p. 68, (9), https://www.ias-iss.org/acta/ActaStereologica_pdf/AS_437.pdf#page=4","Candidate classification of every optimizer for arbitrary concentric limits by one threshold, including redundancy and second-order gain from a new disk. Priority of this extension remains open.",,notes/05/draft.md,Regular inscribed polygon,rediscovered,Threshold for unequal concentric bounds,unresolved,supported,No change
+06,G,locked,supported,rediscovered,supported,rediscovered,1,1,"author examples and finite tests, fresh Python run",both pass,"Grüne et al., §2 (3)–(5), p. 207 and Proposition 1 after Figure 1, p. 208, https://files.ele-math.com/articles/mia-10-17.pdf#page=3","Sharp maximum of the best paired endpoint displacement under joint area and length constraints, with an attaining cut and at most one quartic crossing to isolate. Priority of this extension remains unresolved.",,notes/06/revision.md,Exact shortest bisection,rediscovered,Sharp displacement under area and length restrictions,unresolved,incorrect,False general sharpness formula replaced
+07,G,locked,supported,rediscovered,supported,rediscovered,2,2,"author examples and finite tests, fresh Python run",both pass,"Bingane, printed pp. 3–4, construction before Theorem 2 and Theorem 3, https://www.gerad.ca/fr/papers/G-2020-53.pdf#page=6",Criterion for simultaneous attainment with angular errors and an explicit strict saving in the complementary cases. Priority unresolved for this extension.,,notes/07/draft.md,Universal strip and finite bound,rediscovered,Synchronized directions with errors,unresolved,supported,No change
+08,G,locked,supported,rediscovered,supported,rediscovered,2,2,"author examples and finite tests, fresh Python run",both pass,"Bouaziz et al., Shape-Up, parallelogram projection (9), PDF p. 6, https://docenti.ing.unipi.it/griff/files/ShapeUp.pdf#page=6",Exact maximum area for a prescribed vertex mean in a disk and the corresponding repair-area growth laws. Priority unresolved for these extensions.,,notes/08/draft.md,Minimum vertex movement,rediscovered,Sharp area recovery for degenerate repairs,unresolved,supported,No change
+09,G,locked,supported,rediscovered,supported,rediscovered,1,2,"author examples and finite tests, fresh Python run",both pass,"Segal, Stupel and Oxman, Task 1(c), Fig. 3, p. 5, https://www.atiner.gr/papers/EMS2015-1779.pdf#page=5 and Euler triangle formula, https://mathworld.wolfram.com/EulerTriangleFormula.html","Maximizing arc switch and sharp loss under simultaneous floors, attained even along two strictly increasing floors. Historical priority unresolved for this refinement.",,notes/09/revision.md,Fixed chord supremum,rediscovered,Switching arcs and sharp drop under two constraints,unresolved,supported,Boundary at zero clarified
+10,G,locked,supported,rediscovered,supported,rediscovered,2,2,"author examples and finite tests, fresh Python run",both pass,"Gruber, §1, theorem (1), https://www.dmg.tuwien.ac.at/gruber/gruber_arbeiten/short1.pdf#page=1 and Edelsbrunner et al., §2 (5), (8)–(9), Figure 2, https://pub.ista.ac.at/~edels/Papers/2017-J-02-VoronoiFunctional.pdf#page=5","Confined obtuse moment, two-variable deficit with sharp angular coefficient and fixed-radius equality classification. Priority of these refinements remains unresolved.",,notes/10/revision.md,Minimum mean square and two shapes,rediscovered,"Exact deficit, obtuse correction and single-radius ties",unresolved,supported,Arithmetic corrected and prior corollary credited
+11,M,draft,,,pending,pending,,,example run,pending,,,,notes/11/draft.md,,,,,,
+12,M,held,,,pending,pending,,,none,pending,,,,,,,,,,
+13,M,held,,,pending,pending,,,none,pending,,,,,,,,,,
+14,M,held,,,pending,pending,,,none,pending,,,,,,,,,,
+15,M,held,,,pending,pending,,,none,pending,,,,,,,,,,
+16,M,held,,,pending,pending,,,none,pending,,,,,,,,,,
+17,M,held,,,pending,pending,,,none,pending,,,,,,,,,,
+18,M,held,,,pending,pending,,,none,pending,,,,,,,,,,
+19,M,held,,,pending,pending,,,none,pending,,,,,,,,,,
+20,M,held,,,pending,pending,,,none,pending,,,,,,,,,,
+21,N,held,,,pending,pending,,,none,pending,,,,,,,,,,
+22,N,held,,,pending,pending,,,none,pending,,,,,,,,,,
+23,N,held,,,pending,pending,,,none,pending,,,,,,,,,,
+24,N,held,,,pending,pending,,,none,pending,,,,,,,,,,
+25,N,held,,,pending,pending,,,none,pending,,,,,,,,,,
+26,N,held,,,pending,pending,,,none,pending,,,,,,,,,,
+27,N,held,,,pending,pending,,,none,pending,,,,,,,,,,
+28,N,held,,,pending,pending,,,none,pending,,,,,,,,,,
+29,N,held,,,pending,pending,,,none,pending,,,,,,,,,,
+30,N,held,,,pending,pending,,,none,pending,,,,,,,,,,
+31,S,held,,,pending,pending,,,none,pending,,,,,,,,,,
+32,S,held,,,pending,pending,,,none,pending,,,,,,,,,,
+33,S,held,,,pending,pending,,,none,pending,,,,,,,,,,
+34,S,held,,,pending,pending,,,none,pending,,,,,,,,,,
+35,S,held,,,pending,pending,,,none,pending,,,,,,,,,,
+36,S,held,,,pending,pending,,,none,pending,,,,,,,,,,
+37,S,held,,,pending,pending,,,none,pending,,,,,,,,,,
+38,S,held,,,pending,pending,,,none,pending,,,,,,,,,,
+39,S,held,,,pending,pending,,,none,pending,,,,,,,,,,
+40,S,held,,,pending,pending,,,none,pending,,,,,,,,,,
+41,C,held,,,pending,pending,,,none,pending,,,,,,,,,,
+42,C,held,,,pending,pending,,,none,pending,,,,,,,,,,
+43,C,held,,,pending,pending,,,none,pending,,,,,,,,,,
+44,C,held,,,pending,pending,,,none,pending,,,,,,,,,,
+45,C,held,,,pending,pending,,,none,pending,,,,,,,,,,
+46,C,held,,,pending,pending,,,none,pending,,,,,,,,,,
+47,C,held,,,pending,pending,,,none,pending,,,,,,,,,,
+48,C,held,,,pending,pending,,,none,pending,,,,,,,,,,
+49,C,held,,,pending,pending,,,none,pending,,,,,,,,,,
+50,C,held,,,pending,pending,,,none,pending,,,,,,,,,,
