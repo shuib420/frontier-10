@@ -1,0 +1,9 @@
+id	novelty	share	reason
+52e2d182	28	0	An enumeration for avoidance of just the two shorter patterns might already give this growth bound.
+fe517de0	15	0	The formula looks like the average obtained from the balanced five-cycle blow-up extremal bound.
+154fe3b8	78	1	Beating the full star when the ground set is three times the set size would meaningfully extend the range of counterexamples I would expect.
+7f8aa139	69	1	Controlling every translated interval at this width seems stronger than the familiar concentration bounds I know.
+58697d7d	86	1	A squared logarithm would sharply improve the subpolynomial loss I associate with general random walks.
+38400fb2	65	1	The negative log-log correction looks like a plausible improvement over earlier probabilistic bounds.
+565b79d5	82	1	The extra logarithmic factor in a bound on distinct radii seems unlikely to follow from ordinary support size estimates.
+5bde1b21	43	0	I would check whether the classical urn return-time formulas already yield this numerical interval.

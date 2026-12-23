@@ -1,0 +1,9 @@
+id	novelty	share	reason
+fb01b9a4	82	1	The logarithmic gain over linear growth seems especially striking for a bound on distinct radii.
+9db847e3	64	1	The second-order correction looks like a plausible refinement of a known logarithmic bound.
+3e9d1ecd	76	1	Allowing the interval to move makes this near-sharp concentration bound worth sharing.
+f1465e12	58	0	The precise enclosure may be new, though the underlying urn return time looks classical.
+e4a5a679	4	0	Averaging the known sharp global five-cycle bound gives this local estimate directly.
+89a03b1e	89	1	The explicit logarithmic factor looks like a substantial improvement on the familiar subpolynomial loss.
+e6b3a046	35	0	Existing enumerations of small permutation classes might already imply this exponential bound.
+94c0e1c3	49	0	I recall counterexamples to star optimality and suspect their range may include this ratio.
