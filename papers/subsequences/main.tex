@@ -54,7 +54,7 @@ Let \(R\) be the least power of two at least \(4\sqrt n\), and write \(L=L_n(S)\
 \]
 For any fixed integer \(a\), the change in \(|S_t-a|\) in one step is \(\operatorname{sgn}(S_t-a)X_{t+1}+\ind_{\{S_t=a\}}\). Telescoping and charging each change in \(g\) by its magnitude gives \(L\le 4R+|U(g)|\).
 
-For \(s=1,2,\ldots,4R\) restricted to powers of two let \(g^s_t=-R+s\lfloor(g_t+R)/s\rfloor\). Then \(g^1=g\), \(g^{4R}=-R\). For a deterministic grid path \(h=g^s\), let \(h'\) be its rounding to mesh \(2s\), and let \(D_t\) be the difference of the two signs in \(U(h)-U(h')\). It is known at time \(t\). Pathwise,
+For dyadic \(1\le s\le4R\) let \(g^s_t=-R+s\lfloor(g_t+R)/s\rfloor\). Then \(g^1=g\), \(g^{4R}=-R\). For any fixed nondecreasing path \(h\) on the mesh-\(s\) grid in \([-R,R]\), let \(h'\) be its rounding to mesh \(2s\), and let \(D_t\) be the difference of the two signs in \(U(h)-U(h')\). It is known at time \(t\). Pathwise,
 \[
  V=\sum_{t<n}D_t^2\le4\sum_{j=0}^s\#\{t<n:S_t=h'_t+j\}\le8sL.
 \]
@@ -219,8 +219,23 @@ Apply Lemma~\ref{mart} at deterministic horizon \(N+1\) with \(\epsilon=1/8\) tw
 
 Finally, cut the original walk just after the first prefix achieving length \(h\). If the full length is at least \(kh\), the remaining observations must admit length at least \((k-1)h\), since the prefix has length score exactly \(h\). Conditional on reaching the cut, the remaining walk after translation to its first observation has fresh increments and at most \(n\) observations. Induction yields the stated geometric tail. Summing the tail and applying Markov's inequality proves the remaining assertions of Theorem~\ref{main}.
 
-\section*{Scope and verification}
-The argument establishes no matching lower estimate for general increments. Even for the unit walk it leaves the logarithmic gap described in Section 1. The accompanying \texttt{check.py} tests the code construction on exhaustive small paths and checks the embedding on finite laws. These tests address indexing and algebra. The probability estimates rely on the written proofs.
+\section*{An example and finite checks}
+The timing convention in Lemma~\ref{cover} matters when changes of level are rounded. As a small example of the deterministic construction, use \(R=4\), \(s=2\), \(\eta=1/64\), \(H=p=240\) and a path alternating between 0 and 1. These values illustrate the cover alone, independently of the choice of \(R\) for the probability estimate. Every observation lies in every switch band and \(T_p=240\). Take a grid graph starting at \(-4\) and moving up one level at times \(3,7,14,17\). We have \(m=2\), and the recursion gives
+\[
+\begin{array}{c|rrrr}
+ x_j&-4&-2&0&2\\ \hline
+ b_j&3&7&14&17\\
+ N_j&3&5&8&3\\
+ c_j&1&2&4&1\\
+ a_j&2&6&14&16
+\end{array}
+\]
+In particular the third visit count starts at time 6, even though the graph first reaches 0 at time 7. The replayed rule and the target differ at times \(2,6,16\). The replay needs only the row of quotas \(c_j\) and the observations as they arrive.
+
+The companion \texttt{check.py} enumerates all 32 paths of five unit steps and all 1,287 nondecreasing five-label targets in \([-4,4]\) for each path. It compares the contact maxima against independent algorithms, verifies the sign estimates and reconstructs each cover from its quotas. Longer fractional paths test the finest-scale rounding. Exact linear systems check the endpoint laws and duration bounds for 36 pairs of barriers. A five-atom law tests the mixture including zero.
+
+\paragraph{Scope and provenance.}
+The argument establishes no matching lower estimate for general increments. Even for the unit walk it leaves the logarithmic gap described in Section 1. The finite tests address indexing and algebra. The probability estimates rely on the written proofs.
 
 GPT-family agents developed the argument, exposition and checks in a follow-up to the archived attempts on Question 5.1. This draft has no independent human review or formal verification. No priority claim is made.
 

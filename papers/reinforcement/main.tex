@@ -1,0 +1,238 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.04in,letterpaper]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{13pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\author{\small Research draft for review \(\boldsymbol{\cdot}\) Human authorship pending}
+\date{24 December 2026}
+\title{Local times and first crossings of a\\once-reinforced random walk}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathcal F}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\begin{document}
+\maketitle
+\begin{abstract}
+For once-reinforced random walk on \(\Z^d\), \(d\ge2\), with fixed edge weight \(\beta>1\) after first use, we study occupation on space, time and local-time scales \(m,m^{d+1},m\). Almost surely the profiles are locally precompact, with a uniform spatial modulus of order \(h\log(e/h)\) and time exponent \(1/(d+1)\) in the limit. Every subsequent increment of a limiting profile is harmonic on its earlier positive set. The proof uses a uniform martingale estimate and the fact that edges in this set have already been crossed. An equation for the limiting first-crossing orientations gives a further constraint. Local compactness permits mass to escape to infinity, so these conclusions leave the matching upper bound on the range open.
+\end{abstract}
+
+\section{From occupation at one site to a moving profile}
+Let \(X_0=0\). At time \(j\) choose a nearest neighbor of \(X_j\) with probability proportional to the weight of the undirected edge. Each edge has weight one until first crossed and weight \(\beta>1\) thereafter. Put
+\[
+ L_{a,b}(z)=\sum_{a\le j<b}\ind_{\{X_j=z\}},\qquad
+ N=m^{d+1},\qquad b_m(t)=\lfloor Nt\rfloor
+\]
+for integers \(0\le a\le b\), \(m\ge2\), and \(0\le t\le1\). Define the profiles, constant on half-open space and time cells, by
+\[
+ u_m(t,x)=m^{-1}L_{0,b_m(t)}(\lfloor mx\rfloor),\qquad x\in\R^d ,
+\]
+where floors act coordinatewise. We write \(|\cdot|_1\) for the sum of absolute coordinates. All unspecified constants below may depend on \(d,\beta\).
+
+\begin{theorem}\label{main}
+Almost surely every sequence of integers \(m\to\infty\) has a subsequence along which \(u_m\) converges locally uniformly on \([0,1]\times\R^d\) to a continuous \(u\ge0\). Every such limit satisfies, for a deterministic \(C<\infty\),
+\begin{align}
+ 0\le u(t,x)-u(s,x)&\le C(t-s)^{1/(d+1)}
+                  &&(0\le s\le t\le1),\label{time}\\
+ |u(t,x)-u(t,y)|&\le C h\log(e/h)
+                  &&(0<h=|x-y|_1\le1).\label{space}
+\end{align}
+For every \(s<t\), \(u(t,\cdot)-u(s,\cdot)\) is harmonic on
+\(D_s=\{x:u(s,x)>0\}\). Also \(\int_{\R^d}u(t,x)\,dx\le t\).
+\end{theorem}
+
+The positive sets \(D_s\) are increasing. On each connected component of \(D_s\), a later increment is either identically zero or strictly positive by the minimum principle. In particular, a limit cannot increase on one part of such a component while remaining unchanged somewhere else in the same component.
+
+\begin{corollary}\label{maximum}
+For any \(A>0\) there is \(C_A\) such that, except on an event of probability at most \(C_A m^{-A}\), simultaneously for all \(0\le a<b\le N\),
+\begin{equation}\label{window}
+ \max_z L_{a,b}(z)\le C_A\big((b-a)^{1/(d+1)}+\log^2 m\big).
+\end{equation}
+In particular \(\E\max_z L_{0,n}(z)=O(n^{1/(d+1)})\).
+\end{corollary}
+
+Bou-Rabee and Peres \cite[Theorems 1.1, 1.2 and 8.2]{BP} establish a lower bound of order \(n^{d/(d+1)}\) for the expected range, a lower-tail estimate and an upper bound of order \(h^{1/(d+1)}\) for the expected occupation of a fixed site in \(h\) steps. A bound on the expectation at each site alone need not control the most visited site. We use their first-crossing identity and Green function, together with a simultaneous martingale argument. Green martingales also feature in Singh's work on radial excitation \cite{S}. There the inward drift is specified by the model. For edge reinforcement the orientation of a first crossing is random.
+
+We prove the finite bounds first. Section 4 identifies the limiting equation. Section 5 proves a strict bound on each component of its orientation field.
+
+\section{Green functions and a uniform error estimate}
+Let \(P\) denote simple random walk, \(Q=(I+P)/2\), \(p_T(z)=Q^T(0,z)\), and \(g_T=\sum_{j=0}^{T-1}p_j\). With \(H(T)=1+\log(T+1)\), we use
+\begin{align}
+ (P-I)(-g_T)&=2(\delta_0-p_T),&
+ \norm{p_T}_\infty&\le C T^{-d/2},&
+ \norm{g_T}_\infty&\le C H(T),\label{kernel}\\
+ \norm{p_T(\cdot+e_i)-p_T}_1&\le C T^{-1/2},&
+ \sum_{\{x,y\}} |g_T(y)-g_T(x)|&\le C\sqrt T .\label{grad}
+\end{align}
+Here \(e_i\) are coordinate unit vectors and edge sums count each undirected edge once. These are the estimates and intermediate steps of \cite[Lemma 8.1]{BP}. For completeness, telescoping proves the identity. The Fourier multiplier \((1+d^{-1}\sum_i\cos\theta_i)/2\) lies between zero and \(\exp(-c|\theta|_2^2)\) on \([-\pi,\pi]^d\), by \(1-\cos x\ge2x^2/\pi^2\). Fourier inversion followed by summation proves the two supremum estimates for \(d\ge2\).
+
+For the first bound in \eqref{grad}, choose one uniform coordinate per step and make a one-dimensional lazy step there. Conditional on the coordinate counts the displacements are independent. After \(k\) updates the law in one coordinate is \(\mathrm{Bin}(2k,1/2)-k\). Its distance in \(\ell^1\) to a unit shift is twice its modal mass by unimodality, at most \(2/\sqrt{k+1}\) by induction. For \(K\sim\mathrm{Bin}(T,1/d)\), \(\E[(K+1)^{-1}]\le d/(T+1)\) by integrating the generating polynomial over \([0,1]\). Cauchy--Schwarz gives the claim. Summing the shift bounds gives the second estimate. We also have
+\begin{equation}\label{energy}
+ \sum_{\{x,y\}}(g_T(y)-g_T(x))^2
+ =2d\langle g_T,(I-P)g_T\rangle
+ \le 4d g_T(0)\le C H(T),
+\end{equation}
+by expansion of the squares and positivity.
+
+Let \(W_j\) be the total incident weight at \(X_j\), \(\alpha_j=2d\beta/W_j\in[1,\beta]\), and \(\eta_{j+1}\) the indicator that step \(j+1\) crosses an edge for the first time. Define
+\[
+ B_{a,b}(x)=\sum_{a\le j<b}\alpha_j\ind_{\{X_j=x\}},\qquad
+ \Delta_j f=f(X_{j+1})-f(X_j).
+\]
+For the walk history \(\F_j\), the conditional expectation of
+\(U_j(f)=(1+(\beta-1)\eta_{j+1})\Delta_j f\) equals
+\(\alpha_j(P-I)f(X_j)\). Indeed every neighbor then receives coefficient \(\beta/W_j\), as in \cite[Eq.~(23)]{BP}. Write
+\[
+ M_{a,b}(f)=\sum_{j=a}^{b-1}\left[U_j(f)-\alpha_j(P-I)f(X_j)\right].
+\]
+For \(f=-g_T(\cdot-z)\), symmetry gives the exact identity
+\begin{equation}\label{identity}
+ 2(B_{a,b}-p_T*B_{a,b})(z)
+ =f(X_b)-f(X_a)+(\beta-1)\sum_{a\le j<b}\eta_{j+1}\Delta_j f-M_{a,b}(f).
+\end{equation}
+Distinct first crossings and \eqref{grad} bound the middle term by \(C\sqrt T\).
+
+\begin{lemma}\label{noise}
+For each \(A>0\), with failure probability at most \(C_A m^{-A}\), simultaneously for every interval in \([0,N]\) with integer endpoints, every \(z\in\Z^d\) and every dyadic integer \(1\le T\le 4m^2\),
+\begin{equation}\label{error}
+ \norm{B_{a,b}-p_T*B_{a,b}}_\infty\le
+ C_A\big(\sqrt T+\sqrt{\norm{L_{a,b}}_\infty}\log m\big).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For fixed \(z,T\), each centered summand of \(M\) has absolute value at most
+\[
+ c_j=2\beta\max_{y\sim X_j}|f(y)-f(X_j)|,
+\]
+known at time \(j\). By \eqref{energy},
+\[
+ \sum_{j=a}^{b-1}c_j^2\le C\norm{L_{a,b}}_\infty H(T).
+\]
+For any deterministic \(q,u>0\), the probability of \(|M_{a,b}|\ge\sqrt{2qu}\) together with \(\sum c_j^2\le q\) is at most \(2e^{-u}\). Indeed the conditional moment generating function of each summand is at most \(\cosh(\lambda c_j)\le e^{\lambda^2 c_j^2/2}\) by convexity and centering. Iterate and use Markov's inequality with \(\lambda=\pm\sqrt{2u/q}\).
+
+Use \(q=CkH(T)\) for all integers \(1\le k\le N\) and take \(u=C'_A\log m\). The count of intervals, scales, choices of \(k\), and relevant \(z\) is polynomial in \(m\). In fact the kernel vanishes beyond distance \(T\), so \(|z|_1>N+4m^2+1\) contributes zero. A union bound therefore gives \(|M_{a,b}|\le C_A\sqrt{\norm{L_{a,b}}_\infty}\log m\) simultaneously, including empty intervals trivially. Insert this into \eqref{identity}, using \(H(T)\le C\sqrt T\).
+\end{proof}
+
+\section{Time and space moduli}
+For \(h=b-a\ge1\), choose a dyadic \(T\) between \(h^{2/(d+1)}\) and twice this value. Write \(K=\norm{L_{a,b}}_\infty\). Since \(\norm{B_{a,b}}_1\le\beta h\), \eqref{kernel} and \eqref{error} give
+\[
+ K\le\norm{B_{a,b}}_\infty
+ \le C_A\big(hT^{-d/2}+\sqrt T+\sqrt K\log m\big).
+\]
+Absorbing \(K/2\) gives \eqref{window}. To obtain the expectation take \(m=\max(2,\lceil n^{1/(d+1)}\rceil)\) and \(A>d+1\), and use the bound \(n\) on the exceptional event. This proves Corollary~\ref{maximum}.
+
+For a spatial estimate we must remove the weights \(\alpha_j\). With failure probability at most \(C_A m^{-A}\), uniformly in the intervals,
+\begin{equation}\label{weights}
+ \norm{B_{a,b}-L_{a,b}}_\infty\le C_A\log m .
+\end{equation}
+Indeed at each departure from \(x\), every given incident edge has conditional probability at least \(1/(2d\beta)\) of being crossed. Iterating at departure times shows that the probability of at least \(k\) departures by time \(N\) while avoiding the edge on all of the first \(k\) is at most \((1-1/(2d\beta))^k\). Use \(k=\lceil C'_A\log m\rceil\) and a union bound over the sites within distance \(N\) and the incident edges. After \(k\) departures all incident edges have been crossed and every further departure has \(\alpha_j=1\). This proves \eqref{weights} and will also give freezing of first-crossing orientations.
+
+Fix any such interval and abbreviate \(B=B_{a,b}\), \(D=\sqrt m\log m\). On the simultaneous events above, \(\norm B_\infty\le C_A m\) and
+\[
+ \norm{B-p_T*B}_\infty\le C_A(\sqrt T+D).
+\]
+For \(1\le r=|z-z'|_1\le m\), let \(T_0\) be the first dyadic integer at least \(r^2\), \(T_1\) the first at least \(m^2\). Use the decomposition
+\[
+ B=(B-p_{T_0}*B)
+ +\sum_{\substack{T_0\le T<T_1\\T\ \mathrm{dyadic}}}
+ p_T*(B-p_T*B)+p_{T_1}*B .
+\]
+It telescopes because \(p_{2T}=p_T*p_T\). The first term changes by at most \(C_A(r+D)\) between \(z,z'\). The final term changes by at most \(C_A r\) using \eqref{grad} along a lattice path. Each summand changes by at most \(C_A r(1+D/\sqrt T)\) by the same shift bound. The geometric sum and \eqref{weights} prove
+\begin{equation}\label{loglip}
+ |L_{a,b}(z)-L_{a,b}(z')|
+ \le C_A\big(r\log(em/r)+\sqrt m\log m\big).
+\end{equation}
+
+Choose \(A>2\). By Borel--Cantelli these estimates hold almost surely for all sufficiently large \(m\). Dividing by \(m\) in \eqref{window} and \eqref{loglip} gives the asserted limiting moduli, since rounding changes time differences by at most \(1/N\) and scaled spatial distances by at most \(d/m\). For \(h\) near 1 the uniform bound suffices. More explicitly, extract a subsequence converging on a countable dense set. The bounds and a finite net on each compact set make that subsequence uniformly Cauchy there, even for the step-function convention. The limit is continuous. Finally \(\int u_m(t,x)\,dx=b_m(t)/N\), so Fatou's lemma gives the mass inequality.
+
+\section{The limiting equation and harmonic increments}
+For \(1\le i\le d\), put \(J_b^i(z)=1\) if the edge from \(z\) to \(z+e_i\) was first used in that direction by time \(b\), \(-1\) for the opposite first crossing and zero if unused. Define
+\[
+ F_m^i(t,x)=J_{b_m(t)}^i(\lfloor mx\rfloor).
+\]
+At every rational \(t\in[0,1]\), after passing to a common further subsequence, \(F_m(t)\) has a weak-star limit \(F(t)\) in \(L^\infty(\R^d;\R^d)\). This follows by diagonal extraction against a countable dense subset of \(L^1\), using the componentwise bound one.
+
+\begin{theorem}\label{eq}
+On an event of probability one, all such limits at rational times satisfy
+\begin{equation}\label{weak}
+ \frac1{2d}\int u(t,x)\Delta\phi(x)\,dx
+ =(\beta-1)\int F(t,x)\cdot\nabla\phi(x)\,dx
+ \qquad(\phi\in C_c^\infty(\R^d)).
+\end{equation}
+For rational \(s<t\), \(F(t)=F(s)\) almost everywhere on \(D_s\).
+\end{theorem}
+
+\begin{proof}
+Take \(f(z)=\phi(z/m)\). The centered summands of \(M_{0,b_m(t)}(f)\) are bounded by \(C_\phi/m\), so the exponential inequality in Lemma~\ref{noise} bounds the probability that \(|M|>\delta m^{d-1}\) by
+\(2\exp(-c_\phi\delta^2 m^{d-1})\). This is summable for \(d\ge2\). Take a countable family of tests dense in the \(C^2\) norm on each fixed support box, rational times and positive rational \(\delta\). Then \(M/m^{d-1}\to0\) simultaneously. The endpoint difference divided by \(m^{d-1}\) also vanishes.
+
+Writing \(b=b_m(t)\), the conditional means sum to \(\sum_z B_{0,b}(z)(P-I)f(z)\). Replacing \(B_{0,b}\) by \(L_{0,b}\) after division by \(m^{d-1}\) costs \(O_\phi(m^{-1}\log m)\) by \eqref{weights}, since there are \(O_\phi(m^d)\) relevant sites and the discrete second difference is \(O_\phi(m^{-2})\). The uniform Taylor expansion
+\(m^2(P-I)f(z)=(2d)^{-1}\Delta\phi(z/m)+o(1)\)
+and local uniform convergence give the left side of \eqref{weak}. The scaled first-crossing term without its coefficient is exactly
+\[
+ m^{-d}\sum_{z,i}J_b^i(z)\,m\big[\phi((z+e_i)/m)-\phi(z/m)\big].
+\]
+This differs by \(o(1)\) from \(\int F_m(t)\cdot\nabla\phi\), giving the right side upon taking the weak-star limit. Density extends the equation to every stated test.
+
+On a compact subset of \(D_s\), local uniform convergence ensures at least \(c m\) departures from each corresponding lattice site by \(b_m(s)\), with \(c>0\) depending on the compact set. The departure estimate proving \eqref{weights} then forces every incident edge to have been used. Its first orientation is permanent. Testing on compact subsets gives the claimed equality.
+\end{proof}
+
+Subtracting \eqref{weak} at two rational times gives distributional harmonicity of the increment on \(D_s\). For real \(s<t\), approximate both by rational times from above, retaining their order and using \(1\) itself at the endpoint. The earlier positive set can only increase under this approximation. By \eqref{time} the distributional equality passes to the limit. A continuous distributionally harmonic function is harmonic, as follows by mollifying on interior balls and passing the mean-value property to the uniform limit. This completes Theorem~\ref{main}.
+
+\section{A strict bound on first-crossing bias}
+The pointwise estimate \(|J_b^i|\le1\) allows full alignment on a large box. A local event with probability bounded away from zero prevents this in the limit.
+
+\begin{lemma}\label{strict}
+There is \(\delta=\delta(d,\beta)>0\) such that, almost surely, all the fields in Theorem~\ref{eq} satisfy \(|F^i(t,x)|\le1-\delta\) almost everywhere for every coordinate.
+\end{lemma}
+
+\begin{proof}
+Fix a coordinate \(i\), another coordinate \(j\ne i\), a bounded open axis-parallel box \(Q\) with rational endpoints and positive volume, and a rational time \(t>0\). Inside \(mQ\) place unit squares in the \(i,j\) directions, with lower corners in \(8\Z^d\), keeping only squares wholly inside. Their number \(k\) satisfies \(k/m^d\to |Q|/8^d\). Distinct squares have lattice distance at least seven. The two \(i\)-edges of each square contribute to the sum over lower endpoints in \(mQ\).
+
+At the first visit to any vertex of a square, all its internal edges are unused. Prescribe a tour of its four edges returning to the starting corner. Conditional on the history then, the tour occurs with probability at least \(p=(2d\beta)^{-4}\). On success the two \(i\)-edges have opposite orientations forever. Trials ordered by first visit cannot overlap, since reaching another square takes at least seven steps.
+
+Let \(l=\lfloor k/3\rfloor\) and \(b=b_m(t)\). For large \(m\), if fewer than \(l\) squares have been reached by \(b-4\), at most one more is reached by \(b\). At least \(k-l\) squares are untouched, contributing zero on both marked edges. Otherwise, except with probability \(e^{-c_p l}\), at least \(pl/2\) of the first \(l\) tours succeed. To verify the latter assertion without conditioning on future visits, write \(\tau_a\) for the first visit time of the \(a\)-th discovered square and \(H_a\) for its tour indicator. Set \(\tau_a=\infty\) and \(H_a=0\) for missing visits. Iterated conditioning at \(\tau_a\) gives
+\[
+ \E\left[\ind_{\{\tau_l\le b-4\}}\exp\left(-\sum_{a\le l}H_a\right)\right]
+ \le (1-p(1-e^{-1}))^l .
+\]
+Indeed previous tours are determined by the next visit, and after conditioning one can enlarge \(\{\tau_a\le b-4\}\) to \(\{\tau_{a-1}\le b-4\}\). Markov's inequality gives the estimate since \(1-e^{-1}>1/2\).
+
+In either case at least \(pk/8\) disjoint pairs have zero total for large \(m\), outside a summable error. Each such pair saves two in the absolute sum bound for the signed total. After division by \(m^d\), the discrepancy from integration over \(Q\) is \(O_Q(1/m)\) at the boundary. By Borel--Cantelli and countability, every weak-star limit satisfies
+\[
+ \left|\int_Q F^i(t,x)\,dx\right|\le(1-\delta)|Q|,
+ \qquad \delta=p/(4\cdot8^d).
+\]
+Time zero is immediate. Differentiation over shrinking dyadic boxes proves the lemma.
+\end{proof}
+
+\section*{What remains}
+Equation \eqref{weak} and Lemma~\ref{strict} imply
+\[
+ \left|\int u(t)\Delta\phi\right|
+ \le 2d(\beta-1)(1-\delta)\sum_i\norm{\partial_i\phi}_{L^1}.
+\]
+This constrains possible profiles but does not determine the orientation field. Even \(u\equiv0\) satisfies the limiting conditions. Many sites visited only a few times can affect the range while contributing little occupation. The expected range upper bound in \cite[Problem 1]{BP} and the proposed limit shape in \cite[Problem 2]{BP} remain unresolved here.
+
+\paragraph{Verification and provenance.}
+The companion \texttt{check.py} verifies planar Green identities through eight lazy steps and the conditional weights and first-crossing signs for every walk prefix through six steps at \(\beta=3/2,7\). It also checks 2,048 choices of external edge states and orientations for a square tour at \(\beta=5/2\), all by exact arithmetic. The limits rely on written arguments. GPT-family agents developed the proofs and code. Human review and priority checks remain outstanding.
+
+\small
+\begin{thebibliography}{9}
+\bibitem{BP} A. Bou-Rabee and Y. Peres.
+Once-reinforced random walk on \(\Z^d\) has range exponent at least \(d/(d+1)\).
+\href{https://arxiv.org/abs/2610.00090}{arXiv:2610.00090}, 2026.
+\bibitem{S} A. Singh.
+A shape theorem for a radially excited random walk in dimensions \(d\ge2\).
+\href{https://www.cmap.polytechnique.fr/~arvind.singh/papers/radially_excited.pdf}{Author's manuscript}, 2026, Section 3.
+\end{thebibliography}
+\end{document}

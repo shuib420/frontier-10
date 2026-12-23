@@ -1,0 +1,171 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.04in,letterpaper]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{13pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\author{\small Research draft for review \(\boldsymbol{\cdot}\) Human authorship pending}
+\date{24 December 2026}
+\title{Pinned graceful labelings with many side cherries\\[3pt]\large Two independent choices of attachment site for each cherry}
+\begin{document}
+\maketitle
+\begin{abstract}
+Dumitru and Nacu ask whether every rooted full binary tree admits a graceful labeling with alternating extremes along some deepest path. We construct such labelings for a family in which the number of internal vertices off the path grows linearly with the height. For each odd \(c\ge1\) and every height \(h\ge (33c-5)/2\), the construction gives \(2^c\) pairwise nonisomorphic rooted trees with \(c\) side cherries. The choices are independent. The proof reserves two sets of missing differences, then pairs unused labels so each cherry supplies one difference of each kind. The locations are restricted, and the general question remains open.
+\end{abstract}
+
+\section{The family}
+A rooted full binary tree has zero or two children at each vertex. A graceful labeling of an \(n\)-vertex tree bijectively assigns the integers from \(0\) to \(n-1\) to its vertices, with all absolute edge differences distinct. Let \(v_0,\ldots,v_h\) be a path from the root to a leaf of maximum depth. A pinned labeling satisfies
+\begin{equation}\label{pin}
+ f(v_{2j})=j,\qquad f(v_{2j+1})=n-1-j
+\end{equation}
+whenever the indicated vertex exists. Dumitru and Nacu \cite{DN} prove existence for comb full binary trees and report verification through order 23. They ask for existence on some deepest path for every rooted full binary tree.
+
+For \(0\le i<h\) let \(u_i\) be the child of \(v_i\) off the path. Start with all \(u_i\) leaves. At a chosen \emph{site} \(k=h-i\), give \(u_i\) two leaf children. This makes \(u_i\) the root of a side cherry. Sites are measured from the bottom so the two new leaves have depth \(h-k+2\). With \(c\) cherries we have
+\[
+ M=h+c,\qquad n=2M+1,\qquad R=h+2c .
+\]
+The pins use differences \(2M,2M-1,\ldots, R+1\). The other \(R\) differences must be exactly \(1,\ldots,R\).
+
+\begin{theorem}\label{main}
+Suppose \(c=2m+1\) with \(m\ge0\), and choose any integer \(q\ge2\). Put
+\[
+ Z=cq+(3-c)/2,\qquad W=2c(q+1).
+\]
+For each \(x=0,\ldots,c-1\) put \(y=(x+m)\bmod c\) in \(\{0,\ldots,c-1\}\) and \(j=3m-x-y\). Form the pair of sites
+\begin{align}
+ k_x&=3Z+4x+6j-2c+1,\label{left}\\
+ k'_x&=3Z+4y+6j-2c.\label{right}
+\end{align}
+Let \(K\) be the maximum of all these sites. For any \(h\ge W+K\), choosing one site from each pair gives a full binary tree with a pinned graceful labeling. These \(2^c\) rooted trees are pairwise nonisomorphic.
+\end{theorem}
+
+For \(q=2\) the height threshold is at most \((33c-5)/2\), as verified below. In particular at order \(35c-4\) we obtain \(2^c\) trees. The result gives explicit locations and labelings at unbounded orders. It does not assert a lower bound on the fraction of all tree shapes that admit pins.
+
+\section{The available sites}
+For \(0\le x\le m\) we have \(y=x+m\) and \(j=2m-2x\). For \(m+1\le x\le2m\) we have \(y=x-m-1\) and \(j=4m+1-2x\). Thus \(j\) runs through every index from \(0\) to \(2m\) exactly once, the evens followed by the odds in decreasing order within each group. Substitution into \eqref{left}--\eqref{right} gives
+\begin{center}
+\begin{tabular}{ccc}
+\toprule
+Range & \(k_x-3Z\) & \(k'_x-3Z\)\\
+\midrule
+\(0\le x\le m\)&\(8m-1-8x\)&\(12m-2-8x\)\\
+\(m+1\le x\le2m\)&\(20m+5-8x\)&\(16m-8x\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+The four expressions have different residues modulo four and each is injective on its range. All sites are distinct. Their minimum is at least \(3Z-2\), and \(K\le 3Z+6c-7\), including the case \(m=0\). At \(q=2\) we have \(Z=(3c+3)/2\) and \(W=6c\), proving the stated height bound.
+
+Since \(Z>c\), all sites satisfy
+\begin{equation}\label{separate}
+ Z+2c-2 < k \le h-W.
+\end{equation}
+In particular every cherry leaf has depth strictly less than \(h\). The only deepest leaves are the two children of \(v_{h-1}\). The path from the root to their parent is determined by the rooted tree itself. Recording the depths at which its other children are internal recovers the chosen sites. This proves the nonisomorphism assertion.
+
+\section{Indexing labels and differences}
+The unused vertex labels after pinning form the entire interval
+\[
+ [\lfloor h/2\rfloor+1,\ 2M-\lceil h/2\rceil]\cap\mathbb Z .
+\]
+Index them from the center out by
+\[
+ L(2a)=M-a,\qquad L(2a+1)=M+1+a,\qquad 0\le t<R
+\]
+where the last range applies to the argument \(t\) of \(L\). The even indices fill the lower part through \(M\) and the odd indices the upper part. If \(u_i\) receives \(L(t)\), write \(D(i,t)=M-|f(v_i)-L(t)|\). Then
+\begin{equation}\label{D}
+ D(i,t)=
+ \begin{cases}
+ (i+t)/2,&i\equiv t\pmod 2,\\
+ (i-t-1)/2,&i\not\equiv t\pmod 2.
+ \end{cases}
+\end{equation}
+This follows directly from \eqref{pin}, since all middle labels lie above an even pin and below an odd pin. For two middle labels the corresponding identity is
+\begin{equation}\label{internal}
+ |L(t)-L(s)|=
+ \begin{cases}
+ |t-s|/2,&t\equiv s\pmod 2,\\
+ (t+s+1)/2,&t\not\equiv s\pmod 2.
+ \end{cases}
+\end{equation}
+Thus small differences inside a cherry can come from a subtraction of indices, and large ones from a sum. We arrange that the required sums and subtractions use the same two leaf labels.
+
+\section{Labeling the side roots}
+First assign \(L(t_i)\) to every \(u_i\), regardless of whether it will receive children. We use two parts of the path for different purposes.
+
+\paragraph{The first \(W\) roots.}
+Permute the indices \(0,\ldots,W-1\) by the following disjoint cycles. For \(a=0,\ldots,c-1\), write \(b=2c-1-a\). In the cycle for \(a\), list
+\[
+ a,\quad b,\ b+2c,\ldots,b+2cq,\quad
+ a+2cq,\ a+2c(q-1),\ldots,a+2c .
+\]
+Take \(t_i\) to be the successor of \(i\), returning to the first entry at the end. Each residue modulo \(2c\) occurs with all its \(q+1\) representatives in just one cycle. On the two arrows changing parity, \eqref{D} gives \(a-c\) and \(c-1-a\). All these values together fill \([-c,c-1]\). On the other arrows \eqref{D} gives
+\[
+ b+c+2c\ell,\qquad a+c+2c\ell,\qquad 0\le \ell<q.
+\]
+Together these fill \([c,W-c-1]\). Hence the first \(W\) roots use the largest \(W\) residual differences, from \(R-W+1\) to \(R\).
+
+\paragraph{All remaining roots.}
+Define \(c\) thresholds \(z_j=Z+2j\), \(0\le j<c\). For \(i\ge W\), put \(k=h-i\) and
+\[
+ t_i=i+2\#\{j:z_j>k\}.
+\]
+At \(i=W\) this is \(W\), by \eqref{separate}. At \(i=h-1\) it is \(R-1\). It increases by one except as \(k\) passes from \(z_j\) to \(z_j-1\), when it increases by three. The two skipped indices there are
+\begin{equation}\label{holes}
+ A_j=h+2c-1-Z-4j,\qquad A_j+1.
+\end{equation}
+In fact at \(k=z_j\) the index equals \(h-z_j+2(c-1-j)=A_j-1\).
+
+The difference from \(v_i\) to \(u_i\) is now \(k+\#\{j:z_j\le k\}\) by \eqref{D}. As \(k\) increases from one to \(h-W\), these differences run from one to \(M-W\) and skip exactly \(d_j=z_j+j=Z+3j\). Combining the two parts, the only missing differences are
+\begin{equation}\label{missing}
+ d_j=Z+3j,\qquad e_j=M-(W-c+j),\qquad 0\le j<c.
+\end{equation}
+The \(e_j\)'s fill the interval between the two parts, from \(M-W+1\) through \(R-W\).
+
+\section{Pairing the unused labels}
+The following calculation explains the choice of sites. If a root has index \(t\), using leaf indices \(U>t\) of the same parity and \(V\) of the opposite parity gives differences \(d,e\) precisely when
+\[
+ t=U-2d,\qquad U+V=2(d+e)-1.
+\]
+This is \eqref{internal}. In particular the sum condition does not depend on which of two opposite-parity indices serves as \(U\). That freedom supplies the two sites in the theorem.
+
+For each \(x\), take \(y,j\) as in Theorem~\ref{main} and pair the unused indices \(A_x\) and \(A_y+1\). This uses every skipped index once since \(x\mapsto y\) is a permutation. They have opposite parity. Using \(x+y=3m-j\) gives
+\begin{align*}
+ A_x+A_y+1
+ &=2h+4c-1-2Z-4(3m-j)\\
+ &=2(d_j+e_j)-1.
+\end{align*}
+The second equality uses \(W=2Z+3c-3\) and \(2m=c-1\). For the site \(k_x\), the index of its root is \(t=h-k_x=A_x-2d_j\). For the site \(k'_x\) it is \(t=h-k'_x=A_y+1-2d_j\). Indeed \eqref{separate} ensures \(t_i=i\) at both sites. Either choice therefore supplies \(d_j,e_j\) by attaching the two leaf labels from this pair.
+
+Every \(j\) occurs once, so \eqref{missing} is filled exactly and all labels have been used. The side-root permutation was fixed before the site choices were made, and no two pairs share a site or leaf label. This proves the independence and completes Theorem~\ref{main}.
+
+\section{Example and verification}
+Take \(c=3\), \(q=2\), \(Z=6\), \(W=18\). The largest site is 28, so we may use \(h=46\), giving 99 vertices. The first 18 roots consume differences 35 through 52. The other roots consume 1 through 31 except 6, 9 and 12. The last six differences are supplied as follows.
+\begin{center}
+\begin{tabular}{cccccc}
+\toprule
+\(x\)&\(y\)&\(j\)&Sites \(k_x,k'_x\)&Leaf indices& Differences\\
+\midrule
+0&1&2&25, 28&45, 42&12, 32\\
+1&2&0&17, 20&41, 38&6, 34\\
+2&0&1&27, 18&37, 46&9, 33\\
+\bottomrule
+\end{tabular}
+\end{center}
+For instance at site 25 the root index is 21. Its label is 60 and the leaf labels are 72 and 28. At site 28 the root index is 18 and its label is 40. The same leaf labels now exchange the two differences.
+
+The accompanying \texttt{check.py} builds the parent relation and computes differences directly from vertex labels. It checks fullness, height by breadth-first search, all pins, both permutations and distinct site sets. It runs through all choices for odd \(1\le c\le11\), \(q\in\{2,3,5,8\}\), and heights \(W+K\), \(W+K+1\) and \(W+K+17\), giving 32,760 labeled trees. These are checks of the formulas, not an enumeration of arbitrary trees.
+
+\paragraph{Scope and provenance.}
+The sum constraint ties the available locations to the skipped indices. The argument gives no procedure for arbitrary prescribed sites, even if every side subtree has at most three vertices. Larger side subtrees also remain outside its scope. GPT-family agents developed the construction, exposition and tests after the archived G07 responses. Those responses include a single cherry two steps from the end. The present construction uses a different schedule for many cherries. No priority, formal verification or human review is claimed.
+
+\begin{thebibliography}{9}
+\bibitem{DN} B. Dumitru and M. Nacu. Alternating Extremes in Graceful Labelings of Full Binary Trees and Spider Trees. \href{https://arxiv.org/abs/2607.12597}{arXiv:2607.12597}, 2026.
+\end{thebibliography}
+\end{document}

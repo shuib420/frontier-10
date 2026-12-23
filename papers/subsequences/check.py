@@ -111,6 +111,13 @@ def test_paths():
                 assert variance <= 4 * (s + 1) * l
             verify_cover(path, g, r, h, Q(1, 2))
         assert best_tube == h and best == l <= h
+    # Worked example from the last page of the manuscript.
+    alternating = [i % 2 for i in range(240)]
+    labels = [-4 + 2 * bisect_right([3, 7, 14, 17], i) for i in range(240)]
+    code = encode(alternating, labels, 4, 2, 2)
+    assert code == [1, 2, 4, 1]
+    rule = list(replay(alternating, code, 4, 2, 2))
+    assert [i for i in range(240) if rule[i] != labels[i]] == [2, 6, 16]
     # Long paths make the finest-scale quota exceed one even at eta=1/64.
     for length in (1201, 1999):
         path = [Q((i % 9) - 4, 2) for i in range(length)]

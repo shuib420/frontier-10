@@ -1,0 +1,19 @@
+Verdict: supported
+
+**Original question and Theorem 1 (001–011) — supported, high confidence.** Among full straight chords dividing the area equally, the shortest crosses the center parallel to a short side. Both axes qualify for a square. The definition at 005 imposes no symmetry. Half-turn symmetry gives equal halves and every nonzero parallel displacement removes a set of positive area from one half, already inside a disk centered at the center (009). The endpoints are antipodal. Their coordinate difference spans at least one entire dimension. The Euclidean norm equals the smaller dimension only if the other coordinate difference vanishes and the spanned dimension is minimal (011). Corners span both dimensions and give strict inequality. This proves necessity, sufficiency and the full equality classification, including squares.
+
+**Theorem 2 (015–070) — incorrect for nonsquares, high confidence.** The proposed largest distance to the closest optimal endpoint pairing is sometimes too large. The reversed pairing in 060 sends the bottom endpoint to the top midpoint. Its squared cost for that endpoint is \(h^2+(u-w/2)^2\), which is *at most* \(h^2+w^2/4\). The two-pair comparison actually gives
+\[
+D^2=\min\{w^2/4+(h-v)^2,\ \max\{h^2+(u-w/2)^2,w^2/4+v^2\}\}.
+\]
+The forward cost is an upper bound. Minimizing \(v\) at 062–068 need not maximize the true cost.
+
+Take \(w=10,h=4,A=3/2,L=\sqrt{10}\). Only adjacent sides fit. Lines 030–040 give \(p=3,z=1,C^2=34\). For \(v\ge2\) the forward pairing has squared cost at most 29. For \(v\le2\), \(3/2\le u\le\sqrt{10}\), so the reversed pairing costs at most \(\max\{16+3.5^2,25+4\}=29\) in squared distance. At \(u=3/2,v=2\) both pairings cost exactly \(\sqrt{29}\), the area is \(3/2\), and the length is \(5/2\). The true maximum is \(\sqrt{29}\).
+
+**Surviving parts and correction.** The side classification and opposite-side optima at 042–054 hold. For bottom-to-top cuts the two absolute horizontal offsets have maximum \(|m-w/2|+t\), and crossing adds vertical distance. In the other orientation ordered matching minimizes the larger vertical difference. Both proposed extremizers meet the constraints. The adjacent-side feasibility test at 062–068 also holds by minimizing \(u\) at fixed \(v\) and solving the displayed inequality. It allows equality \(L^2=2p\). The square formula at 070 survives because either forward pairing bounds the error from above, and at \(u=v=\sqrt p\) the reversed squared cost for the bottom endpoint exceeds the forward squared cost by \(h\sqrt p\), with the same argument after rotation.
+
+The exact-area attainment assertion in 019 survives independently. In the displayed corrected expression, if the first term inside the maximum dominates, reduce \(v\) to \(p/u\), keeping that term fixed while the forward cost increases weakly. Otherwise reduce \(u\) to \(p/v\), keeping the second term fixed and leaving the forward cost unchanged. Neither change raises the length. Thus a correct replacement maximizes the displayed expression with \(u=p/v\) on the compact feasible interval from 062–068. The claimed constant operation count at 090 does not yet cover this correction.
+
+**Examples and checks.** Lines 074–086 are supported. The first two examples use the intact opposite-side and square results. Exact halves force a corner cut to be a diagonal, whose error is \(w/2\) for the vertical target. The horizontal bisector at \(L=w>h\) gives the stated larger value and the limiting example tends to \(1/\sqrt2\) in endpoint error. The count at 092 agrees with summing \(\binom{2w+2h}{2}-2\binom{w+1}{2}-2\binom{h+1}{2}\), giving 9,845. The reported runs are unverified. An upper-bound check cannot detect the failure of sharpness above.
+
+UTC start 2026-12-23T15:22:03Z · end 2026-12-23T15:22:55Z. Dedicated interval for 06, no time shared across IDs. No web calls.

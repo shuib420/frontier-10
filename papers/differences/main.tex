@@ -1,0 +1,244 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.04in,letterpaper]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{13pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\author{\small Research draft for review \(\boldsymbol{\cdot}\) Human authorship pending}
+\date{24 December 2026}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cG}{\mathcal G}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\cD}{\mathcal D}
+\title{Distinct differences near a full star\\[3pt]\large The Hilton--Milner transition and a second extremum}
+\begin{document}
+\maketitle
+\begin{abstract}
+For intersecting \(k\)-uniform families we compare the number of distinct set differences with that of a full star. The Hilton--Milner example changes from beating the star to losing to it exactly at \(n=4k-5\) for \(k\ge7\). From that point onward, for large \(k\), we classify all maximizers among nonstars of bounded diversity. Certain proper subfamilies of Hilton--Milner tie the full example. At the transition our diversity allowance is of order \(k^{-\log_3 4}\) times the size of a star. The argument uses an intermediate shadow to measure how much the lowest possible extension degrees underestimate the actual degrees. A separate finite calculation with the classification of maximal triple systems gives the unrestricted answer for \(k=3\).
+\end{abstract}
+
+\section{The comparison}
+Let \(n>2k\), \(k\ge3\), and let \(\cF\subseteq\binom{[n]}k\) be nonempty and intersecting. Write
+\[
+ \cD(\cF)=\{A\setminus B:A,B\in\cF\},\qquad
+ \gamma(\cF)=\min_{v\in[n]}|\{A\in\cF:v\notin A\}|.
+\]
+The empty difference is counted once. A star has a common point and hence diversity \(\gamma=0\). A full star at \(v\) realizes all sets of size at most \(k-1\) avoiding \(v\), by replacing the desired difference with fresh points. Only the full star can realize every such set of size \(k-1\) among stars at \(v\). Put
+\[
+ N=n-1,\qquad r=k-1,\qquad m=N-k,\qquad
+ S=\sum_{i=0}^r\binom Ni .
+\]
+Given \(E\in\binom{[n]\setminus\{v\}}k\), write
+\[
+ \cH(v,E)=\{E\}\cup\{A\in\tbinom{[n]}k:v\in A,\ A\cap E\ne\varnothing\}.
+\]
+This is the Hilton--Milner family. In statements of uniqueness we allow permutations of the ground set.
+
+Frankl's proposed bound \(S\) \cite{F} fails in general. Frankl, Kiselev and Kupavskii \cite[Thms.~5--6]{FKK} establish it for \(n\ge50k\log k\) and \(k\ge50\), and give counterexamples for large \(k\) at each fixed ratio \(2<n/k<4\). Their Section~5.1 uses \(\cH(v,E)\) and compares a binomial sum to its next term. We use that same comparison and determine the exact integer transition.
+
+\begin{theorem}\label{transition}
+Set \(n_0=4k-5\) for \(k\ge7\) and \(n_0=4k-4\) for \(3\le k\le6\). Then
+\[
+ |\cD(\cH(v,E))|=S-\Delta(m,r),\qquad
+ \Delta(m,r)=\binom mr-\sum_{i=0}^{r-1}\binom mi .
+\]
+The difference count exceeds \(S\) for \(n<n_0\) and is strictly below \(S\) for \(n\ge n_0\).
+\end{theorem}
+
+\begin{theorem}\label{second}
+For all sufficiently large \(k\), uniformly for \(n\ge4k-5\), put
+\[
+ s_0=2+\frac{\log(128k)}{\log(m/r)}.
+\]
+If \(1\le\gamma(\cF)\le\binom{N-s_0}{m}\), then
+\[
+ |\cD(\cF)|\le S-\Delta(m,r),
+\]
+with equality exactly for the following subfamilies of \(\cH(v,E)\). Retain \(E\), retain every member through \(v\) meeting both \(E\) and \(U=[n]\setminus(\{v\}\cup E)\), and retain any nonempty selection of the \(k\) members through \(v\) contained in \(\{v\}\cup E\).
+\end{theorem}
+
+We use the falling product for real upper arguments of binomial coefficients. For \(n=4k+O(1)\), the diversity limit divided by the size \(\binom Nr\) of a full star is
+\[
+ (3+o(1))4^{-s_0}=\Theta(k^{-\log_3 4}).
+\]
+Indeed \(\binom Nm/\binom Nr=(N-r)/k\), and the log of the ratio \(\binom{N-s_0}m/\binom Nm\) is
+\(-s_0\sum_{i=k+1}^{N}1/i+O(s_0^2/k)\) by the product formula. The theorem does not decide the unrestricted problem at the transition. It excludes a range of diversities for any competing nonstar. The small-diversity argument of \cite[Lem.~9]{FKK} supplies the starting decomposition below.
+
+\section{A binomial transition within one integer}
+\begin{proof}[Proof of Theorem~\ref{transition}]
+Put \(U=[n]\setminus(\{v\}\cup E)\). Among the sets counted by \(S\), the only missing ones are the \(r\)-subsets of \(U\). Indeed no member contains one. Any target \(P\) avoiding \(v\) with \(|P|<r\) can be extended to a member using \(v\) and a point of \(E\setminus P\) among the added points. Replace \(P\) by equally many fresh points to obtain the subtrahend. For an \(r\)-set meeting \(E\), use \(\{v\}\cup P\) and choose the replacements to include a point of \(E\setminus P\). Differences containing \(v\) come only from subtracting \(E\). They are exactly \(\{v\}\cup Q\) for \(Q\subseteq U\), \(|Q|\le r-1\), since the other slots can be filled from \(E\). This proves the identity.
+
+For fixed \(r\), the quantity \(\Delta(m,r)/\binom mr\) increases strictly with \(m\), as each ratio \(\binom mi/\binom mr\) for \(i<r\) decreases. For \(a=3,4\) set
+\[
+ D_r=\Delta(3r-a,r),\qquad C_r=\binom{3r-a}r .
+\]
+With \(m=3r-a\), three applications of Pascal's identity give
+\begin{align*}
+ D_{r+1}-8D_r
+ &=\binom m{r+1}-6\binom mr+7\binom m{r-1}+2\binom m{r-2}\\
+ &=C_r\,\frac{P_a(r)}{(r+1)(m-r+1)(m-r+2)},\\
+ P_3(r)&=-5r^2+37r-18,\qquad P_4(r)=60(r-1).
+\end{align*}
+Denote the rational factor by \(f_r\). Since \(C_{r+1}/C_r\to27/4<8\) and \(|D_r|=O(rC_r)\), solving this recurrence backwards yields
+\[
+ \frac{D_r}{C_r}=-\frac18\sum_{i\ge0}\frac{C_{r+i}}{8^i C_r} f_{r+i}.
+\]
+For \(a=4\) this is negative for \(r\ge3\). For \(a=3\) it is positive for \(r\ge7\), and \(D_6=61>0\). For \(r=2,3,4,5\) direct substitution gives negative values at \(m=3r-3\) and positive values at \(m=3r-2\). These are precisely the claimed thresholds.
+
+We will need the scale of the positive gap. In the displayed series the ratios \(C_{r+i}/(8^i C_r)\) are bounded by \(\rho^i\) for some \(\rho<1\) and all sufficiently large \(r\). For \(a=3\), \(rf_r\to-5/4\), and for \(a=4\), \(r^2 f_r\to15\). Geometric domination after the corresponding rescaling gives
+\[
+ \frac{\Delta(3r-3,r)}{\binom{3r-3}r}\sim\frac1r,\qquad
+ \frac{\Delta(3r-4,r)}{\binom{3r-4}r}\sim-\frac{12}{r^2},
+\]
+using \(\sum_{i\ge0}(27/32)^i=32/5\).
+\end{proof}
+
+\section{Counting lost differences}
+Choose \(v\) attaining the diversity \(\gamma>0\). In the \(N\)-point set \(V=[n]\setminus\{v\}\), form
+\[
+ \cG=\{V\setminus A:A\in\cF,\ v\notin A\}\subseteq\binom Vm.
+\]
+Write \(W_i\) for its \(i\)-shadow, the \(i\)-sets contained in some member, and \(w_i=|W_i|\). For later use we recall the real-parameter shadow bound and its short degree proof \cite[Thm.~1]{K}.
+
+\begin{lemma}\label{kk}
+If \(w_m=\binom xm\), \(x\ge m\), then \(w_i\ge\binom xi\) for \(0\le i\le m\).
+\end{lemma}
+\begin{proof}
+It suffices to show the one-step statement by induction on \(m\), starting at \(m=1\), then iterate. Write \(w_{m-1}=\binom z{m-1}\), \(z\ge m\). At any point of positive degree write its degree in \(\cG\) as \(\binom y{m-1}\). Removing that point from the members through it gives this many shadow elements avoiding it. By induction on the resulting family, at least \(\binom y{m-2}\) shadow elements contain the point. Hence \(z\ge y+1\). The degree in \(\cG\) is thus at most \((z-m+1)/(m-1)\) times the shadow degree. Summing gives \(mw_m\le(z-m+1)w_{m-1}\), or \(w_m\le\binom zm\), as desired.
+\end{proof}
+
+Put \(j=r-1\), \(L=w_r\), and
+\[
+ \delta=\Delta(m,r)/\binom mr,\qquad
+ d(P)=|\{x\in V\setminus P:P\cup\{x\}\in W_r\}|,\qquad
+ T=\sum_{P\in W_j}\big(d(P)-(m-j)\big).
+\]
+Every \(P\in W_j\) lies in some \(m\)-set of \(\cG\), so \(T\ge0\).
+
+\begin{lemma}\label{account}
+For \(n\ge4k-5\), \(k\ge7\), the deficit from the full star satisfies
+\[
+ S-|\cD(\cF)|\ \ge\ \delta L+\frac{T}{m-j}-k\gamma .
+\]
+If \(\gamma\ge2\), then \(L\ge(1+r/m)\binom mr\).
+\end{lemma}
+\begin{proof}
+No \(r\)-set in \(W_r\) can be completed with \(v\) to a member, since it misses some member avoiding \(v\). Thus any such set realized as a difference must lie inside one of the \(\gamma\) exceptional members, accounting for at most \(k\gamma\) possibilities. Each difference containing \(v\) must, on removing \(v\), belong to some \(W_i\) with \(i\le j\). Consequently
+\[
+ S-|\cD(\cF)|\ge L-\sum_{i=0}^j w_i-k\gamma .
+\]
+Counting one-point extensions gives \((i+1)w_{i+1}\ge(m-i)w_i\) and \(rL=(m-j)w_j+T\). Therefore
+\[
+ \sum_{i=0}^j w_i\le w_j\sum_{i=0}^j\binom mi\bigg/\binom mj
+ = (1-\delta)(L-T/r).
+\]
+Since \(1-\delta\ge\binom mj/\binom mr=r/(m-j)\), the first claim follows. Two distinct \(m\)-sets have at most \(\binom{m-1}r\) common \(r\)-subsets, proving the second.
+\end{proof}
+
+\section{An intermediate shadow controls extension degrees}
+For \(m\) close to \(3r\), the multiplier \(\delta\) can be as small as order \(1/k\). Discarding \(T\) then costs a factor of order \(k\) in the estimate required to absorb \(k\gamma\). We retain it by looking several levels above \(W_j\).
+
+\begin{lemma}\label{extra}
+Suppose \(3r-3\le m<4r\), \(\gamma=\binom xm\), and \(s=N-x\) satisfies \(0\le s\le3\log k\). For all sufficiently large \(k\),
+\[
+ \frac{T}{m-j}\ge\frac1{80}\binom xr .
+\]
+\end{lemma}
+\begin{proof}
+Set \(h=j+\lceil100\log k\rceil\), so \(h<m\) for large \(k\). Call \(P\in W_j\) good if \(d(P)\ge m-j+k/2\). Take a uniform \(j\)-set \(P\) of \(V\) and extend it uniformly to an \(h\)-set \(Q\). If \(Q\in W_h\), then \(P\in W_j\) and each added point is an available extension counted in \(d(P)\). For \(P\in W_j\) that fails to be good, the conditional probability of this event is at most
+\[
+ \left(\frac{m-j+k/2}{N-j}\right)^{h-j}
+ \le (9/10)^{h-j}\le k^{-10},
+\]
+since \(N-j=m+2\le5k\). As \(Q\) is uniform, Lemma~\ref{kk} gives
+\[
+ \Prob(P\text{ good})\ge\binom xh\bigg/\binom Nh-k^{-10}.
+\]
+The ratio on the right is at least \(\exp(-2sh/(N-h+1))\ge e^{-s}\ge k^{-3}\) for large \(k\), by multiplying \(1-s/(N-i)\) for \(0\le i<h\). Its quotient by \(\binom xj/\binom Nj\) tends to one uniformly, since only \(O(\log k)\) more factors occur, each \(1-O((\log k)/k)\). At least \(\tfrac12\binom xj\) sets are thus good. Hence
+\[
+ \frac{T}{m-j}\ge\frac{k}{4(m-j)}\binom xj
+ \ge\frac1{80}\binom xr ,
+\]
+using \(m-j\le4k\) and \(\binom xj/\binom xr=r/(x-r+1)\ge1/5\) for large \(k\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{second}]
+When \(\gamma=1\), the family lies inside \(\cH(v,E)\) for its exceptional set \(E\). We verify the equality cases whenever \(m\ge2r\), including triples with \(n\ge8\). Call a member through \(v\) mixed if it meets both \(E\) and \(U\). Omitting a mixed member loses its \(r\)-set outside \(v\), which cannot come from \(E\). Omitting all members through \(v\) inside \(\{v\}\cup E\) loses the singleton \(\{v\}\).
+
+Conversely, assume the required members are present. All differences containing \(v\) survive, since only the singleton needs a member through \(v\) inside \(\{v\}\cup E\). For a nonempty \(P\subseteq E\) of size at most \(r\), subtract from \(E\) the set consisting of \(v\), \(E\setminus P\), and \(|P|-1\) points of \(U\). For \(|P|=1\) this might use a missing member. In that case instead take \(\{v\}\cup P\) with \(r-1\) points of \(U\), and replace its point of \(P\) by a different point of \(E\) for the subtrahend. For \(P\) avoiding \(v\) but meeting \(U\), use a mixed member extending \(P\) with a shared point in \(E\setminus P\) if \(|P|<r\), and replace \(P\) by fresh points of \(U\). If \(|P|=r\) and \(P\) meets \(E\), subtract a mixed member using one fresh point of \(E\) and \(r-1\) fresh points of \(U\) besides \(v\). The assumption \(m\ge2r\) supplies all the fresh points. The retained members have diversity one, since every point of \(E\) is missed by some mixed member.
+
+Suppose \(\gamma\ge2\), and write \(\gamma=\binom xm\), \(s=N-x\ge s_0\). Since \(x=m+r+1-s\),
+\[
+ \frac{\gamma}{\binom xr}=\prod_{i=r+1}^{m}\left(1-\frac{s-1}{i}\right)
+ \le\prod_{i=r+1}^{m}\left(1-\frac1i\right)^{s-1}
+ =(r/m)^{s-1}.
+\]
+Here \(s\le k\) and Bernoulli's inequality applies since \(s-1\ge1\). Thus \(k\gamma\le(r/(128m))\binom xr\). If \(m<4r\) and \(s\le3\log k\), Lemma~\ref{extra} absorbs this error strictly. Lemmas~\ref{account} and \ref{kk} then give deficit greater than \(\delta\binom mr\).
+
+For the other cases let \(u=r/m\). It suffices that \(k\gamma<\delta u L/(1+u)\), since \(L\ge(1+u)\binom mr\). When \(m\ge4r\), summing successive binomial ratios at most \(1/3\) gives \(1-\delta\le1/2\), so the preceding product estimate suffices. Otherwise \(s>3\log k\) and
+\[
+ k\gamma/L\le k u^{s-1}=o(k^{-1}),
+\]
+uniformly as \(1/4<u\le r/(3r-3)\). Theorem~\ref{transition} and monotonicity give \(\delta\ge1/(2r)\) for large \(k\), which completes this case.
+\end{proof}
+
+\section{An unrestricted calculation for triples}
+The preceding theorem applies to large \(k\). For triples there is a separate route that uses the classification of Polcyn and Ruci\'nski \cite{PR}. We describe the finite part in detail so that it can be reproduced without matching their names for the families.
+
+\begin{theorem}\label{triples}
+For \(k=3\) and \(n\ge8\), the maximum difference count is \(S\), attained only by full stars. Among nonstars the maximum is \(5n-12\), attained exactly by the subfamilies in Theorem~\ref{second}. For \(n=7\) the overall maximum is \(26\). Up to relabeling, the extremizers consist of
+\[
+ 125,\quad345,\quad136,\quad246,\quad237,\quad147
+\]
+together with any two, three or four of \(123,124,134,234\). Strings denote triples.
+\end{theorem}
+
+\begin{proof}
+Extension to an inclusion-maximal intersecting family cannot decrease the count. It also preserves being a nonstar. By \cite{PR} there are exactly fifteen isomorphism classes of maximal intersecting triple systems for each \(n\ge7\). A pair is a \emph{cover} if it meets every triple of the system.
+
+Take a maximal nonstar on seven points. For each new point \(x\) adjoin all triples consisting of \(x\) and an old cover pair. In the original system every triple containing a cover pair is present by maximality. Any two cover pairs meet, since disjoint ones could be extended to disjoint triples on seven points. It follows that the enlarged family is intersecting. It is maximal because the old portion of any candidate meeting every old triple must itself meet all of them, so has size at least two. Its cover pairs are exactly the old ones, by the same reasoning. The old classes remain distinct. Indeed one can recover the old system by deleting \(n-7\) points outside the union of the cover pairs whose incident triples are exactly their extensions of those pairs. All such points are interchangeable, since no two of them occur together.
+
+Write \(d\) for the original difference count and \(u\) for the number of points in the union of cover pairs. No new difference lying entirely in the old ground set appears. Given two witnessing triples, replace their new points injectively by unused old points. At most six positions are involved and the images are members of the old system. If there is a cover pair then each new point occurs as a singleton difference by replacing it with an old point. It also pairs in a difference with each of the \(u\) points, since for a cover pair \(ab\) some old triple avoids \(a\) and must contain \(b\). No other new differences occur. Hence the count is \(d+c(n-7)\), where \(c=0\) for \(u=0\) and \(c=u+1\) otherwise.
+
+\begin{center}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+\(d\) &16&20&21&21&22&22&23&23&24&26\\
+\(c\) &0&4&0&3&0&4&3&5&3&0\\
+Classes &1&1&1&1&5&1&1&1&1&1\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Here is the finite certificate for the table. On the 35 triples of \([7]\), join distinct intersecting pairs in a graph. Enumerate maximal cliques by keeping the current clique and its common neighbors divided into available and previously excluded vertices. Initially the clique and excluded set are empty. Choose a pivot in the union of the neighbor lists. In turn adjoin each available vertex outside the pivot's open neighborhood, intersect both lists with its neighborhood for the recursive call, and move the vertex to the excluded list on return. Output the clique when both lists are empty. The branching is exhaustive since every maximal extension must contain the pivot or a nonneighbor, and exclusion prevents repetitions.
+
+This yields 6,127 labeled families. Remove the seven stars, group by all \(7!\) permutations, and for one representative per class count distinct differences by ordered pairs and covers by testing all 21 pairs. The fourteen classes in the table and the star exhaust the classification for every \(n\) by the extension argument. The unique class with \((d,c)=(23,5)\) is Hilton--Milner. For \(n\ge8\) its count \(5n-12\) strictly exceeds that of every other nonstar class and is below \(S\). The diversity-one analysis above gives its equality cases. For \(n=7\) the unique maximal class giving 26 is the displayed ten-triple example. Testing all \(2^{10}\) subfamilies by the same ordered-pair count gives exactly the eleven indicated choices.
+\end{proof}
+
+\paragraph{Verification and provenance.}
+The accompanying standard-library program \texttt{check.py} reproduces the triple census, tests the extension counts through \(n=12\), checks the transition recurrence for \(3\le k\le100\), and counts differences directly for small Hilton--Milner examples. Theorem~\ref{triples} uses the finite census and the published classification. Theorems~\ref{transition} and \ref{second} use written proofs alone. GPT-family agents developed the arguments, code and exposition. No claim of priority, formal verification or human referee approval is intended.
+
+\begin{thebibliography}{9}
+\bibitem{F} P. Frankl. On the number of distinct differences in an intersecting family.
+\emph{Discrete Math.} 344 (2021), 112210.
+\href{https://doi.org/10.1016/j.disc.2020.112210}{doi:10.1016/j.disc.2020.112210}.
+\bibitem{FKK} P. Frankl, S. Kiselev and A. Kupavskii.
+Best possible bounds on the number of distinct differences in intersecting families.
+\emph{European J. Combin.} 107 (2023), 103601.
+Numbering follows \href{https://arxiv.org/abs/2106.05355v2}{arXiv:2106.05355v2}.
+\bibitem{K} P. Keevash. Shadows and intersections: Stability and new proofs.
+\emph{Adv. Math.} 218 (2008), 1685--1703.
+\href{https://arxiv.org/abs/0806.2023}{arXiv:0806.2023}.
+\bibitem{PR} J. Polcyn and A. Ruci\'nski. A hierarchy of maximal intersecting triple systems.
+\emph{Opuscula Math.} 37 (2017), 597--608.
+\href{https://www.opuscula.agh.edu.pl/om-vol37iss4art10}{Journal record}.
+\end{thebibliography}
+\end{document}

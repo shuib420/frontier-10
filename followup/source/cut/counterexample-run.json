@@ -1,0 +1,16 @@
+{
+  "exit": 0,
+  "stdout": "Draft maximum squared: 34\nPairing costs squared at (3,1): 34 26\nPairing costs squared at (1.5,2): 29 29\nFeasible grid points: 3355 grid maximum squared: 29\n",
+  "stderr": "",
+  "start": "2026-12-23T15:23:19Z",
+  "wall_seconds": 0.148982375,
+  "command": [
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "-I",
+    "-S",
+    "check.py"
+  ],
+  "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "mode": "new temporary directory, copy of counterexample.py",
+  "sha256": "456f392df0b2fac6d6eefdbab0671b6c1b4af477b3e4b32cc3c8c336487b86c3"
+}
