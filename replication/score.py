@@ -13,7 +13,9 @@ from run import schedule
 def read(p):return json.loads(p.read_text())
 def rows(p):return list(csv.DictReader(p.open(),delimiter='\t'))
 def checks():
-    for f in (root.parent/'scale/reader').glob('reveal*.json'):
+    reveal_files=list((root.parent/'scale/reader').glob('reveal*.json'))
+    assert len(reveal_files)==4
+    for f in reveal_files:
         assert len(read(f))==5 and all(re.match('^(Yes|No)[.]',v[0]) for v in read(f).values())
     raw,key,cards=design()
     assert raw==read(trial/'sources.json') and key==read(trial/'key.json')
@@ -66,7 +68,12 @@ def evaluate():
     hosted=common()
     for j,((uid,prompt,gr,b),r) in enumerate(zip(schedule(),local)):
         assert 'failure' not in r and r['id']==uid and r['seed']==50431+j and r['measured_input']==r['prompt_tokens']
-        assert r['budget']==b and r['cap']==r.get('steps',0)+1
+        assert r['budget']==b
+        if b is None:
+            # A single forced choice is sampled from prefill logits. This build reports one zero-time run.
+            assert r['cap']==1 and r['steps']==1 and r['decode_ms']==0 and r['answer'] in ('A','B')
+        else:
+            assert r['cap']==r['steps']+1
         assert not b or r['cap']+r['measured_input']==b
         assert 0<=(datetime.datetime.fromisoformat(r['end'])-datetime.datetime.fromisoformat(r['start'])).total_seconds()<75
         stats['choice' if not b else 'one' if b==768 else 'four'].update(calls=1,prompt=r['measured_input'],generated=r['cap'],wall=r['seconds'])

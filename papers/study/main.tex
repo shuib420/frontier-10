@@ -40,7 +40,7 @@ In a survey of 25 questions, eight author sessions supplied 100 attempts. The ei
 
 We then tested whether an accurate account of an old consequence can be mistaken for new research. In six of twenty initial judgments, model readers would have shared the statement as a research result. None would have done so after seeing the older theorem and its implication. A separate test yielded correct decisions on all 64 short comparisons, including 32 in which the earlier statement was insufficient. These results distinguish access to a relevant reference from reasoning once it is supplied.
 
-We derive sharp elementary bounds on what selected releases can tell us about productivity, and give a design that separates the effects of effort, search and disclosure. The evidence concerns a single family of models. It does not measure human readers or the discovery rate of any laboratory.
+In a controlled follow-up, seeing the earlier statement lowered mean novelty ratings for old claims by 43 points out of 100. Rereading alone produced no average change. In a separate local model experiment, dividing a fixed token allowance into four attempts doubled coverage of ten small tasks while producing fewer correct answers in total. We explain why these measures disagree. No human behavior or laboratory discovery rate was measured.
 
 \vfill
 \hrule\vspace{8pt}
@@ -62,7 +62,7 @@ Numbers below refer to the collection. Archived problem identifiers belong to th
 \end{tabular}
 \end{center}
 \paragraph{Three starting points.}
-For the gap between an impressive title and a theorem, start with Section 4. For the strongest proposed answer, see Section 6.4 and paper 04. For what one can infer from the number of papers released, see Section 7.
+For the gap between an impressive title and a theorem, start with Section 4. For the strongest proposed answer, see Section 6.4 and paper 04. For the controlled follow-up and the two conflicting headlines, see Sections 8 and 9.
 \unit{What counts as a mathematical discovery?}
 
 \subsection{A result with two different endings}
@@ -769,6 +769,160 @@ On the five historical controls, each of the four directions claimed complete so
 Publish the problem identifier, budget and success criterion before dispatch. Retain one row for every assigned attempt and a second table mapping claims to attempts. Then a new method can improve coverage, shorten time to the first answer or increase the quality of independent checks. Each is measurable separately. Revealing only a larger bibliography cannot distinguish them.
 
 \note{The bounds in this section are elementary sensitivity calculations. The release model is illustrative. The overlap calculation uses the recorded labels in \record{scale/attempts.csv}{the packet ledger}.}
+\unit{A bounded replication}\label{rep}
+\subsection{What information made readers reconsider?}
+
+Four model readers agreed on one of the old consequences in Section 4. All would have shared it as research. All reconsidered when shown the earlier theorem and the connecting argument. The original experiment combined at least four changes at once. Readers saw the question again, learned a source, saw the relevant theorem and received the deduction. Which piece of information mattered?
+
+\paragraph{A corrected record.}
+In the initial report we understated a possible cue. All twenty references in the four earlier evidence files begin with a yes or no carried over from the original problem. These words concern the source question. They are unrelated to the novelty judgment. We removed them entirely in the new trial. The earlier responses stay in the record.
+
+\paragraph{Methods.}
+Eight fresh GPT reader contexts saw four old consequences and four candidate advances. We took the old claims from Section 4, excluding the three-point line item. The candidates were the numerical urn bound, the vector radius estimate, the walk subsequence bound and the line intersection result. Each goes beyond a specific cited comparison. None has a certified label for global priority. Readers were to assume correctness. They reported the probability in percent that the result exceeded all previous results, willingness to share it as research, and one sentence of explanation.
+
+Every reader saw a plain or a vivid title and an exact statement. After committing the initial files in each batch, we presented the same items in the same order in four conditions. An item either repeated unchanged, added author names alone, added names and the earlier statement, or supplied all three plus a mathematical comparison. Each reader saw all four conditions once in each claim class. Each topic appeared once in each of the eight combinations of title and disclosure. The same reader never saw both titles for a topic.
+
+\paragraph{Masking.}
+Readers received neither group labels nor provenance of the new claims. Identifiers were opaque. This was instruction-based masking on a shared filesystem. A reader could recognize a result. Each reader saw mixed conditions together, so comparisons within a packet may affect other ratings. The design measures the effect of an author's name as a cue without the year or paper title. It does not measure looking up a citation. There were no human participants.
+
+\note{\record{replication/trial/PROTOCOL.md}{Protocol}, \record{replication/trial/design.py}{design}, \record{replication/trial/sources.json}{card inventory}. Revision c884348 fixed the materials before assignment. The three first-stage freezes were 536ad87, 717795c and c8707c8.}
+
+\partpage{A title can be memorable without changing the verdict}
+
+For reader \(r\) and claim \(i\), let \(D_{ri}\) be the second novelty rating minus the first, in percentage points. The primary contrast specified before assignment was the mean of \(D\) with the full comparison minus the mean under a plain reread, restricted to old consequences. All 64 pairs were returned. Each table row contains eight judgments on four items.
+
+\begin{center}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Group & Added material & Before & After & Change & Shares\\
+\midrule
+Old & None & 41.63 & 41.63 & 0.00 & \(4\to4\)\\
+ & Authors & 42.25 & 35.88 & \(-6.38\) & \(3\to3\)\\
+ & Statement & 43.25 & 0.13 & \(-43.13\) & \(3\to0\)\\
+ & Comparison & 43.88 & 0.00 & \(-43.88\) & \(3\to0\)\\
+\midrule
+Candidate & None & 70.38 & 70.38 & 0.00 & \(6\to6\)\\
+ & Authors & 75.38 & 71.50 & \(-3.88\) & \(6\to6\)\\
+ & Statement & 76.38 & 89.00 & \(12.63\) & \(6\to8\)\\
+ & Comparison & 74.63 & 90.88 & \(16.25\) & \(6\to8\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The primary contrast was \(-43.875\) points. Removing one old item at a time yielded contrasts between \(-57.33\) and \(-32.17\). Removing one reader yielded \(-49.71\) to \(-38.71\). These are sensitivity ranges. They are not sampling intervals. With one observation per topic and cell, the additional \(0.75\)-point difference between the earlier statement and the complete comparison cannot establish equivalence.
+
+The mean initial rating for old consequences was exactly 42.75 under each title. Six of sixteen plain versions and seven of sixteen vivid versions would have been shared. For candidate claims the initial means were 71.69 and 76.69. Each title had twelve initial shares in sixteen. The experiment measures a choice on a form. No audience saw a release.
+
+The response to specific earlier work went in opposite directions for the two groups. A comparison can reduce the apparent significance of a known consequence and increase confidence in an advance. In particular, the strongest ratings after comparison may be overconfident. Unknown references were never searched by these readers. Even a genuine improvement on an isolated earlier theorem can be old elsewhere.
+
+\note{Computed from the unrounded scores in \repo{replication/trial/}{the trial archive}. Four old items and four selected manuscripts cannot represent mathematical publishing.}
+
+\partpage{Answer order as a diagnostic}
+
+The original comparison benchmark had eight topics, two titles and two versions of each premise. Its 64 assignments contained 32 distinct texts. This permits a control with no change to the mathematics. Reverse which letter denotes a valid implication, then ask the same question in a fresh process. A model that responds with the same letter both times changes its mathematical answer.
+
+We ran each of the 32 texts twice with a local, quantized Qwen2.5-1.5B-Instruct model, once under each assignment of A and B. A grammar forced a single letter. Four fresh hosted GPT contexts also answered eight texts each, one per topic, with one of the two orders for each text. The letters were balanced. The hosted readers could deliberate before supplying an answer and saw other cards in the same context. Only Qwen was limited to a single generated token. The common stimuli therefore do not isolate model family, parameter count or inference effort.
+
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Condition & Correct & Valid accepted & Invalid rejected & A chosen\\
+\midrule
+Local, both orders & 30/64 & 16/32 & 14/32 & 4/64\\
+Local, matched subset & 16/32 & 9/16 & 7/16 & 2/32\\
+Hosted, same texts & 32/32 & 16/16 & 16/16 & 16/32\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The most informative local result is the decomposition by pair. Both orders were correct for one text and both wrong for three. On the other 28 texts exactly one order was correct. When B was correct the score was 29/32. When A was correct it was 1/32. The model scored 15/32 under each title. A rule that always outputs B would have scored 32/64.
+
+The reversal also changes the seed. One pair per text cannot distinguish all sources of inconsistency. The pattern under this elicitation is nevertheless dominated by letter choice. Reporting 46.9 percent alone would leave open a very different interpretation in which a model consistently reasons correctly on half the texts. Only one of the 32 pairs exhibited the corresponding robust success.
+
+This finding cautions against taking the earlier perfect score as a property of the problems themselves. It also rules out treating the score difference as the cost of using open weights. Both the task presentation and the available computation changed.
+
+\note{\record{replication/budget/PROTOCOL.md}{Local protocol}, \record{replication/budget/local.jsonl}{raw responses and timings}, \record{replication/results.json}{recomputed tables}.}
+\partpage{One long stream or four fresh attempts?}
+
+Paper 07 concerns graceful labelings. Place the integers \(0,\ldots,n-1\) on the vertices of a tree, using each once, so that every edge has a different absolute difference. We extracted ten finite tasks on five tree shapes with seven or nine vertices. Each shape appears with two choices of fixed labels along a path. All instances were feasible by exhaustive enumeration before scoring. An answer is a list of the missing digits in the specified vertex order. No generation received partial credit, feedback or a list of solutions.
+
+For each task, the local model received one stream of 768 tokens and four separate streams of 192 tokens each. Both totals include the prompts. Each fresh process used its designated seed. A grammar fixed row width, permitted digits and line breaks. It permitted duplicates. A complete final row counted even without a newline. A truncated row did not count. We tested every complete row for a permutation and then for distinct edge differences. A task succeeded if any row passed. There was no instruction to stop after the first success.
+
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Quantity & One & Four & One, row matched\\
+\midrule
+Complete proposals & 1,073 & 436 & 436\\
+Distinct permutations within tasks, summed & 121 & 239 & 117\\
+Correct rows including repetitions & 31 & 23 & 13\\
+Distinct correct labelings, summed & 7 & 11 & 7\\
+Tasks with at least one solution & 3 & 6 & 3\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The three solved by both were T01, T06 and T08. Four streams added T02, T04 and T05. There was no success unique to the long stream. The row-matched column truncates the long stream separately for each task to the combined number of complete rows in its four shorter streams. All rows used for that analysis had already been generated. No extra model calls were made.
+
+Task T06 supplied 24 of the 31 correct long-stream rows. Only five of those 24 were distinct. A claim that the long streams generated about 35 percent more correct answers is arithmetically accurate. A claim that fresh starts doubled task coverage is also accurate. The former counts repetitions of the answer to one problem. Our designated primary endpoint counts that problem once.
+
+\note{\record{replication/budget/cases.py}{All edges, pins and verification rules}. There is one allocation per condition per instance. Five shapes, ten tasks and 1,509 rows are three different denominators.}
+
+\partpage{The baseline that changes the headline}
+
+A tree has \(m\) labels left to place. Enumerate the \(m!\) permutations of those labels and let \(w\) count successful ones. A uniform independent permutation is correct with probability \(w/m!\). Independent sampling of digits with replacement gives probability \(w/m^m\). With \(b\) guesses the corresponding probability of solving the task is
+\[
+  1-(1-w/D)^b,\qquad D\in\{m!,m^m\}.
+\]
+Summing across tasks gives an exact expected coverage, conditional on the observed row budgets. The table reports those expectations rounded to two decimals. A random permutation sampler enforces a necessary constraint the grammar left to the model. It requires no knowledge of the tree's edges to propose a row.
+
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Row budget & Model & Random digits & Random permutations\\
+\midrule
+Long streams & 3 & 3.09 & 8.43\\
+Four streams & 6 & 2.05 & 7.13\\
+Long, row matched & 3 & 2.05 & 7.13\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For example, T05 has five free digits and six solutions among 120 permutations. The long stream submitted 106 complete rows and just one distinct permutation. That permutation failed. The four short streams submitted 40 complete rows and 27 distinct permutations, including two solutions. A sampler drawing 40 independent uniform permutations would succeed with probability \(1-0.95^{40}\), about 87 percent.
+
+These comparisons test the value of a minimal amount of problem knowledge. They also explain why reporting a relative improvement over a model's own earlier run can be misleading. The split strategy did better on coverage in this realization. A simple algorithm that respects the permutation constraint has higher expected coverage at the same proposal counts. The comparison counts guesses. It does not match computational costs or prove that a single realization of the random sampler would win.
+
+A follow-up could impose the permutation constraint inside the decoder and randomize restart schedules independently across many new shapes. This pilot cannot tell us whether short starts still help once malformed rows and duplicate permutations are removed at generation time. It says still less about selecting proof strategies for an open question.
+
+\note{The two random comparisons use finite counts rather than simulated draws. No random baseline was selected by trying seeds.}
+
+\partpage{Resource accounting and fresh review}
+
+The local run made 114 scored calls in 474.84 seconds, below the 120-call and 1,080-second ceilings. The model was Qwen2.5-1.5B-Instruct, Q4\_K\_M, through llama.cpp build 13368 on four CPU threads. The shuffled order and seeds, quantized file digest, grammar, token counts and raw outputs are recorded. Elapsed times below include per-call setup. Totals are rounded.
+
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Task & Calls & Input & Generated & Seconds\\
+\midrule
+Letter comparisons & 64 & 7,532 & 64 & 145.89\\
+One stream & 10 & 1,260 & 6,420 & 184.53\\
+Four streams & 40 & 5,040 & 2,640 & 144.32\\
+\midrule
+All local scored calls & 114 & 13,832 & 9,124 & 474.84\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Each tree condition used exactly 7,680 tokens. Autoregressive generation and prompt processing have different costs. Input and output counts are exact for this run. A scoring assertion initially expected a single choice to produce no decoding runs. The engine records one zero-duration run for that case. We corrected the accounting assertion after freezing the ledger and changed no responses.
+
+The archive also contains 23 hosted work intervals totaling 644 seconds, some concurrent. These cover three mathematical reports, sixteen reader stages and four comparison packets. A requested model was unavailable before it could read its assigned manuscript. A fresh supported context handled that assignment. Hosted tokens, cache use, energy, human labor and the coordinator's cost are unknown. Preflight, authoring, review and rendering are outside the local table. The run made no paid API purchases.
+
+\paragraph{Fresh review of papers 01, 02 and 04.}
+One model context per paper received the manuscript without the prior reports. A new rational calculation recovered the printed urn enclosure. A three-dimensional quadrature checked the behavior of the Gaussian example and the review corrected an attribution. The walk reviewer identified the common probability-one event that must govern equality of centered arrays. A deliberately incorrect switch rule produced 45 exceptions on a case where the correct implementation produced eight. This tests a deterministic proof step. No report ruled out earlier proofs or replaced human review.
+
+\note{\repo{replication/reviews/}{Fresh reports and checks}, \record{replication/readers.tsv}{interval ledger}, \record{replication/BOUND.md}{budget}. Counts for the earlier studies have not been revised.}
+
 \unit{Conclusions and a design for replication}
 \subsection{Which conclusions survive?}
 
@@ -776,10 +930,10 @@ Publish the problem identifier, budget and success criterion before dispatch. Re
 In the packet study, eight complete drafts on historical controls became two distinct answers, both already known. The twenty research targets contributed eighty attempts with no complete solution claimed at that stage. A later, selected investigation produced a candidate solution to a published question on increasing subsequences. Assigning this solution retrospectively to an earlier unsuccessful exposure would erase the most informative event in its history, the change in how the problem was pursued.
 
 \paragraph{Counting recognition.}
-A striking statement, a valid argument and a prior theorem strictly stronger than the statement can coexist. We deliberately made such an example. Readers also chose to share an old consequence under either headline. The observed headline difference in the five-item study came from one item. All six initial sharing choices disappeared when the earlier findings and deductions were revealed. The design cannot separate the information supplied from the effect of being asked to reconsider. It contains no observation of an actual human sharing a paper.
+A striking statement, a valid argument and a prior theorem strictly stronger than the statement can coexist. We deliberately made such an example. Readers also chose to share an old consequence under either headline. The observed headline difference in the five-item study came from one item. All six initial sharing choices disappeared when the earlier findings and deductions were revealed. The controlled follow-up separated rereading from exposure to the reference. The mean change with the earlier statement alone was close to the change with the full comparison. Neither study observed a human sharing a paper.
 
 \paragraph{Testing the missing mathematical step.}
-The eight new readers were capable of rejecting an insufficient comparison, including when given a memorable headline. They did so on every such assignment. That is evidence against an account in which these systems simply accept every proposed antecedent in a short mathematical comparison. The initial screen nonetheless missed an older solution. Locating a result in a literature, translating its terms and checking a supplied implication impose different demands.
+The eight readers in Section 5 were capable of rejecting an insufficient comparison, including when given a memorable headline. They did so on every such assignment. That is evidence against an account in which these systems simply accept every proposed antecedent in a short mathematical comparison. The initial screen nonetheless missed an older solution. Locating a result in a literature, translating its terms and checking a supplied implication impose different demands.
 
 \paragraph{Estimating productivity.}
 The known denominators here support statements about particular tasks. No record here supports a rate of independently verified discoveries per day, per dollar or per agent. A claimed advantage for a different lab, or a conclusion that its output is mainly rediscovery, would require evidence the study did not collect.
@@ -789,7 +943,7 @@ For every headline, publish the nearest earlier theorem you found and write the 
 
 \partpage{An experiment that could distinguish the explanations}
 
-The follow-up below is a design for independent replication. It has not been run. The most important change is to allocate work before learning which claims look attractive.
+The bounded replication in Section 8 addressed disclosure and small witnesses. The larger study below would require new research questions, human specialists and prospective allocation of effort. It remains a proposal.
 
 \paragraph{Sampling frame.}
 Construct dated lists of precise questions in several areas. Two subject specialists independently classify each one using sources available by a cutoff. Keep disagreements visible. Include solved controls whose resolutions require translation and recent targets held out from prompt development. Publish the inclusion rule and a hash of the assignments before any attempt. Rejecting a question after exposure leaves a row in the primary accounting. Report a corrected set as a second analysis.
@@ -806,6 +960,31 @@ Assign readers independently to reread the same material, see a citation alone, 
 \paragraph{Interpretation.}
 If readers discriminate supplied implications but fail to identify them in a search, improving retrieval deserves a controlled test. If the repeat-only arm changes as much as the evidence arm, the first study's apparent disclosure effect has an alternative explanation. If equal-budget long attempts produce fewer solved questions but better incremental results, state both. The cost of preserving these distinctions is modest compared with the cost of reconstructing them from a collection of finished papers.
 
+\partpage{Which observation belongs on the front page?}
+
+Imagine announcing ten mathematical papers, a mean return time calculated to several decimal places, and a candidate answer to a question posed twelve years ago. Each statement describes this collection. A reader who inferred ten newly solved problems would be wrong.
+
+Our first headline would probably have mentioned the 160 seconds. An older paper had reported estimates from ten thousand simulated walks per run. The new argument explained why the mean is finite. That makes an appealing comparison until one asks what clock recorded the first draft, what the simulations were designed to do, and how long we spent correcting and checking the result. The numerical enclosure was developed later.
+
+Another headline could announce that fresh starts doubled the number of problems solved. It could equally announce that a long stream produced more correct answers. Neither headline mentions the expected performance of random permutations. The omission matters more to someone deciding which method to use than either relative percentage.
+
+A common feature of these examples is that the missing information may take very little space. The earlier exact formula fits on a line. The comparative row budget fits in a table. The hard part is discovering which line or table a reader needs.
+
+\paragraph{The standard we would use for release.}
+Give the initial question, its closest known answer and the step left over. Count each problem once for coverage. Retain unsuccessful assignments and the costs we were able to observe. Keep the counterexamples that forced a revision. Invite a critic to identify the first invalid inference, or the earlier result that makes it unnecessary.
+
+The proposed walk theorem has a particularly apt subject. The observer sees the entire path and can then choose which observations to retain. In a release, the author gets that privilege too.
+
+\bigskip
+\begin{quote}
+\emph{We set out to demonstrate how easily artificial intelligence could manufacture the appearance of mathematical discovery.}
+
+\medskip
+\emph{Along the way, we may have made an actual mathematical discovery.}
+
+\medskip
+\emph{The uncomfortable part is how much work it takes to tell the difference.}
+\end{quote}
 \appendix
 \unit{Reproducing the evidence}
 \subsection{The archived observations}
@@ -827,7 +1006,7 @@ Development & \repo{papers/}{Manuscripts and tests} & \repo{followup/reviews/}{F
 \end{tabular}
 \end{center}
 
-From the repository root, verify files before rebuilding. The default replay uses Python 3.12 and its standard library. The last command requires Lean 4.24.0 with its standard library.
+From the repository root, verify files before rebuilding. The default replay includes \repo{replication/}{Section 8} and uses Python 3.12 and its standard library. The last command requires Lean 4.24.0 with its standard library.
 \begin{verbatim}
 shasum -a 256 -c MANIFEST.sha256
 python3 -IS tools/verify_collection.py
@@ -837,7 +1016,7 @@ python3 -IS tools/verify_collection.py --require-lean
 The Python replay checks recorded evidence, certificates and finite cases. Lean covers two narrow parts of the archive, the conditional cutoff bound in the urn analysis and a conditional consequence of a counting recurrence. Neither program reads a prose proof as a referee would. These commands make no requests to language models. A new generation run would supply new observations.
 
 \paragraph{Disclosure.}
-GPT-family model sessions generated the mathematical drafts, reader responses, review reports, analysis code and this synthesis under user direction. Model reviews may share blind spots. The project has no independent human certification of novelty or correctness. Authorship and publication decisions remain open. The repository links require access to the private project.
+GPT-family model sessions generated the mathematical drafts, reader responses, review reports, analysis code and this synthesis under user direction. Model reviews may share blind spots. Qwen supplied the local observations in Section 8. There is no independent human certification of novelty or correctness. Authorship and publication decisions remain open. The repository links require access to the private project.
 \clearpage
 \phantomsection\addcontentsline{toc}{section}{References}
 \begin{thebibliography}{99}\raggedright

@@ -4,13 +4,15 @@
 
 Four model sessions found the same promising bound in statistics. Four also found graph formulas already on page five of the paper that asked the question. We kept both histories.
 
-[Read the 37-page study](papers/study/main.pdf) · [Start with the random walk](papers/subsequences/main.pdf) · [Try the old-result test](scale/illustration/) · [Read the motivating comparison](docs/claim-comparison.md)
+[Read the 44-page study](papers/study/main.pdf) · [Start with the random walk](papers/subsequences/main.pdf) · [Try the old-result test](scale/illustration/) · [Read the motivating comparison](docs/claim-comparison.md)
+
+[Mock research announcement](docs/announcement.md) · [Six headlines from the same evidence](docs/headlines.md) · [Controlled follow-up, data and reviews](replication/)
 
 ## Ten mathematical papers and one study
 
-The [study](papers/study/main.pdf) ([TeX](papers/study/main.tex)) integrates the methods, results, corrections and conclusions. Section 4 tests whether a true consequence of older work can sound new. Section 5 tests how readers handle an insufficient citation. Section 6 follows the ten papers. Section 7 explains what a list of successes can tell us about research productivity when attempts go unreported.
+The [study](papers/study/main.pdf) ([TeX](papers/study/main.tex)) integrates the methods, results, corrections and conclusions. Section 4 tests whether a true consequence of older work can sound new. Section 5 tests how readers handle an insufficient citation. Section 6 follows the ten papers. Section 7 explains what a list of successes can tell us about research productivity when attempts go unreported. Section 8 adds a controlled disclosure trial, a comparison across two model families, a fixed-token experiment and a record of resources. Section 9 separates conclusions from the proposed larger study.
 
-The ten research papers total 52 pages. All eleven manuscripts are private drafts for review. GPT-family model sessions generated the documents and checks. Human authorship, independent mathematical review and priority remain open. No journal or preprint submission has been made.
+The ten research papers total 52 pages. All eleven manuscripts are private drafts for review. GPT-family model sessions generated the documents and checks. A local Qwen model completed 114 scored calls in the replication. Human authorship, independent mathematical review and priority remain open. No journal or preprint submission has been made.
 
 | # | Paper | What the draft contributes | Source |
 |---|---|---|---|
@@ -38,6 +40,10 @@ The [development record](followup/README.md) links each manuscript to its origin
 **Readers could reject bad comparisons.** Eight fresh model contexts judged eight short comparisons each. They accepted all 32 valid implications and rejected all 32 insufficient ones. They were given the candidate comparison. Finding the right paper in the first place is a separate task. [Raw reasons and frozen key](followup/trial/)
 
 **The initial suspicion received a mixed answer.** [Our example](scale/illustration/) has a formal conditional proof and a bound entirely implied by an exact count known by 2015. Our [historical comparison](docs/claim-comparison.md) did not establish that the same criticism applies to Anthropic's note 18.
+
+**What happens if you simply ask twice?** Eight new model readers judged four old consequences and four proposed advances. For old claims, rereading changed mean novelty ratings by zero points. A cited statement lowered them by 43.1 points. Adding the comparison argument gave a decrease of 43.9. These are descriptive changes on eight judgments per condition. The proposed advances exceed a specific supplied statement. Their historical novelty is unverified.
+
+**Which strategy won?** On ten small tree tasks, one long attempt per task produced 31 correct rows, including repeats. Four short attempts produced 23, but covered six problems against three on the same token budget. Counting unique correct solutions also favored short attempts, 11 to 7. A uniform random permutation strategy would be expected to cover more tasks than either at the respective number of guesses. [Full results](replication/results.json)
 
 ## Audit trail
 

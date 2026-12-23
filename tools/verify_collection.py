@@ -8,6 +8,8 @@ def require(v,reason):
 def py(script,*args):
     start=monotonic()
     with tempfile.TemporaryDirectory() as cwd:
+        if str(script).startswith('replication/'):
+            cwd=root
         p=subprocess.run([sys.executable,'-IS',str(root/script),*args],cwd=cwd,text=True,capture_output=True,timeout=210,env={**os.environ,'PYTHONUTF8':'1'})
     if p.returncode:raise RuntimeError(p.stdout[-350:]+'\n'+p.stderr[-990:])
     print(str(script),round(monotonic()-start,2),'s',p.stdout.strip().splitlines()[-1][:125],flush=True)
@@ -24,6 +26,9 @@ def main():
         py('followup/source/cut/'+k+'.py')
     py('followup/reviews/cover_test.py')
     py('followup/summarize.py')
+    py('docs/chart.py')
+    for entry in ['reviews/urn.py','reviews/shells.py','reviews/walk.py','score.py']:
+        py('replication/'+entry)
     if '--supplement-only' not in sys.argv:
         py('tools/reproduce.py',*(['--require-lean'] if '--require-lean' in sys.argv else []))
         if shutil.which('lean'):print('Ran both narrow Lean checks.')

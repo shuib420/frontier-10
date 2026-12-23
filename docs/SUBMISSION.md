@@ -4,7 +4,7 @@
 
 The [ten-paper review table](../followup/README.md) records the main question for a specialist on each draft. Prioritize [the increasing subsequences argument](../papers/subsequences/main.pdf). A referee should assess its uniform approximation, martingale estimates, embedding and relation to the published question before any claim of a solution. The [urn](../papers/urn/main.pdf) is a good independent check of the study's original timed claim.
 
-For the [study](../papers/study/main.tex), confirm the scope amendments, citations, timing and sample counts against the private records. Keep the descriptive model ratings separate from human behavior. The monograph is a dissertation-style research draft. It has no university affiliation, examination or acceptance. Its question-level study, selected mathematical developments and prospective replication design have distinct evidentiary status.
+For the [study](../papers/study/main.tex), confirm the scope amendments, citations, timing and sample counts against the private records. Keep the descriptive model ratings separate from human behavior. The monograph is a dissertation-style research draft. It has no university affiliation, examination or acceptance. Its question-level study, selected mathematical developments bounded replication and prospective larger design have distinct evidentiary status.
 
 ## Before sending
 
@@ -14,6 +14,10 @@ For the [study](../papers/study/main.tex), confirm the scope amendments, citatio
 4. Use the single main.tex file in each directory as that paper's source. Compile independently and verify the rendered mathematical symbols, references and links. Re-run the repository checks. Each source has inline references and no external figure dependencies.
 5. Confirm subject, [submission requirements](https://info.arxiv.org/help/submit/index.html) and [endorsement](https://info.arxiv.org/help/endorsement.html) for the actual submitting author. A software or data archive on [Zenodo](https://zenodo.org/) can accompany a preprint. It does not establish peer review.
 
+## Referee materials
+
+Three [fresh AI reviews](../replication/reviews/) and their diagnostics are archived. A [specialist review form](../replication/specialist-review.md) separates human evaluation of correctness and priority. These human reviews remain outstanding.
+
 ## Suggested independent replication
 
-For a larger study, fix question-level budgets, use disjoint model families for drafting and assessment, add genuinely new positive controls, and allocate a group to repeat the ratings without new evidence. A further experiment could randomize proof-checking labels with an accurate description of what was checked. No such label was shown to readers here. Compare against human readers only after a separately designed and approved human study.
+For a larger study, fix question-level budgets, use disjoint model families for drafting and assessment, add genuinely new positive controls, and replicate the rereading control with independent participants and more items per condition. A further experiment could randomize proof-checking labels with an accurate description of what was checked. No such label was shown to readers here. Compare against human readers only after a separately designed and approved human study.
