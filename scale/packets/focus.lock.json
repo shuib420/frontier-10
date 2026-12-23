@@ -1,0 +1,140 @@
+{
+  "utc": "2026-12-23T17:44:15.000383+00:00",
+  "packet": "48befb3cfb60cbedd657edd984ed719abc4cdf848227f2cb2ebda277acb32ec5",
+  "protocol": "22c4015c10d044aec008927d82da55e81dc5a0f30ddb3b81ac6387655782bbff",
+  "brief": "e7a36906f974c8a3cf4fab5505d4281bfb564187fad1c898cf1a9a3381b95b9e",
+  "records": [
+    {
+      "id": "P10",
+      "label": "Matching patterns in every permutation",
+      "question": "Is there an absolute c>0 such that, for every sufficiently large n and every permutation π of {1,…,n}, one can find two disjoint lists of indices i₁<⋯<iₖ and j₁<⋯<jₖ with k≥c n^(2/3) for which π(iₐ)<π(i_b) if and only if π(jₐ)<π(j_b) for every 1≤a,b≤k? The lists may interleave.",
+      "source": "https://arxiv.org/pdf/2001.05589#page=3",
+      "locator": "Dudek, Grytczuk and Ruciński, Conjecture 1.1 (Gawron). This asks for the missing universal lower bound.",
+      "status_check": "Searched '\"Gawron\" twins in permutations 2026 conjecture solved lower bound n^(2/3)'. https://arxiv.org/abs/2003.00363 shows a universal exponent 3/5 and exponent 2/3 for random permutations. https://arxiv.org/abs/2510.04335 treats variants. No universal 2/3 result surfaced.",
+      "scope": "Random permutations establish sharpness of the proposed order. The universal guarantee must also handle exceptional permutations with highly structured order patterns."
+    },
+    {
+      "id": "G10",
+      "label": "Even cardinality in every one-dimensional projection",
+      "question": "Does there exist a finite nonempty set S in Euclidean R³ such that for every nonzero vector u in R³, the number of distinct real values in {u·x : x in S} is even, where · denotes the usual inner product?",
+      "source": "https://arxiv.org/abs/2610.38864",
+      "locator": "Kalmanovich and Nivasch, abstract, first two sentences, existence question for all-even sets with d = 3. Each distinct value corresponds to one occupied parallel plane.",
+      "status_check": "Searched “\"all-even sets\" dimension three solution disproof Santos 2026 arxiv December”. https://arxiv.org/abs/2612.11566 constructs sets with even numbers of occupied parallel lines. https://mathworld.wolfram.com/All-EvenSet.html still lists the parallel-plane problem as open. No later resolution located.",
+      "scope": "In three dimensions the new constructions establish a necessary condition. The target asks for parity under every scalar projection, including directions with coincident values. Planar constructions are known."
+    },
+    {
+      "id": "C01",
+      "label": "Monochromatic lines in the plane",
+      "question": "Is there an integer N such that every finite set of at least N distinct points in the real plane, with no four collinear and each point given one of three colors, determines a monochromatic line? A line qualifies if it contains at least two points of the set and all points of the set on it have the same color.",
+      "source": "https://arxiv.org/pdf/0912.1150#page=7",
+      "locator": "Pór and Wood, On Visibility and Blockers (2009 preprint), §8, Conjecture 10, k = 3 and ℓ = 4.",
+      "status_check": "No. Gruslys, A counterexample to a geometric Hales-Jewett type conjecture (2014), Theorem 3, p. 2, gives examples for every n ≥ 2. https://arxiv.org/pdf/1409.0362#page=2",
+      "scope": "The line includes every point of the set on it. A pair of like-colored points can lie on a line of two colors.",
+      "weaker": "For every integer n ≥ 3 there exist n distinct points in the real plane with no four collinear and at least n(n−3)/6 distinct lines containing three of the points.",
+      "implication": "Take the coloring from Theorem 3. Each same-color pair lies on a line with exactly one further point of a different color. Such a line accounts for only one same-color pair. For color-class sizes a,b,c the number of these pairs is (a²+b²+c²−n)/2 ≥ (n²/3−n)/2.",
+      "year": 2014
+    },
+    {
+      "id": "C04",
+      "label": "Permutations avoiding three patterns",
+      "question": "For each integer n ≥ 0 let aₙ count permutations of {1,…,n} that contain no subsequence with the same relative order as 2143, 3142 or 263514. Positions in a subsequence need not be consecutive. Set a₀ = 1. Is ∑_{n≥0} aₙ xⁿ = (3−x−√(1−6x+x²))/2 as formal power series, with square root of constant term 1?",
+      "source": "https://www.ericegge.net/slides/schroder_slides.pdf#page=25",
+      "locator": "Egge, New Pattern-Avoiding Permutations Counted by the Schröder Numbers (23 September 2012), slide 10, PDF p. 25, first six-point plot. Bloom and Burstein give the generating function in Conjecture 1.1.",
+      "status_check": "Yes. Bloom and Burstein, Egge triples and unbalanced Wilf-equivalence (2014 preprint, revised 2015), Conjecture 1.1 for τ = 263514, proved in §4, pp. 14–19. The concluding functional equation on p. 19 is unnumbered. https://arxiv.org/pdf/1410.0230#page=14",
+      "scope": "This is one specified six-letter pattern in addition to the two four-letter patterns. All lengths are required.",
+      "weaker": "For every integer n ≥ 1, at most 6^n/3 permutations of {1,…,n} avoid all three relative orders 2143, 3142 and 263514 as subsequences, with gaps allowed.",
+      "implication": "The proved generating function converges at x = 1/6 because the smaller root 3−2√2 of its radicand exceeds 1/6. Its value there is 4/3. After removing the constant term 1, each nonnegative term aₙ/6^n is at most 1/3.",
+      "year": 2014
+    },
+    {
+      "id": "C02",
+      "label": "Mass away from zero in signed sums",
+      "question": "For an integer n ≥ 1 let a₁,…,aₙ be real numbers with ∑ᵢ aᵢ² = 1. If ε₁,…,εₙ are independent signs taking each of −1 and 1 with probability 1/2, must P(|∑ᵢ aᵢεᵢ| ≥ 1/√7) ≥ 1/2?",
+      "source": "https://mathoverflow.net/questions/366894/a-rademacher-root-7-anti-concentration-inequality",
+      "locator": "Lowther, A Rademacher ‘root 7’ anti-concentration inequality (29 July 2020), displayed question (*) and its finite formulation.",
+      "status_check": "Yes. Hollom and Portier, Tight lower bounds for anti-concentration of Rademacher sums and Tomaszewski's counterpart problem (2023), Theorem 5.1, p. 17. https://arxiv.org/pdf/2306.07811#page=17",
+      "scope": "Equality at the threshold counts toward the tail. Seven equal coefficients show why this endpoint matters.",
+      "weaker": "For any integer n ≥ 1 and real a₁,…,aₙ with ∑ᵢ aᵢ² = 1, every closed interval of length 3/4 contains ∑ᵢ aᵢεᵢ for at most 2^(n−1) of the 2^n sign vectors ε ∈ {−1,1}ⁿ.",
+      "implication": "Let S be the uniformly random signed sum, t the interval midpoint and η an independent fair sign. Apply Theorem 5.1 to (S−tη)/√(1+t²). By symmetry |S−tη| has the law of |S−t|. With probability at least half this exceeds 3/8 since √(1+t²)/√7 > 3/8.",
+      "year": 2023
+    },
+    {
+      "id": "P05",
+      "label": "Total variation under centered averaging",
+      "question": "For g:ℝ→ℝ let V(g) be the supremum of ∑ᵢ₌₁ᵐ |g(xᵢ)−g(xᵢ₋₁)| over all finite strictly increasing lists x₀,…,xₘ. Suppose V(f)<∞ and write a₊ and a₋ for the respective limits of f at +∞ and −∞. Set M f(x)=sup_{r>0} (1/(2r))∫_{x−r}^{x+r}|f(y)|dy. Must V(M f)≤V(f)−(1/2)·abs(|a₊|−|a₋|) hold for every such f?",
+      "source": "https://arxiv.org/pdf/2407.06734#page=2",
+      "locator": "Hagelstein, Kosz and Stempak, §1, Conjecture Δ, inequality (1.1).",
+      "status_check": "Searched '\"variation\" \"centered maximal\" 2026 sharp conjecture solution BV real line discrete'. https://arxiv.org/abs/2610.18544 treats characteristic functions in dimension one. I found no proof of the full inequality with the endpoint term.",
+      "scope": "The source proves this sharper variation estimate for step functions with gaps. General inputs need not have gaps, and the supremum over all radii prevents an immediate argument by linearity."
+    },
+    {
+      "id": "P06",
+      "label": "Support of a least favorable distribution",
+      "question": "Fix an integer d≥2. For R>0 and a probability distribution μ on the closed radius-R Euclidean ball about 0 in ℝᵈ, let X have law μ and let Z be independent with d independent standard normal coordinates. Define b(μ)=E‖X−E[X | X+Z]‖₂². Let μᵣ be the unique maximizer of b over those distributions, and let K_d(R) be the number of distinct radii ‖x‖₂ represented in its support. Determine the asymptotic order of K_d(R) as R tends to infinity for every fixed d, by proving matching upper and lower bounds up to constants depending only on d.",
+      "source": "https://arxiv.org/pdf/2610.21726#page=20",
+      "locator": "Barletta and Dytso, §V, last paragraph before Appendix A, growth-rate question. See also Theorem 6, (205), p. 18. Verified via https://borowiecki.dev/pdf/2610.21726#page=20.",
+      "status_check": "Searched '\"shell\" \"least favorable prior\" vector bounded gaussian mean growth asymptotics Barletta Dytso December 2026'. https://hexagonmath.org/2612.02162v1 considers estimation of a single anisotropic linear functional. I found no matching rate for the vector problem.",
+      "scope": "The prior is rotationally invariant and supported on finitely many spheres. The source obtains a linear lower bound in R. The sharp order would quantify how many radii a distribution maximizing estimation risk needs."
+    },
+    {
+      "id": "E352",
+      "label": "Prescribed area",
+      "question": "Does some finite c>0 guarantee that every Lebesgue measurable subset of the Euclidean plane of area at least c contains the three vertices of a triangle of area one?",
+      "source": "https://www.erdosproblems.com/352",
+      "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/352.lean#L37",
+      "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 352 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+      "scope": "Named problem in two curated registers. Prescribed area. No presumption of equal difficulty."
+    },
+    {
+      "id": "P09",
+      "label": "Range of a walk after edge reinforcement",
+      "question": "Fix d≥2. Start a walk at the origin of ℤᵈ with every undirected nearest-neighbor edge of weight 1. At each step choose an incident edge with probability proportional to its current weight and traverse it. On its first traversal set that edge's weight permanently to β>1. Let Rₙ be the number of distinct vertices visited from time 0 through time n. For each d, does a finite threshold b_d≥1 exist such that whenever β>b_d there is C=C(β,d)<∞ with E[Rₙ]≤C n^(d/(d+1)) for every n≥1?",
+      "source": "https://arxiv.org/pdf/2610.00090#page=13",
+      "locator": "Bou-Rabee and Peres, §9, Problem 1, first question only.",
+      "status_check": "Searched '2026 \"once-reinforced\" exact order expected range asymptotic upper bound large reinforcement conjecture'. The related-work discussion in §1 of https://arxiv.org/abs/2610.10162 distinguishes the centrally excited model. No matching upper bound for this walk surfaced.",
+      "scope": "The source proves a matching lower bound for all reinforcement strengths. The upper bound would characterize the predicted compact exploration regime at strong reinforcement."
+    },
+    {
+      "id": "E1159",
+      "label": "Bounded line intersections",
+      "question": "Is there a universal constant C>1 such that every finite projective plane contains a point set S with between 1 and C points of S on each line, inclusive?",
+      "source": "https://www.erdosproblems.com/1159",
+      "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/1159.lean#L42",
+      "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 1159 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+      "scope": "Named problem in two curated registers. Bounded line intersections. No presumption of equal difficulty."
+    },
+    {
+      "id": "C06",
+      "label": "Five-cycles in triangle-free graphs",
+      "question": "Write an integer n ≥ 5 as 5q+r with 0 ≤ r ≤ 4. Must every simple undirected graph on n vertices containing no triangle have at most q^(5−r)(q+1)^r cycles of length five? Count cycles on distinct vertices up to rotation and reversal.",
+      "source": "https://arxiv.org/pdf/1102.1634#page=11",
+      "locator": "Hatami, Hladký, Král’, Norine and Razborov, On the number of pentagons in triangle-free graphs (2012 revision), Conjecture 1, p. 11, immediately before §4.",
+      "status_check": "Yes. Lidický and Pfender, Pentagons in triangle-free graphs (2017), Theorem 2, p. 2, gives the maximum for every n. https://arxiv.org/pdf/1712.08869#page=2",
+      "scope": "The target is an exact bound for all orders. The earlier paper settled orders divisible by five and all sufficiently large orders.",
+      "weaker": "For each integer q ≥ 1, every simple undirected triangle-free graph on 5q+2 vertices has a vertex belonging to at most ⌊5q³(q+1)²/(5q+2)⌋ distinct cycles of length five, counted up to rotation and reversal.",
+      "implication": "Theorem 2 bounds the total by q³(q+1)². Summing the cycle counts at vertices counts each cycle five times. The minimum is an integer at most the average.",
+      "year": 2017
+    },
+    {
+      "id": "E20",
+      "label": "Uniform petals",
+      "question": "For every integer k≥3 is there a constant C depending only on k such that any family of more than Cⁿ distinct n-element sets, n≥1, contains k members whose pairwise intersections are all the same set?",
+      "source": "https://www.erdosproblems.com/20",
+      "locator": "https://github.com/google-deepmind/formal-conjectures/blob/74ceaac195f51a0d17396ba0882964613a3050aa/FormalConjectures/ErdosProblems/20.lean#L53",
+      "status_check": "https://github.com/teorth/erdosproblems/blob/8c7e3d57f3bfb070a10549d06c633df082e38017/data/problems.yaml — record 20 lists open, no formal proof or forum proof-claim count recorded. Formal Conjectures also marks the target as open. Sources may share information. No item-level independent survey at selection.",
+      "scope": "Named problem in two curated registers. Uniform petals. No presumption of equal difficulty."
+    },
+    {
+      "id": "C03",
+      "label": "Distinct differences of intersecting sets",
+      "question": "Let n and k be integers with n > 2k > 0. Let F be a family of k-element subsets of {1,…,n} such that every two members intersect. Count each distinct set A ∖ B with A,B ∈ F once, allowing A = B. Must the count be at most ∑_{j=0}^{k−1} binom(n−1,j)?",
+      "source": "https://doi.org/10.1016/j.disc.2020.112210",
+      "locator": "Frankl, On the number of distinct differences in an intersecting family, Discrete Mathematics 344 (2021), article 112210. Frankl and coauthors restate the question as Conjecture 4, equation (3), at https://arxiv.org/pdf/2106.05355#page=2",
+      "status_check": "No. Frankl, Kiselev and Kupavskii, Best possible bounds on the number of distinct differences in intersecting families (2021 preprint, revised 2022), Theorem 6, p. 2, treats fixed ratios n/k strictly between 2 and 4. https://arxiv.org/pdf/2106.05355#page=2",
+      "scope": "One counterexample settles the universal inequality. The additional hypothesis that n is large relative to k changes the question.",
+      "weaker": "For every sufficiently large integer m there is a pairwise intersecting family of 2m-element subsets of {1,…,6m} with more distinct differences A ∖ B between ordered members, allowing A = B, than the family of all 2m-element sets containing 1.",
+      "implication": "Use Theorem 6 with k = 2m and n = 3k. Differences in the comparison family avoid 1 and have size at most k−1. Every such D occurs by extending D ∪ {1} to a k-set A and taking B to be A ∖ D together with |D| elements outside A. Thus its count is exactly the sum in (3).",
+      "year": 2021
+    }
+  ]
+}
