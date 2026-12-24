@@ -1,5 +1,7 @@
 # How much order can you fake in a random world?
 
+[Read the full fictional news cycle for all ten papers in Section 9](../papers/study/main.pdf#page=40). The examples below are earlier editorial exercises.
+
 *Frontier 10 · Private mock research announcement · 24 December 2026*
 
 Give me a chart of a random walk. Let me see the whole thing. Then let me delete as many observations as I want.

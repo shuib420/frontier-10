@@ -4,13 +4,13 @@
 
 Four model sessions found the same promising bound in statistics. Four also found graph formulas already on page five of the paper that asked the question. We kept both histories.
 
-[Read the 44-page study](papers/study/main.pdf) · [Start with the random walk](papers/subsequences/main.pdf) · [Try the old-result test](scale/illustration/) · [Read the motivating comparison](docs/claim-comparison.md)
+[Read the 52-page study](papers/study/main.pdf) · [Start with the random walk](papers/subsequences/main.pdf) · [Try the old-result test](scale/illustration/) · [Read the motivating comparison](docs/claim-comparison.md)
 
-[Mock research announcement](docs/announcement.md) · [Six headlines from the same evidence](docs/headlines.md) · [Controlled follow-up, data and reviews](replication/)
+[By lunchtime, a fictional news cycle](papers/study/main.pdf#page=40) · [Mock research announcement](docs/announcement.md) · [Six headlines from the same evidence](docs/headlines.md) · [Controlled follow-up, data and reviews](replication/)
 
 ## Ten mathematical papers and one study
 
-The [study](papers/study/main.pdf) ([TeX](papers/study/main.tex)) integrates the methods, results, corrections and conclusions. Section 4 tests whether a true consequence of older work can sound new. Section 5 tests how readers handle an insufficient citation. Section 6 follows the ten papers. Section 7 explains what a list of successes can tell us about research productivity when attempts go unreported. Section 8 adds a controlled disclosure trial, a comparison across two model families, a fixed-token experiment and a record of resources. Section 9 separates conclusions from the proposed larger study.
+The [study](papers/study/main.pdf) ([TeX](papers/study/main.tex)) integrates the methods, results, corrections and conclusions. Section 4 tests whether a true consequence of older work can sound new. Section 5 tests how readers handle an insufficient citation. Section 6 follows the ten papers. Section 7 explains what a list of successes can tell us about research productivity when attempts go unreported. Section 8 adds a controlled disclosure trial, a comparison across two model families, a fixed-token experiment and a record of resources. Section 9 follows all ten papers through a fictional day of coverage. Section 10 separates conclusions from the proposed larger study.
 
 The ten research papers total 52 pages. All eleven manuscripts are private drafts for review. GPT-family model sessions generated the documents and checks. A local Qwen model completed 114 scored calls in the replication. Human authorship, independent mathematical review and priority remain open. No journal or preprint submission has been made.
 
@@ -44,6 +44,12 @@ The [development record](followup/README.md) links each manuscript to its origin
 **What happens if you simply ask twice?** Eight new model readers judged four old consequences and four proposed advances. For old claims, rereading changed mean novelty ratings by zero points. A cited statement lowered them by 43.1 points. Adding the comparison argument gave a decrease of 43.9. These are descriptive changes on eight judgments per condition. The proposed advances exceed a specific supplied statement. Their historical novelty is unverified.
 
 **Which strategy won?** On ten small tree tasks, one long attempt per task produced 31 correct rows, including repeats. Four short attempts produced 23, but covered six problems against three on the same token budget. Counting unique correct solutions also favored short attempts, 11 to 7. A uniform random permutation strategy would be expected to cover more tasks than either at the respective number of guesses. [Full results](replication/results.json)
+
+## By lunchtime
+
+[Section 9](papers/study/main.pdf#page=40) follows each draft from a lab note to a news headline and a fictional post. We wrote it after the trials. No reader saw these stories during the experiments. The section includes the correction each headline needs.
+
+The [calculation after the stories](papers/study/main.pdf#page=47) compares two announcements that use the same tree theorem. Change the number of forks from 41 to 81 and the number of shapes grows by a factor of 1,099,511,627,776. Ask how many of the later shapes the first theorem already covered. All of them. The [replay](docs/by-lunchtime.py) checks the table against the construction at each size.
 
 ## Audit trail
 

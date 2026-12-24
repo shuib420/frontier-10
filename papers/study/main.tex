@@ -1,6 +1,7 @@
 \documentclass[11pt]{article}
 \usepackage[margin=1.04in,letterpaper]{geometry}
 \usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage{color}
 \usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
 \setlength{\parskip}{3pt}
 \setlength{\parindent}{13pt}
@@ -40,7 +41,7 @@ In a survey of 25 questions, eight author sessions supplied 100 attempts. The ei
 
 We then tested whether an accurate account of an old consequence can be mistaken for new research. In six of twenty initial judgments, model readers would have shared the statement as a research result. None would have done so after seeing the older theorem and its implication. A separate test yielded correct decisions on all 64 short comparisons, including 32 in which the earlier statement was insufficient. These results distinguish access to a relevant reference from reasoning once it is supplied.
 
-In a controlled follow-up, seeing the earlier statement lowered mean novelty ratings for old claims by 43 points out of 100. Rereading alone produced no average change. In a separate local model experiment, dividing a fixed token allowance into four attempts doubled coverage of ten small tasks while producing fewer correct answers in total. We explain why these measures disagree. No human behavior or laboratory discovery rate was measured.
+In a controlled follow-up, seeing the earlier statement lowered mean novelty ratings for old claims by 43 points out of 100. Rereading alone produced no average change. In a separate local model experiment, dividing a fixed token allowance into four attempts doubled coverage of ten small tasks while producing fewer correct answers in total. We explain why these measures disagree. We close with a fictional news cycle that applies the same scrutiny to our own ten papers. No human behavior or laboratory discovery rate was measured.
 
 \vfill
 \hrule\vspace{8pt}
@@ -62,7 +63,7 @@ Numbers below refer to the collection. Archived problem identifiers belong to th
 \end{tabular}
 \end{center}
 \paragraph{Three starting points.}
-For the gap between an impressive title and a theorem, start with Section 4. For the strongest proposed answer, see Section 6.4 and paper 04. For the controlled follow-up and the two conflicting headlines, see Sections 8 and 9.
+For the gap between an impressive title and a theorem, start with Section 4. For the strongest proposed answer, see Section 6.4 and paper 04. For the controlled follow-up see Section 8. For the fictional news cycle, turn to \hyperref[sec:press]{Section 9}. The conclusions follow in Section 10.
 \unit{What counts as a mathematical discovery?}
 
 \subsection{A result with two different endings}
@@ -923,6 +924,185 @@ One model context per paper received the manuscript without the prior reports. A
 
 \note{\repo{replication/reviews/}{Fresh reports and checks}, \record{replication/readers.tsv}{interval ledger}, \record{replication/BOUND.md}{budget}. Counts for the earlier studies have not been revised.}
 
+
+% The following section was written after the reader trials. It contains no trial stimuli.
+\unit{By lunchtime \texorpdfstring{\enspace/\enspace}{ / } A fictional news cycle}\label{sec:press}
+\begingroup
+\definecolor{desk}{rgb}{0.62,0.17,0.07}
+\definecolor{quiet}{rgb}{0.20,0.23,0.26}
+\definecolor{linkink}{rgb}{0.09,0.24,0.55}
+\hypersetup{urlcolor=linkink}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedright
+\newcommand{\stamp}[1]{{\rmfamily\bfseries\small\color{desk}#1\par}}
+\newcommand{\flash}[1]{\par\vspace{5pt}{\large\bfseries #1\par}}
+\newcommand{\commentaryX}[1]{\par\vspace{5pt}{\setlength{\leftskip}{10pt}\rmfamily\large #1\par}}
+\newcommand{\fictionfooter}[1]{\par\vfill{\color{quiet}\hrule\vspace{6pt}\noindent\rmfamily\small
+FICTION \quad / \quad All headlines and posts are invented. The ten papers are drafts.\hfill #1 / 07\par}}
+\newcommand{\deskpage}[3]{\clearpage\phantomsection\pdfbookmark[2]{#3}{press#1}
+\stamp{FRONTIER 10 \quad / \quad IMAGINED COVERAGE\hfill #2}
+\vspace{9pt}{\LARGE\bfseries #3\par}\vspace{10pt}\hrule\vspace{15pt}}
+\newcommand{\pressitem}[8]{%
+{\rmfamily\small\bfseries\record{papers/#2/main.pdf}{LAB NOTE #1\quad / \quad #3}\par}
+\vspace{5pt}{\large #5\par}
+\vspace{11pt}\stamp{THE HEADLINE}\flash{#6}
+\vspace{11pt}\stamp{X \quad / \quad #4}\commentaryX{#7}
+\vspace{11pt}{\color{quiet}\rmfamily \textbf{The fine print.}\enspace #8\par}}
+\newcommand{\betweenitems}{\par\vfill\medskip\hrule\vspace{15pt}}
+
+{\rmfamily\color{quiet}We wrote the next seven pages after the trials. Each lab note describes one of our own drafts. The headlines, posts, people and times are fictional. None of this copy was shown to the readers in Sections 4, 5 or 8.\par}
+\vspace{14pt}\hrule\vspace{14pt}
+\stamp{08:00\quad / \quad THE LAB}
+\vspace{9pt}
+{\LARGE\bfseries Ten results in mathematics\par}
+\vspace{9pt}
+{\normalsize\itshape A question about randomness, a sharper geometric bound, and a single proof that covers more than two trillion cases.\par}
+\vspace{12pt}
+{\large Today we're sharing ten AI-assisted research manuscripts in probability, information theory and combinatorics. We're releasing the arguments and checks so mathematicians can assess the proofs and tell us what we've missed.\par
+\medskip
+One paper proposes an answer to a question asked in 2014. Given a complete record of a random walk, how much of it can you keep if you want to tell a story in which things only ever get better?\par
+\medskip
+Another improves a bound from a 1983 paper by Erd\H{o}s, Silverman and Stein. A third gives a single construction for labeling binary trees. At just one size it covers 2,199,023,255,552 different shapes.\par}
+\vfill\smallskip\hrule\vspace{14pt}
+\stamp{08:14\quad / \quad THE SCIENCE DESK}
+\vspace{6pt}
+{\Large\bfseries AI cracks two trillion cases of a 43-year-old maths problem in just four pages\par}
+\vfill\medskip
+\stamp{08:22\quad / \quad X}
+\commentaryX{10 papers. 10 open problems. 2.2 trillion solutions.}
+\commentaryX{i keep seeing people ask when AI will be able to replace a mathematician. how many mathematicians did you think we had?}
+\vfill\medskip
+{\rmfamily\color{quiet}The 43 years came from paper 10. The two trillion cases came from paper 07. The ten solved problems came from nowhere. Blue titles link to the drafts.\par}
+\fictionfooter{01}
+\deskpage{02}{09:00 \quad / \quad MATHS}{The first two trillion}
+\pressitem{07}{trees}{BINARY TREES}{THE NUMBERS ACCOUNT}
+{Use each number from 0 to 1,430 once to label a tree. Every pair of neighbors must have a different gap between their numbers. Our four-page paper gives one rule that works for over two trillion different rooted trees.}
+{AI solves 2.2 trillion cases of an open maths problem in four pages}
+{one case a second, no sleep, no weekends. you would have to start 70,000 years ago to finish today. anyway apparently it still cant count the r's in strawberry.}
+{Nobody checked them one at a time. One proof covers a restricted family, with labels fixed along a longest path from the root. Remember the 2.2 trillion. We'll be updating that figure shortly.}
+\betweenitems
+\pressitem{10}{planes}{FINITE GEOMETRY}{THE PROGRESS TRACKER}
+{Pick points in a finite projective plane so every line gets at least one. How crowded must the busiest line be? Our bound cuts the leading coefficient in a 1983 result of Erd\H{o}s, Silverman and Stein from just above 2e to e.}
+{AI cuts a 43-year-old Erd\H{o}s bound in half}
+{an Erd\H{o}s problem sat there for 43 years. AI just knocked out half of it. thats 21.5 years of mathematical progress since breakfast.}
+{The coefficient multiplies a logarithm in a bound on the busiest line. Whether one fixed cap works at every size is still open here. Nobody has a percentage for how much of that question is solved.}
+\fictionfooter{02}
+\deskpage{03}{10:30 \quad / \quad MARKETS}{The markets open in six hours}
+\pressitem{04}{subsequences}{RANDOM WALKS}{THE QUANT}
+{Watch a random walk with independent, identically distributed steps of mean zero and finite positive variance. How many observations can you keep, on average, without a single drop? Our proposed upper bound would answer a question from 2014.}
+{AI cracks 12-year-old puzzle about finding winning streaks in random data}
+{to everyone telling me this only works in hindsight, i actually read the paper. page 1, last paragraph. ``rules that use only the observed past''. markets open in 6 hours.}
+{The sentence just before it says the choice ``uses future information.'' Each rule can run live. You pick the best fit after seeing the chart. Good luck using that to pick tomorrow's winner.}
+\betweenitems
+\pressitem{05}{reinforcement}{A WALK WITH MEMORY}{THE TRANSPORT FOUNDER}
+{A walker on a square grid favors streets it has used before. Even if you pick the busiest corner after the trip, its expected visit count grows at most on the scale of the cube root of the number of steps.}
+{AI finds a cube-root law for congestion on busy streets}
+{8x the traffic. only 2x the congestion. someone please get this in front of every mayor currently budgeting for another lane.}
+{There is one pedestrian in the entire paper. Eight times as many steps doubles the scale of the upper bound. Nobody measured a traffic jam.}
+\fictionfooter{03}
+\deskpage{04}{12:00 \quad / \quad TECHNOLOGY}{By noon, Bitcoin was dead again}
+\pressitem{03}{entropy}{ENTROPY OF A SUM}{THE BITCOIN ALARM}
+{How should you load six independent dice to maximize the entropy of their total? Under the symmetry and centering conditions in the paper, five should roll only 1 or 6, equally often. The sixth needs a special weighting. Even near the maximum, the dice must be close to this recipe.}
+{AI works backwards from maximum randomness to the dice behind it}
+{yesterday the advice was ``generate your bitcoin wallet offline with dice''. today an AI can work backwards from the total and tell you what you rolled. sleep well.}
+{Knowing a die only rolls 1 or 6 with equal odds still leaves you with a question. Was it 1 or 6? The theorem constrains probability distributions. No individual roll was recovered.}
+\betweenitems
+\pressitem{02}{shells}{GAUSSIAN NOISE}{THE SURVEILLANCE THREAD}
+{Imagine a signal as a point inside a ball, blurred by Gaussian noise. As the ball grows, distributions that make the signal hardest to estimate must occupy more distinct radii than the earlier general bound required.}
+{New AI proof puts a limit on how much information noise can hide}
+{everyone's asking what this means for future surveillance. im wondering how many decades of ``unusable'' recordings are still sitting in a warehouse somewhere.}
+{The paper bounds Fisher information, a measure of how a distribution responds to a small shift. It contains no technique for pulling a conversation out of static.}
+\fictionfooter{04}
+\deskpage{05}{13:00 \quad / \quad SCIENCE}{Someone found a glitch in space}
+\pressitem{06}{parity}{FORTY POINTS IN SPACE}{THE SIMULATION THEORIST}
+{Project 40 points onto a line and count how many distinct positions light up. For a family we studied, 1,897 directions give an odd count for all but finitely many scale settings. Set the scale parameter to exactly 2 and infinitely many directions do.}
+{Forty dots, one dial and a sudden jump from 1,897 to infinity}
+{the universe runs fine until you set one parameter to exactly 2 and suddenly 40 objects have infinitely many shadows. if this happened in a video game youd call it a bug.}
+{Changing the dial moves the points. Infinitely many viewing directions pass an odd-count test. You never see more than forty dots.}
+\betweenitems
+\pressitem{08}{cube}{TWENTY DIMENSIONS}{THE AI MAXIMALIST}
+{A 20-dimensional cube has 49,807,360 square faces. Under a symmetry rule splitting its coordinates into two groups of ten, we count 73,216 ways to break every square while keeping the maximum possible number of edges.}
+{AI finds every way to dismantle 50 million squares in 20 dimensions}
+{i cant even picture the fourth dimension. this thing just went through the twentieth and came back with a complete inventory.}
+{The count covers labeled edge sets that obey the two-group rule and retain half the edges. Let the coordinates vary freely and the general problem is still open.}
+\fictionfooter{05}
+\deskpage{06}{14:00 \quad / \quad BUSINESS}{The eighth employee}
+\pressitem{09}{differences}{OVERLAPPING COMMITTEES}{THE EMPLOYEE}
+{Form three-person committees so any two share a member. Count the distinct groups you can get by taking one committee and crossing off everyone on another. With seven people, a common chair loses 22 to 26. With eight, the chair wins 29 to 28.}
+{AI pinpoints when a founder should be in every meeting}
+{my boss just forwarded this to the entire company. we hired our eighth person yesterday.}
+{A common chair means one person sits on every committee. We compared the best scores with and without that condition. The paper optimizes the number of distinct groups left after subtraction. There is no measure of how much work anybody got done.}
+\betweenitems
+\pressitem{01}{urn}{THE TWO-COLOR URN}{THE ACCELERATIONIST}
+{Start with one white ball. After each draw put the ball back and add one of the other color. Half the games tie the draw counts on turn two. The first argument for a finite average took a reported 160 seconds. Later work put the mean near 10.3203 draws.}
+{AI settles probability conjecture in 160 seconds, down to four decimal places}
+{at 9am we didnt know if the average was finite. at 9:02:40 we knew it was 10.3203. keep telling me we have years.}
+{The stopwatch stopped long before the work did. The first draft argued that the average was finite. A separate calculation later supplied the decimals. The first draft also contained an algebra error that needed correcting.}
+\fictionfooter{06}
+
+\deskpage{07}{15:00 \quad / \quad BREAKING NEWS}{A trillionfold improvement}
+\stamp{UPDATE \quad / \quad THE 09:00 TREE STORY}
+\vspace{8pt}
+{\LARGE\bfseries AI improves its own result a trillionfold\\in just six hours\par}
+\vspace{15pt}
+\stamp{X \quad / \quad THE NUMBERS ACCOUNT}
+\commentaryX{this morning it was 2 trillion. its now 2 septillion.}
+\commentaryX{please stop showing me linear charts of exponential progress.}
+\vfill\medskip\hrule\vspace{16pt}
+{\Large\bfseries We changed 41 to 81.\par}
+\vspace{10pt}
+{\large Paper 07 gives a choice of two places to attach each little fork on a tree. The choices are independent. With 41 forks you have two to the power of 41 different shapes. With 81 forks you get another 40 doublings.\par}
+\vspace{13pt}
+{\small\renewcommand{\arraystretch}{1.4}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Story & Forks & Vertices & Tree shapes covered\\
+\midrule
+Today, 09:00 & 41 & 1,431 & {\small\ttfamily 2,199,023,255,552}\\
+Today, 15:00 & 81 & 2,831 & {\small\ttfamily 2,417,851,639,229,258,349,412,352}\\
+Tomorrow, 09:00 & 121 & 4,231 & {\small\ttfamily 2,658,455,991,569,831,745,807,614,120,560,689,152}\\
+\bottomrule
+\end{tabular*}\par}
+\vspace{15pt}
+{\large The trees got bigger. The paper stayed exactly the same. If you measured six hours between those announcements, congratulations. You've just timed the press office.\par}
+\vfill\medskip
+{\rmfamily\small\bfseries\record{papers/trees/main.pdf}{DRAFT 07 \quad / \quad ABSTRACT AND THEOREM 1}\par}
+\vspace{12pt}\hrule\vspace{13pt}
+{\Large\bfseries We can announce another trillionfold improvement every morning for the rest of our lives without ever getting to page two.\par}
+\fictionfooter{07}
+\endgroup
+
+\partpage{What changed between the two announcements?}\label{sec:pressaudit}
+
+Every number in the first headline can be traced to a paper. The claim they make together cannot. The reference from 1983 belongs to the finite geometry result. The four pages and the trillions of cases belong to the tree construction. Checking each number in isolation would miss the error.
+
+\paragraph{One proof, any publishing schedule.}
+The last headline is subtler. Both counts come from the same theorem. For each positive odd \(c\), the construction in \record{papers/trees/main.pdf}{paper 07} covers \(N(c)=2^c\) different rooted trees of order \(n(c)=35c-4\). Each application uses the same proof. The two stories compare
+\[
+\frac{N(81)}{N(41)}=2^{40}=1{,}099{,}511{,}627{,}776.
+\]
+The arithmetic is exact. What could a reader infer about the rate of discovery from a series of such ratios?
+
+Choose any sequence of release dates and desired factors \(r_i>1\). Starting at any positive odd \(c_0\), set
+\[
+ c_i=c_{i-1}+2\lceil\log_4 r_i\rceil.
+\]
+Every \(c_i\) stays odd. The ratio of successive counts satisfies
+\[
+ r_i\le \frac{N(c_i)}{N(c_{i-1})}
+       =4^{\lceil\log_4 r_i\rceil}<4r_i .
+\]
+Thus one can meet any announced growth target for the \emph{number of shapes in the chosen family} by changing tree size alone. The dates never enter the calculation. This elementary example assumes the construction in paper 07 and makes no claim about the cost of listing all the trees.
+
+\paragraph{A check that would have caught it.}
+Pick the afternoon's 2,831 vertices. Ask how many shapes at that size the morning proof covered. It already covered the entire afternoon family. The second story adds zero cases beyond what the first theorem implied. This comparison credits the original mathematical contribution while ruling out a second one.
+
+\paragraph{What the exercise can establish.}
+The dramatic increase in the count is compatible with zero new results. We chose them after the trials to make those errors visible. They supply no observations of how often a laboratory, journalist or reader would make them. In Section 8, the mean initial novelty score for old consequences was identical under the two tested title styles. That finding stands even if the fictional headlines here feel persuasive.
+
+\note{The \record{docs/by-lunchtime.py}{arithmetic check} reproduces the three rows and verifies the fixed-size comparison. Section 6 states the scope of each draft. The original trial materials and judgments are unchanged.}
+
 \unit{Conclusions and a design for replication}
 \subsection{Which conclusions survive?}
 
@@ -968,7 +1148,7 @@ Our first headline would probably have mentioned the 160 seconds. An older paper
 
 Another headline could announce that fresh starts doubled the number of problems solved. It could equally announce that a long stream produced more correct answers. Neither headline mentions the expected performance of random permutations. The omission matters more to someone deciding which method to use than either relative percentage.
 
-A common feature of these examples is that the missing information may take very little space. The earlier exact formula fits on a line. The comparative row budget fits in a table. The hard part is discovering which line or table a reader needs.
+One extra column would change the tree story. How many cases did the earlier proof already cover at the new size? In each example the missing information may take very little space. The earlier exact formula fits on a line. The comparative row budget fits in a table. The hard part is discovering which line or table a reader needs.
 
 \paragraph{The standard we would use for release.}
 Give the initial question, its closest known answer and the step left over. Count each problem once for coverage. Retain unsuccessful assignments and the costs we were able to observe. Keep the counterexamples that forced a revision. Invite a critic to identify the first invalid inference, or the earlier result that makes it unnecessary.

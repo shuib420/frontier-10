@@ -4,7 +4,7 @@
 
 The [ten-paper review table](../followup/README.md) records the main question for a specialist on each draft. Prioritize [the increasing subsequences argument](../papers/subsequences/main.pdf). A referee should assess its uniform approximation, martingale estimates, embedding and relation to the published question before any claim of a solution. The [urn](../papers/urn/main.pdf) is a good independent check of the study's original timed claim.
 
-For the [study](../papers/study/main.tex), confirm the scope amendments, citations, timing and sample counts against the private records. Keep the descriptive model ratings separate from human behavior. The monograph is a dissertation-style research draft. It has no university affiliation, examination or acceptance. Its question-level study, selected mathematical developments bounded replication and prospective larger design have distinct evidentiary status.
+For the [study](../papers/study/main.tex), confirm the scope amendments, citations, timing and sample counts against the private records. Keep the descriptive model ratings separate from human behavior. The monograph is a dissertation-style research draft. It has no university affiliation, examination or acceptance. The initial study, selected manuscripts, bounded replication and proposed larger study have distinct evidentiary status. The headlines and posts in Section 9 are fiction written after the trials. Keep that disclosure with any extract. The accompanying arithmetic check concerns the claimed counts, not how an audience would respond.
 
 ## Before sending
 

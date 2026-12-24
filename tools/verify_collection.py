@@ -27,6 +27,7 @@ def main():
     py('followup/reviews/cover_test.py')
     py('followup/summarize.py')
     py('docs/chart.py')
+    py('docs/by-lunchtime.py')
     for entry in ['reviews/urn.py','reviews/shells.py','reviews/walk.py','score.py']:
         py('replication/'+entry)
     if '--supplement-only' not in sys.argv:

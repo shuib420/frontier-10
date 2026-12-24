@@ -1,5 +1,7 @@
 # The same release, six different front pages
 
+[Read the full fictional news cycle for all ten papers in Section 9](../papers/study/main.pdf#page=40). The examples below are earlier editorial exercises.
+
 **Private editorial exercise.** These mock headlines test how much an editor can change the impression while keeping the underlying observations fixed. They were written after the trials. None was shown to the readers. No institution is being quoted.
 
 ## 1. The science desk
