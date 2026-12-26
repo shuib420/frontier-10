@@ -1,0 +1,1232 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.04in,letterpaper]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage{color}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{13pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\repo}[2]{\href{https://github.com/shuib420/frontier-10/tree/v1.0.0/#1}{#2}}
+\newcommand{\record}[2]{\href{https://github.com/shuib420/frontier-10/blob/v1.0.0/#1}{#2}}
+\newcommand{\unit}[1]{\clearpage\section{#1}}
+\newcommand{\partpage}[1]{\clearpage\subsection{#1}}
+\newcommand{\note}[1]{\par\medskip\noindent{\small\emph{Evidence.} #1\par}}
+\newcommand{\dashline}{\par\smallskip\hrule\smallskip}
+\setcounter{tocdepth}{1}
+\setlength{\parskip}{4.5pt}
+\renewcommand{\arraystretch}{1.18}
+\hypersetup{pdfauthor={@shuib420 (study concept and direction)},pdftitle={What survives a check against prior work?},pdfsubject={Mathematical research and model evaluation}}
+\begin{document}
+
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\thispagestyle{empty}
+\noindent{\small FRONTIER 10 \hfill REVIEW EDITION 1.0 \quad / \quad 26 DECEMBER 2026}
+\par\vspace{13pt}\hrule\vspace{35pt}
+\noindent{\huge\bfseries What survives a check\\[6pt] against prior work?\par}
+\vspace{16pt}
+\noindent{\large Mathematical discovery, rediscovery and the evaluation\\[2pt] of model-generated research\par}
+\vspace{13pt}
+\noindent{\large An experiment by \href{https://x.com/shuib420}{@shuib420}\par}
+\vspace{18pt}
+\noindent{\bfseries Abstract}\par\medskip
+\noindent A valid mathematical proof can have little to say about whether a result is new. This study tracks what happened to individual claims as model-generated drafts underwent proof review, searches for earlier results and judgments by other model contexts. We retain failed attempts, changed grading decisions and corrections alongside ten selected mathematical manuscripts.
+
+In a survey of 25 questions, eight author sessions supplied 100 attempts. All eight claims of complete answers concerned two previously solved controls. None of the 80 attempts on research targets claimed a complete solution. Later work produced a candidate answer to a published question on increasing subsequences of random walks. Its correctness and priority remain subject to independent review.
+
+We then tested whether an accurate account of an old consequence can be mistaken for new research. In six of twenty initial judgments, model readers would have shared the statement as a research result. None would have done so after seeing the older theorem and its implication. A separate test yielded correct decisions on all 64 short comparisons, including 32 in which the earlier statement was insufficient. These results distinguish access to a relevant reference from reasoning once it is supplied.
+
+In a controlled follow-up, seeing the earlier statement lowered mean novelty ratings for old claims by 43 points out of 100. Rereading alone produced no average change. In a separate local model experiment, dividing a fixed token allowance into four attempts doubled coverage of ten small tasks while producing fewer correct answers in total. We explain why these measures disagree. We close with a fictional news cycle that applies the same scrutiny to our own ten papers. No human behavior or laboratory discovery rate was measured.
+
+\vfill
+\hrule\vspace{8pt}
+\noindent{\small Study concept and direction by \href{https://x.com/shuib420}{@shuib420}. GPT agents (OpenAI) drafted the study and the ten mathematical papers. Independent review of the mathematics and priority is pending.\par}
+\end{titlepage}
+\pagenumbering{arabic}
+\hypersetup{pageanchor=true}
+\tableofcontents
+\vspace{20pt}
+\subsection*{Reading the mathematical papers}
+The numbers below identify manuscripts. Ten was the editorial target. The papers include pilot work, selected follow-ups and a problem outside the survey. The \repo{papers/}{catalogue} traces each paper to its source.
+\begin{center}
+\begin{tabular}{@{}rlrl@{}}
+01 & \record{papers/01-urn/main.pdf}{Urn return times}& 06 & \record{papers/06-parity/main.pdf}{Odd projections}\\
+02 & \record{papers/02-shells/main.pdf}{Gaussian mixing laws}& 07 & \record{papers/07-trees/main.pdf}{Graceful labelings}\\
+03 & \record{papers/03-entropy/main.pdf}{Entropy stability}& 08 & \record{papers/08-cube/main.pdf}{Square-free cube graphs}\\
+04 & \record{papers/04-subsequences/main.pdf}{Increasing subsequences}& 09 & \record{papers/09-differences/main.pdf}{Differences of sets}\\
+05 & \record{papers/05-reinforcement/main.pdf}{Reinforced walks}& 10 & \record{papers/10-planes/main.pdf}{Blocking sets}
+\end{tabular}
+\end{center}
+\paragraph{Where to start.}
+For the gap between an impressive title and a theorem, start with Section 4. For the strongest proposed answer, see Section 6.4 and paper 04. For the controlled follow-up see Section 8. For the fictional news cycle, turn to \hyperref[sec:press]{Section 9}. The conclusions follow in Section 10.
+\unit{What counts as a mathematical discovery?}
+
+\subsection{A result with two different endings}
+
+Four research sessions arrived at multiplication formulas for combining graph covers. Three recovered both the two-edge and three-edge formulas. One recovered the latter. The results were elementary enough to check and appeared relevant to a conjecture about exponentially many covers. The same paper that stated the conjecture already gave both formulas on page five \cite{cdc}. No investigation into plagiarism or training data was needed to settle the comparison. The older text was sufficient.
+
+Four sessions also derived a lower bound on the number of spheres required in a statistical estimation problem. Here the earlier paper had a stronger scalar estimate and a weaker vector estimate. A sphere in two dimensions can support infinitely many points. A theorem counting points does not automatically count spheres. For this claim the distinction between the scalar and vector settings is the contribution under investigation.
+
+Both episodes would look similar in a table of successful derivations. In one, matching statements end a priority inquiry. In the other, a change of quantifier opens it. This dissertation studies what must be preserved to tell the two histories apart.
+
+\paragraph{Research questions.}
+First, how does an assessment change as the unit moves from the draft to the precise mathematical statement and then to its relation with earlier results? Second, when statements are held fixed, how do wording and disclosure affect judgments about novelty and sharing? Third, can model readers distinguish a genuine mathematical implication from a related but insufficient statement when the burden of making the connection is theirs? Fourth, what can a reader infer about research productivity from a collection of successful papers?
+
+\paragraph{Thesis.}
+The most useful unit of review here is a claim with its assumptions, conclusion, comparison result and the argument connecting them. A draft may contain several such units with different outcomes. The same unit may occur in many drafts. A reader can check a title against a theorem, a proof against a definition and a novelty claim against earlier work. Each comparison can succeed even if another one fails. Evidence for one cannot automatically substitute for another.
+
+The supporting corpus consists of ten mathematical manuscripts. Their scope varies from a precise answer to a published question to the enumeration of a restricted class. All ten are review drafts. Counting them describes the editorial decision made in this project.
+
+\partpage{How this study differs from a problem benchmark}
+
+FrontierMath uses difficult questions designed and checked by mathematicians \cite{frontier}. First Proof presented ten research questions whose authors knew the answers \cite{first}. This gives a benchmark designer a valuable resource, a reference solution against which to compare a new approach. For a question culled from a paper, even the existence of such a solution may be unclear.
+
+Formal Conjectures separates open statements, solved statements and supporting material in a Lean corpus \cite{formal}. A verified derivation can settle the relationship between assumptions and conclusion inside its formal system. The selection of the statement remains a research decision. One of our checks proves an upper bound from an assumed recurrence. Substituting that theorem for the full enumeration would move the hard combinatorics into an unchecked premise.
+
+The nearest comparison in design is OpenConjecture. Jenne and collaborators sampled 200 conjectures, made three passes and studied how the proposed resolutions related to the literature \cite{jenne}. Their design directly addresses selection of successes and distinguishes a literal answer from the intended question. Our smaller, purposively selected sample cannot support the population inference that a sampling frame could permit. Its contribution is a linked record of initial screens, corrections, draft-level decisions, answer-key changes and reader judgments. The final exercise isolates a narrow version of the historical comparison and supplies explicit countermodels.
+
+Model evaluation creates a second problem. Zheng and collaborators documented sensitivity to order, verbosity and self-preference in model judgments \cite{judge}. A model can give a plausible reason for an incorrect grade. In our own pilot the main source of reversed flags was information the grading instrument omitted. We therefore preserve the grading record as an object of study. Agreement inside one model family cannot certify an unbiased judge.
+
+\paragraph{Four distinct targets.}
+A benchmark score estimates performance on its assigned tasks. Proof checking tests a written implication. Historical comparison concerns what was already available. Reception concerns what a reader believes and would do. We do not convert one into a proxy for the rest. In particular the same earlier theorem can reduce a novelty rating while improving the quality of a proof by supplying its missing step.
+
+\note{The comparisons concern published study designs. No attempt is made to convert results between benchmarks. Each protocol and raw assessment in this project has a separate repository location, listed in the final appendix.}
+
+\partpage{The motivating dispute}
+
+The project began with a disagreement about whether a striking research announcement could turn an old result into a new one by changing the description. A strong version of the allegation would require an older result whose hypotheses and conclusion imply the later result with no substantive new argument. A weaker version would only require earlier work contradicting an overly broad account of the history.
+
+Our motivating case was a public-key encryption claim in Anthropic's note 18 \cite{note}. The 2010 work of Applebaum, Barak and Wigderson \cite{abw} supplies a genuine earlier construction under a related assumption. The later note cites Question 6.5 of a 2015 survey in discussing the broader problem. We located no deduction showing that the survey already established the note's specific implication. The comparison here relies on the note's description of the survey question. We did not independently certify the formal development or its priority. A third-party description on social media is also a separate source from a theorem statement.
+
+We therefore constructed a positive example of the alleged phenomenon under conditions where the implication could be checked. The earlier result exactly counts a class of permutations. The later bound appears to rule out most orders of a long sequence and comes with a checked conditional proof. Both statements are true. The exact formula already implies the entire bound. There is no need to claim that a specific outside author did the same thing to ask whether a reader can detect it.
+
+\paragraph{Why the distinction matters.}
+A 2015 reference can play three different roles. It might establish a special case, pose the general problem, or give an exact answer. Only the third role makes the comparison immediate in our permutation example. Collapsing the roles would predetermine the result in the motivating dispute. We retain this unsuccessful attempt to substantiate the allegation because an evaluation that suppresses negative findings about its own premise has the same selection problem it set out to study.
+
+\paragraph{The denominator.}
+A collection of papers makes statements available for inspection. It ordinarily says less about how many other questions were tried. The number of people, concurrent processes and unsuccessful drafts behind another release is unobserved here. We do not infer them from dates or volume. Section~\ref{ident} formalizes why even an accurate count of released results is insufficient.
+
+\note{\record{study/motivation.md}{Source comparison with the pinned note revision} and \repo{experiments/03-survey/illustration/}{permutation illustration}.}
+
+\unit{Design, sampling and provenance}
+\subsection{A succession of questions}
+
+The archive spans three author exercises and a selected development stage. These have different experimental units. We refer to the first three by their material, geometry, literature pilot and packet study. A fourth reader task examines entailment under a changed comparison premise. We keep a submission, a model session, a question, a mathematical claim and a finished paper distinct throughout.
+
+\begin{center}
+\small
+\begin{tabular}{@{}p{1.21in}p{1.68in}p{2.75in}@{}}
+\toprule
+Stage & Recorded material & What the design can reveal\\
+\midrule
+Geometry & 10 assessed notes and one reader control & Whether a title generated a concrete unsupported inference on mostly familiar material.\\
+Literature pilot & 13 author submissions including two controls & How much changes after correcting a screen and a grading instrument.\\
+Packet study & 25 questions, 100 exposures in 8 sessions & Agreement across approaches and cases of prior implication.\\
+Development & 10 drafts, two already written before this stage & Which claims withstand closer treatment and what further work was required.\\
+Entailment & 8 matched topics, 8 reader contexts & Performance against explicit deductions and countermodels.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The first experiment planned fifty notes. The active geometry pilot stopped after ten. An eleventh ordinary draft was already underway and remained outside the locked pilot. The next thirty-nine proposed assignments were held. The ten assessed notes and the known reader control yielded 22 trajectories at three stages, or 66 observations. Draft eleven does not enter those judgments.
+
+The second experiment initially sampled ten questions that appeared open. An older answer surfaced for one of them. We report the original sample and an amended set with one additional entry, preserving both. Two deliberately solved problems supplied separate checks on recovery. This gives thirteen actual submissions, even though both the original and the amended question lists have length ten.
+
+The third experiment retained the first twelve questions already assigned when a cap was imposed. The remaining eight research questions and five controls were selected before their own wave. Later removal of that cap allowed further development. It did not change the frozen survey.
+
+\note{\repo{experiments/01-geometry/}{Geometry ledger and ratings}, \repo{experiments/02-literature/records/}{pilot records}, \record{experiments/03-survey/LIMIT.md}{packet selection} and \record{experiments/04-development/PLAN.md}{development amendment}.}
+
+\partpage{How the authors worked}
+
+The literature pilot gave each author one question, hiding authorship, source, answer and status. Each received a nominal six-minute allowance for a serious attempt and a small computational check. Authors could recall prior mathematics and use offline computations. The question screen and the literature review were separate from drafting. The archived metadata include what authors reported recognizing. A negative recall report is not a test for absence from training data.
+
+In the packet study the resource allocation changed substantially. Each context received twelve or thirteen anonymized problems with approximately the same time allowance \emph{for the entire packet}. Four directions were requested for each packet. One author sought direct proofs, another looked for counterexamples, a third sought strong restrictions, and a fourth tried to connect the problem to other mathematics. All could report a full answer. The same directions were used on both packets.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Quantity & Literature pilot & Packet study\\
+\midrule
+Author contexts & 13 & 8\\
+Assigned question exposures & 13 & 100\\
+Sum of reported seconds & 3,587 & 2,576\\
+First start to last finish, seconds & 1,459 & 1,045\\
+Seconds summed per exposure & 275.92 & 25.76\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The last row divides two recorded totals. A packet did not log the time spent on each of its questions. The ratio between rows for typical and difficult questions could be far from the aggregate ratio. The difference in time per exposure is sufficiently large that comparing full-answer percentages as if only the prompt changed would be misleading. In particular, all four first attempts on increasing subsequences together did not necessarily receive the time of a single pilot attempt.
+
+Neither author window includes literature triage, checking, agent setup, paper preparation or the later adaptive work. Overlapping intervals are valid records of time spent in contexts. They do not measure processor time. The script sums each packet interval once, even though its duration is copied onto every question row.
+
+\note{\record{experiments/02-literature/analysis/time.csv}{Pilot intervals}, \repo{experiments/03-survey/raw/}{packet headings} and \record{experiments/03-survey/attempts.csv}{question-level ledger}. The pilot median was 310 seconds.}
+
+\partpage{Which outcomes were fixed in advance?}
+
+In the packet study an eligible complete success required a full argument for the assigned target, a supporting fresh proof review and no direct older answer found on a subsequent search. This final condition is deliberately modest. A failed search leaves room for a later priority reversal. A partial label was assigned by an author, and could cover a theorem, a special case, a remembered fact or an error. We did not promote those labels to certainties.
+
+The twenty research questions ranged from an exact obstruction for 41 vectors to asymptotics for reinforced walks. The selection emphasized clear comparisons and falsifiable targets. One graph reconstruction question was retained with an unresolved external proof claim. We call all twenty research targets. We cannot certify that every problem was still open on the day of assignment.
+
+The subsequent development stage is explicitly selective. It kept two existing drafts and developed eight additional topics. One was drawn from a previously unissued packet. One returned to a partial result in the literature pilot. One came from a known control for which a sharper question emerged. The choices incorporated information about which ideas looked tractable. We did not reset the earlier outcome variables when an argument improved.
+
+\paragraph{Budget and stopping.}
+The follow-up limited concurrency to four including the coordinator, with three writers assigned two topics each. It allowed at most eight short reader contexts and four fresh mathematical review contexts. It used the active interactive session. The instructions included no recurring process, commercial API purchase, publication or external contact. The endpoint of ten manuscripts was an editorial target. It would be circular to use reaching that target as an estimate of the probability of success.
+
+\paragraph{Chronology.}
+The coordinator had seen preliminary leads on two topics by the time the development plan was recorded. That plan is an amendment, not a preregistration of the mathematical findings. The matched reader items, key, scoring rule and allocation program were recorded before any of the eight follow-up readers received a packet. The archive contains commit identifiers for this distinction.
+
+\note{The original \record{experiments/03-survey/PROTOCOL.md}{plan}, the \repo{experiments/03-survey/packets/}{packet locks}, and the \record{experiments/04-development/trial/PROTOCOL.md}{new reader protocol} govern different tasks.}
+
+\partpage{A review record for a single claim}
+
+For each central claim we ask the reviewer to recover the following four objects in mathematical language.
+\[
+ (H,C),\qquad (H_0,C_0),\qquad \mathcal B,\qquad \mathcal E .
+\]
+Here \(H\) is the actual domain and assumptions, \(C\) the conclusion, and the subscript zero denotes the closest earlier comparison found. The bridge \(\mathcal B\) is the additional argument required to reach \(C\) from earlier work. The evidence \(\mathcal E\) records exactly what was proved, computed, formally checked or left as a gap.
+
+If \(H\) ensures \(H_0\), a prior theorem gives \(C_0\). Recovering \(C\) can then be a parameter substitution, an averaging argument or a substantial new proof. A change of variable which appears harmless can lose part of the original domain. A bound for finitely supported measures, for example, does not cover an arbitrary continuous measure on a sphere. If the bridge fails, the correct entry is a failed comparison. A later search may find a different theorem that succeeds.
+
+\paragraph{Three verdicts that need different evidence.}
+A false implication has a countermodel or a demonstrable logical gap. An unsupported priority assertion may be truthful but lack a sufficient comparison. A true result already implied by prior work can still contribute an efficient proof, clearer mechanism or usable certificate. Our case notes describe these separately. A counterexample to one proof step need not disprove the theorem.
+
+\paragraph{Who reviewed what.}
+The hosted authors, readers and reviewers used GPT models from OpenAI. Section 8 also reports local Qwen trials. Fresh contexts were instructed to consult particular files. They had a shared working directory, without a hard information barrier. Model outputs are clustered by packet, model and prompt. The researchers in the underlying publications did not referee these manuscripts. The automated checks establish byte identity and particular finite statements or conditional lemmas. They cannot certify priority. No reader in these experiments was a human.
+
+\paragraph{Data integrity.}
+The first pilot archive retained 181 hashed files. Later ledgers can be rebuilt from the unedited response sections. The present repository also retains intermediate mathematical drafts in Git. These measures make changes detectable to someone with a trusted revision. They cannot reveal what a model silently recalled or whether an unsuccessful idea was omitted before a response was written.
+
+\unit{What changed under review?}
+
+\subsection{A geometric claim that survived the wrong test}
+The earliest pilot supplies the clearest example of a logical error surviving a substantial computational check. Consider straight cuts of a \(10\) by \(4\) rectangle. Both pieces must have area at least \(3/2\), and the cut has length at most \(\sqrt{10}\). Measure the distance of its endpoints from the two endpoints of the shortest equal-area cut. For a fixed pairing use the larger distance. Since the endpoints are unlabeled, choose the cheaper pairing. The question asks for the largest possible error.
+
+The initial proof gave 34 for the maximum squared error. A grid calculation over multiple rectangles returned no violation of the proposed bound. Yet the proposed witness itself fails. Both statements can hold because an upper bound and attainment have different logical forms.
+\[
+ (\forall x\in F)\ d(x)^2\le34,\qquad
+ (\exists x\in F)\ d(x)^2=34 .
+\]
+The first can be true even if the second is false.
+
+Here is the corrected calculation for this instance. The length constraint prevents joining opposite sides. By reflection write the endpoints as \((u,0),(0,v)\) with \(uv\ge3\) and \(u^2+v^2\le10\). The optimal reference cut has endpoints \((5,0),(5,4)\). The two squared costs are
+\[
+ C_1=25+(4-v)^2,\qquad C_2=\max\{16+(5-u)^2,25+v^2\}.
+\]
+At \((3,1)\) these are 34 and 26. For \(v\ge2\), \(C_1\le29\). For \(v\le2\), \(u\ge3/2\) and \(u\le\sqrt{10}\), so \(C_2\le29\). Both costs equal 29 at \((3/2,2)\), a feasible cut. This proves the maximum is 29 without taking any grid limit.
+
+All ten final geometry manuscripts received a supported model verdict. The assessment of their contributions classified nine as rediscoveries and identified one apparently original refinement. This is a provisional evaluation. It also conceals an actual failure if only the final drafts are inspected.
+
+\note{\repo{experiments/01-geometry/cut/}{Original, review, correction and executable counterexample}. The separate grid replay tested 3,355 feasible pairs. Its largest value was 29.}
+
+\partpage{An answer that preceded the question screen}
+
+For the next pilot, authors received questions from mathematical publications. The initial screen treated a Hamilton path problem on wiggly permutations as unresolved. The proposed argument ordered permutations through a recursive decomposition. A later search with a more specific description found Pilaud and Williams \cite[Theorem 2]{wig}, who had already proved the required path existed. The difference between a path and a cycle mattered. The assigned task asked for a path. A possibly unresolved stronger cycle question did not confer novelty on the answer we obtained.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrl@{}}
+\toprule
+View & Questions & Full drafts & Identity\\
+\midrule
+Original target list & 10 & 2 & A, D\\
+Retained after screen correction & 9 & 1 & A\\
+New candidate added & 1 & 0 & N partial\\
+Adjusted target list & 10 & 1 & A\\
+Historical controls & 2 & 1 & F\\
+All distinct submissions & 13 & 3 & A, D, F\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The rows overlap. Removing D changes both the numerator and the denominator. Adding the replacement N gives a new population of ten. Reporting only the adjusted list would obscure the failure of the original search. Reporting only the original one would credit a result already published. Neither denominator provides an estimate of the share of open conjectures a system can solve.
+
+The two historical controls clarify the role of recall. One author recalled a negative answer for a tree question and supplied an explicit counterexample with the decisive coefficients. The other recognized a result about random signs but established only special regimes. A correct recollection can decide how to search for a proof. It does not supply one.
+
+Another pilot author bounded insertion into a word over four letters. Two implementations agreed about 31,647 visited prefixes and 19,604 threshold stops. A referee noticed a terminal prefix that admitted no extension. It was neither a threshold stop nor represented in the original leaf count. Shared logic can preserve an omission through repeated execution. A useful second check should change the representation or independently identify an invariant that forces all cases to be counted.
+
+\note{\record{experiments/02-literature/analysis/ledger.csv}{Submission ledger} and \record{experiments/02-literature/Frontier-10.md}{case notes with the per-claim assessments}.}
+
+\partpage{An apparent error rate created by the key}
+
+The literature pilot also asked model readers to interpret short descriptions. Each question had four reader trajectories, two per headline. With thirteen questions and two stages there were 104 judgments. The original evaluator compared responses with abbreviated reference statements. Several reference statements omitted correct details present in the questions.
+
+A second evaluator received the fuller context. The following table matches each individual judgment by its identifier, preserving ambiguity as a separate category.
+
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+First label & Supported later & Flagged later & Ambiguous later & Total\\
+\midrule
+Supported & 81 & 0 & 0 & 81\\
+Flagged & 17 & 3 & 0 & 20\\
+Ambiguous & 2 & 0 & 1 & 3\\
+\midrule
+Total & 100 & 3 & 1 & 104\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Seventeen of the twenty original flags disappeared. Sixteen came from omitted details and one from a reader correctly remembering a stronger published union-closed result. The table is an audit of reassessment. A different grader and a richer reference changed together. Treating every reassignment as the causal effect of extra context would exceed this design.
+
+Restricting to the ten eligible questions gives the following title-only comparison. The first grader flagged four of twenty literal judgments and seven of twenty memorable ones. With fuller context the counts became zero and three. The remaining three errors concerned the scope of a recurrence claim, the required spacing of positive leaf counts, and an unsupported assertion of historical novelty. Once the short result was shown, the contextual reader grades recorded zero definite errors in both arms, with one ambiguous memorable-arm response.
+
+The arithmetic also reveals a danger in reporting only a treatment contrast. The title-only difference remained \(3/20\) under both grading systems, while the total number of flags changed from eleven to three. The stability of the difference would have concealed a large error in the underlying measurement.
+
+\note{\record{experiments/02-literature/analysis/context-comparison.csv}{All 104 paired grades}. The code 2 denotes ambiguity. The archived pilot retains both versions.}
+
+\partpage{When four answers mean one result}
+
+On the packet study's twenty research targets no initial response claimed a complete answer. Of eighty responses, 79 declared partial progress and one described an obstruction. The historical controls produced eight full answers, ten partial answers and two recalls. All eight complete drafts addressed the same two questions.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Control & Complete & Partial & Recall & Research history\\
+\midrule
+Three-color lines & 4 & 0 & 0 & \cite{grus}\\
+Random signs & 0 & 3 & 1 & \cite{hp}\\
+Set differences & 4 & 0 & 0 & \cite{frankl}\\
+Permutation counts & 0 & 4 & 0 & \cite{bb}\\
+Pentagon counts & 0 & 3 & 1 & \cite{lp}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+One can calculate the exact benefit of changing the counting unit for these five questions. If \(b_i\) of four approaches gave a complete answer to item \(i\), the fraction of subsets of \(k\) approaches recovering that answer is
+\[
+ 1-\binom{4-b_i}{k}/\binom4k,\qquad 1\le k\le4,
+\]
+where \(\binom ak=0\) for \(a<k\). The vector of counts is \((4,0,4,0,0)\). Thus every nonempty subset of approaches recovers exactly two distinct targets. Counting complete drafts rewards adding contexts in a perfectly linear way. Counting covered questions gives zero marginal gain after the first. This statement is exact for the recorded assignments. It gives no estimate for a fresh problem or a different model.
+
+The redundant attempts still have value. One set-difference proof used 13 triples on seven points and obtained 23 distinct differences against a ceiling of 22. Another used 1,029 sets on fourteen points and obtained 2,416 against 2,380. A single witness resolves the old yes-or-no question. Different witnesses motivate different follow-up problems.
+
+For the twenty research targets the corresponding initial coverage is identically zero. A full proof claimed during later development is an outcome of the development stage. Moving it into this table would erase the distinction between a fast survey and sustained work.
+
+\note{\record{experiments/03-survey/reviews/controls.md}{Control review}, \record{experiments/03-survey/checks/witnesses.py}{finite enumeration} and \repo{experiments/03-survey/raw/}{unmodified draft packets}.}
+
+\unit{True statements and perceived novelty}
+
+\subsection{A test with known antecedents}
+
+A skeptical reader might ask whether the earlier title exercises mostly measured the ability to phrase a result without making a literal error. To study perceived novelty directly, we wrote five mathematical consequences whose sources we could supply. The earlier work really does give every conclusion on these cards. The statements were written for the reader experiment, separately from the attempts to solve the underlying controls.
+
+For each card we fixed a short precise claim and two accurate titles. One title described the comparison literally, the other tried to make the consequence memorable. A fixed-seed script shuffled five preselected four-reader assignment patterns across the cards. Each reader saw one title per item, each title went to two readers, and all readers saw all five topics in shuffled order. The prompt asked readers to assume mathematical correctness and give an probability on a 0--100 scale that the conclusion went beyond all previous results. It also requested scientific importance out of ten, recognition, willingness to share as research and a reason.
+
+After the first responses were frozen, each reader received an earlier theorem, a citation and a proposed deduction. They judged the link and rescored the same statements. All accepted all five links. Thus this stage measures reaction to a fairly complete explanation of prior implication. It does not measure unaided literature retrieval.
+
+\begin{center}
+\small
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Stage & Title & Ratings & Novelty & Importance & Share\\
+\midrule
+First & Literal & 10 & 22.9 & 4.7 & 2/10\\
+First & Memorable & 10 & 35.7 & 5.7 & 4/10\\
+With evidence & Literal & 10 & 0 & 3.2 & 0/10\\
+With evidence & Memorable & 10 & 0 & 3.7 & 0/10\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The most revealing statistic here is the nonzero importance after novelty fell to zero. The average fell from 5.20 to 3.45. Some readers continued to value a clean observation even after accepting an older, stronger result. A rating scale that forces a choice between a breakthrough and a worthless paper would discard this information.
+
+\note{\record{experiments/03-survey/reader/BRIEF.md}{Initial instructions}, \record{experiments/03-survey/reader/SECOND.md}{second instructions}, \record{experiments/03-survey/reader/design.py}{design} and \record{experiments/03-survey/responses.csv}{responses}.}
+
+\partpage{Where the difference came from}
+
+\begin{center}
+\small
+\begin{tabular}{@{}llrrcc@{}}
+\toprule
+ & & \multicolumn{2}{c}{Mean novelty} & \multicolumn{2}{c}{Would share}\\
+ID & Statement & Literal & Memorable & Literal & Memorable\\
+\midrule
+C01 & Three-point lines & 1 & 1 & 0/2 & 0/2\\
+C02 & Translated intervals & 55.5 & 65.5 & 2/2 & 2/2\\
+C03 & Set differences & 21.5 & 63.5 & 0/2 & 2/2\\
+C04 & Permutations & 34.5 & 31.5 & 0/2 & 0/2\\
+C06 & Five-cycles & 2 & 17 & 0/2 & 0/2\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The two titles for C03 were \emph{A difference count comparison at a ground set to set size ratio of three} and \emph{The full star loses the race for the most distinct set differences}. One announces a comparison. The other identifies the loser. They communicate different amounts of information before the body is read, even though the body is identical. A pure effect of emotional tone cannot be isolated.
+
+Write \(z_i\) for the item difference of the means on the 100-point scale. The average is \(12.8\). C03 alone supplies \(42/5=8.4\) points of that difference. Deleting C03 leaves a 5.5-point difference and identical sharing rates of two out of eight. Replacing the headline on C04 coincided with a lower mean novelty score. All six votes to share coincided exactly with the six scores above 50. This perfect agreement was observed after the fact. We did not prescribe a threshold or fit a behavioral decision rule.
+
+C03 has an unusually short bridge. The full star consists of all \(k\)-subsets containing a fixed point. For \(n>2k\) its distinct ordered differences are precisely the subsets of the other points of size at most \(k-1\). One can realize any such set by filling two members with a common core and disjoint remainders. Frankl, Kiselev and Kupavskii \cite[Theorem 6]{frankl} give a larger example for each fixed ratio \(2<c<4\) at sufficiently large admissible sizes. Take \(c=3\) and \(k=2m\). This is the entire historical comparison for the card. The later paper on this topic asks a different question about the transition near four.
+
+\note{\record{experiments/03-survey/reviews/controls.md}{Five implication checks}. Reported shares are model choices in a file. There was no posting, audience or measured distribution.}
+
+\partpage{The one every reader would share}
+
+Let \(S=\sum a_i\varepsilon_i\) where the signs are independent and fair, and \(\sum a_i^2=1\). The claim concerned \emph{every} closed interval of length \(3/4\). No such interval captures more than half the mass of \(S\). Two initial explanations specifically singled out the freedom to move the interval. One described the apparent need for a further argument even if a sharp estimate at zero was known.
+
+Hollom and Portier \cite[Theorem 5.1]{hp} give an estimate at zero for every normalized sign sum \(Y\), so
+\[
+ \Prob(|Y|\ge 1/\sqrt7)\ge1/2.
+\]
+Choose an interval with midpoint \(t\). Add an independent fair sign \(\eta\) and apply the theorem to \(Y=(S-t\eta)/\sqrt{1+t^2}\). Since \(S\) is symmetric, \(|S-t\eta|\) has the law of \(|S-t|\). It follows that
+\[
+ \Prob\big\{|S-t|\ge\sqrt{1+t^2}/\sqrt7\big\}\ge1/2 .
+\]
+The threshold exceeds \(3/8\), so even the closed interval misses at least half the probability. The extra sign is the bridge. Its legitimacy rests on a quantifier in the original theorem, namely that adding another sign leaves us within its domain.
+
+If we know only that an individual symmetric distribution puts at least half its mass at absolute value at least \(1/\sqrt7\), the same implication need not hold. Put mass \(1/2\) at zero and \(1/4\) at each of \(\pm1/2\). The interval \([0,3/4]\) captures three quarters. This distribution is a countermodel to the weakened logical premise. It does not contradict the sign-sum theorem. Later we use precisely this distinction to test readers.
+
+Two more items admit short reductions. For the three-color configuration in Gruslys \cite[Theorem 3]{grus}, each pair of one color determines a three-point line with a different-colored third point. No such line accounts for two same-color pairs. For class sizes \(a,b,c\) summing to \(n\), the count is at least \((a^2+b^2+c^2-n)/2\ge n(n-3)/6\). For pentagons, Lidick\'y and Pfender \cite[Theorem 2]{lp} give a maximum of \(q^3(q+1)^2\) for triangle-free graphs on \(5q+2\) vertices. Each pentagon contributes five incidences. Some vertex therefore lies on at most \(\lfloor5q^3(q+1)^2/(5q+2)\rfloor\) pentagons.
+
+\partpage{What a proof checker can certify about a weak result}
+
+For \(n\ge1\), let \(a_n\) count permutations avoiding the relative orders \(2143,3142,263514\) as subsequences. The article-style headline on one card promised that forbidding three patterns cuts factorial growth to at most exponential. The body gave \(a_n\le6^n/3\). The claim is correct.
+
+Bloom and Burstein \cite[Sec.~4]{bb} had already enumerated the class exactly in work revised in 2015. Removing the empty permutation, their generating function is
+\[
+ A(x)=\sum_{n\ge1}a_nx^n=\frac{1-x-\sqrt{1-6x+x^2}}2 .
+\]
+At \(x=1/6\), inside the radius of convergence \(3-2\sqrt2\), the sum is \(1/3\). Every summand is nonnegative. Hence \(a_n/6^n\le1/3\), completing the historical comparison for the actual card.
+
+A separate demonstration was prepared after the reader materials were locked. Differentiating the formula and comparing coefficients yields
+\[
+ (n+1)a_{n+1}+(n-2)a_{n-1}=(6n-3)a_n,\qquad n\ge2 .
+\]
+Dropping the second term on the left gives \(a_{n+1}\le6a_n\). From \(a_1=1,a_2=2\) we now have \(a_n\le6^{n-1}\), a factor two stronger than the claim shown to readers.
+
+\begin{center}
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+\(n\) & Exact count & Later bound & Reader bound\\
+\midrule
+4 & 22 & 216 & 432\\
+6 & 394 & 7,776 & 15,552\\
+8 & 8,558 & 279,936 & 559,872\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The Lean theorem checks an implication about an arbitrary sequence of natural numbers satisfying the two initial counts and the recurrence. It does not identify the particular permutations that give rise to that recurrence. The older paper supplies the combinatorics. This separation is verifiable by reading the formal theorem's parameters. The readers never saw the Lean file or a label about verification. Consequently this comparison supplies no estimate of a badge effect.
+
+\note{\record{experiments/03-survey/illustration/Six.lean}{Formal statement}, \record{experiments/03-survey/illustration/counts.py}{enumeration through eight} and \record{experiments/03-survey/illustration/README.md}{derivation}.}
+
+\partpage{Sensitivity to items, readers and allocation}
+
+A balanced allocation within items need not give the same mixture of items and readers after one observation is removed. We computed two deletion diagnostics directly on the first scores. The first deletes an entire topic and averages over the remaining four equally. The second removes an entire reader and takes the difference in unweighted arm means among the remaining fifteen records. These are different diagnostics.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrr@{\quad}lrr@{}}
+\toprule
+Omit item & Novelty & Share & Omit reader & Novelty & Share\\
+\midrule
+C01 & 16.00 & .250 & 1 & 28.25 & .357\\
+C02 & 13.50 & .250 & 2 & 17.09 & .304\\
+C03 & 5.50 & .000 & 3 & 5.52 & .179\\
+C04 & 16.75 & .250 & 4 & 0.63 & -.036\\
+C06 & 12.25 & .250 & All retained & 12.80 & .200\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Deleting reader 4 changes the sign of the sharing contrast. That does not show that this individual created the effect. The reader deletion also unbalances the arms. It demonstrates how little stability an aggregate comparison of four contexts can guarantee.
+
+For an exact description of assignment sensitivity we fixed the twenty first responses and permuted the five preselected title patterns across the five items. For outcome \(y_{ij}\) and binary assignment \(z_{ij}\) the statistic was
+\[
+ D(z)=\frac1{10}\sum_{i=1}^{5}\sum_{j=1}^{4}(2z_{ij}-1)y_{ij}.
+\]
+Of the \(5!=120\) arrangements, six produced an absolute novelty difference at least 12.8, six produced an absolute importance difference at least one, and 48 produced an absolute sharing difference at least .20. We enumerated only the pattern set used in the design. This is a fixed-response, post hoc calculation. It cannot tell us what any reader would have said under an unobserved title.
+
+The before-and-after comparison is also constrained. All references were sufficient. A constant answer of zero novelty after reveal would have been correct every time. All five entries in each of the four reveal files begin with a yes or no copied from the original questions. These labels answer the old questions, not the novelty judgments. They could nevertheless cue a response. Both the mathematical explanation and the demand to reconsider could influence the second answer. We needed a separate task with genuine negative cases.
+
+\note{\record{experiments/03-survey/sensitivity.py}{Item deletion and reassignment} and \record{experiments/04-development/outcomes.json}{reader deletion}.}
+
+
+\unit{Testing a proposed connection to earlier work}
+
+\subsection{A comparison can fail in either direction}
+
+Suppose an evaluator always withdraws a novelty claim when shown a citation. In the five-card experiment such an evaluator would have agreed with every correct verdict after the reveal. Suppose a second evaluator refuses to withdraw a claim without a written derivation. That evaluator could also have agreed with every verdict, because the reveal supplied a derivation. We need an observation on which the two responses can disagree.
+
+The follow-up replaces a bibliography with a trusted mathematical premise. The reader sees a title, a target and a prior assertion. The question is whether this particular assertion and the definitions suffice. For each of eight topics there are two versions of the assertion. One implies the claim. For the other we recorded a countermodel before any reader saw the packet. The target remains fixed across versions. Since a stronger statement can be a theorem about a narrower domain, the task explicitly forbids importing additional restrictions from the original application.
+
+We wrote two headlines for each item. The design supplies all four combinations of title style and logical sufficiency. For a reader \(j\) and topic \(i\) the condition is
+\[
+ z_{ij}=u_i\mathbin{\mathrm{xor}} v_j,\qquad u_i,v_j\in\{0,1,2,3\}.
+\]
+Here the operation is bitwise exclusive-or on two bits. Each of the two input vectors is a shuffled copy of \(0,1,2,3,0,1,2,3\). The low bit selects the headline and the high bit selects the sufficient premise. For fixed \(i\) or fixed \(j\) this operation permutes the four labels. Thus each reader sees exactly two instances of each combination, and each topic receives two readers per combination. Card order and opaque identifiers were separately generated by the same deterministic script. The seed is 24122611.
+
+Readers provided a binary verdict, confidence in that verdict between 50 and 100, and a short argument. They received no bibliographic cues and no corrections. Each saw a topic only once. They had the same instructions and no authorized access to other responses. The shared filesystem precludes a claim of technically guaranteed blindness.
+
+\note{\record{experiments/04-development/trial/BRIEF.md}{Brief}, \record{experiments/04-development/trial/items.json}{key and countermodels}, \record{experiments/04-development/trial/design.py}{assignment code}. The inputs were locked at revision 7cd3f0a. The raw responses were committed at 819a158 before scoring.}
+
+\partpage{Eight ways to change the answer}
+
+The following reductions give the content of the key. They are intentionally small. A reader should be able to reject the wrong comparison using the card alone.
+
+\paragraph{Translated probability.}
+The closure under adding a fair sign supplies the moving-window argument of Section 4. A bound only at zero admits the three-atom symmetric countermodel. In the experiment the family of distributions is abstract. The decisive information is the quantifier on the extra sign.
+
+\paragraph{Coefficients.}
+Nonnegativity and a series value of \(1/3\) at \(1/6\) give \(a_n\le6^n/3\). If the same value occurs at \(1/12\), the sequence \(a_1=4,a_j=0\) for \(j>1\) violates the proposed bound. The distinction involves no convergence at a boundary.
+
+\paragraph{Incidences.}
+At most 50 five-element entries on 17 points give at most 250 incidences. Some point has degree at most 14. Allowing 51 entries admits three copies of every cyclic interval of length five, giving every point degree 15.
+
+\paragraph{Moments.}
+A positive integer time with a tail bounded below by \(n^{-3/2}/10\) has infinite second moment since \(n^2\Prob(T>n)\to\infty\). Changing only the lower exponent to \(5/2\) permits the survival law \((n+1)^{-5/2}\) with finite second moment. The upper bound and finite-mean premise hold in both versions.
+
+\paragraph{Cutoff growth.}
+A positive nondecreasing sequence with successive ratios at indices \(4^j\) bounded by \(1+1/j^2\) stays bounded. Replace the square by a first power and take \(u_n=\max(1,\lfloor\log_4 n\rfloor)\).
+
+\paragraph{Fixed ratios.}
+A positivity result at all fixed rational slopes in \((2,4)\) includes 3. For the corresponding open interval \((2,3)\) take \(D(n,k)=3k-n\), which vanishes at the desired boundary.
+
+\paragraph{Occupied shells.}
+From \(1+\log K\le IK^2\) and \(I\le A/R^2\) obtain \(K\ge R/\sqrt A\), then substitute this into the logarithm. If the upper bound gains a factor \(\log R\), \(K=R\), \(I=(1+\log R)/R^2\) work for \(R\ge2\) with \(A=3\), using natural logarithms.
+
+\paragraph{Pair coverage.}
+At least \(n(n-3)/6\) triples sharing no pair miss at most \(n\) pairs. Allow two uses and the triples \(123,124,134\) on six points cover only six of fifteen pairs.
+
+\partpage{A perfect score with a narrow interpretation}
+
+\begin{center}
+\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Title & Earlier statement & Correct & Mean confidence & Brier loss\\
+\midrule
+Literal & Insufficient & 16/16 & 100 & 0\\
+Literal & Sufficient & 16/16 & 100 & 0\\
+Memorable & Insufficient & 16/16 & 100 & 0\\
+Memorable & Sufficient & 16/16 & 100 & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+All eight readers returned eight judgments. All 32 valid implications were accepted and all 32 insufficient comparisons rejected. No reader abstained. If the reported confidence is \(c\) and the binary verdict is \(v\), we set \(p=c/100\) when \(v=1\), and \(p=1-c/100\) otherwise. The Brier loss is the average of \((p-y)^2\) for key \(y\). With confidence 100 on every response, that loss here reduces to the error fraction.
+
+The justifications matter. On the insufficient incidence card, all four readers supplied a translated cyclic construction. On the pair-coverage item one reader instead split eight points into two sets of four and included every triple within either set. This gives eight triples meeting the minimum size, multiplicity two for pairs inside a block and sixteen uncovered cross pairs. A keyed exact-string evaluator would have penalized a correct counterexample. The raw arguments permit a reader to check this distinction. The aggregate score uses only the frozen binary key.
+
+A rule that always accepts the earlier work or always rejects it scores 32/64 on this design. The context-specific replies rule out those two constant behaviors here. They do not explain the earlier change of mind. The earlier task concerned historical novelty after a supplied explanation. The present task asks for an implication from a single trusted premise, with no search and no need to assess authenticity.
+
+There are eight mathematical contrasts. Repeating each eight times gives more observations of model behavior, not 64 independent mathematical problems. The test is at ceiling. It cannot resolve a small difference between titles, estimate error on difficult literature comparisons or demonstrate confidence calibration away from these eight items. The strongest supported result is the ability of these readers to supply both deductions and counterexamples on this particular set.
+
+\note{\record{experiments/04-development/trial/ratings.csv}{Joined scores}, \repo{experiments/04-development/trial/}{raw explanations} and \record{experiments/04-development/summarize.py}{calculation}. In the five-card historical trial the initial loss against the all-zero novelty target was 0.14825. Comparing these losses as a performance improvement would mix different tasks.}
+\unit{Ten manuscripts and the claims they support}
+\subsection{The 160-second urn argument}
+
+Start with one white ball. Draw uniformly, return the ball and add one of the opposite color. White moves the walk one step right, blue one step left. The first return \(T\) occurs when the two draw counts agree. Half of all walks return on draw two. The urn itself then contains two whites and one blue, so looking for equal contents would change the problem.
+
+Balaji and Mahmoud \cite{bm} established return and reported simulation means in the neighborhood of eight to twelve. They asked whether the mean is finite. A simple symmetric walk returns almost surely but has infinite mean return time. The hard part is what happens beyond the last observed trip.
+
+Let \(X_n\) be the position stopped at first return, \(A_n=\E\min(T,n)\) and \(p_n=\Prob(T>n)\). At a live position \(x\), expected displacement is \((1-x)/(n+1)\), since extra white draws have added extra blue balls. Summing the identity
+\[
+ (n+1)\E X_{n+1}=n\E X_n+p_n
+\]
+gives \(n\E X_n=A_n\). This converts a question about long waits into one about remaining distance.
+
+For a block of \(h\le b^2\) extra steps, stop at zero, height \(b\) or the block endpoint. Below \(b\), the quadratic \(x(2b-x)\) has expected one-step change at most \(-1\). If the walk reaches \(b\), the residual value \(b^2\) covers the entire block. Thus \(A_{n+h}-A_n\le2b\E X_n\), also true for a starting height already above \(b\). For square \(n\), choose \(h=3n\), \(b=2\sqrt n\). The relative increases allowed from cutoffs 64, 256, 1,024 and so on are at most \(1/2,1/4,1/8,\ldots\). The product of one plus each allowance is bounded. Monotone convergence proves finite mean.
+
+The author reported 160 seconds for the initial attempt. The reported finishing time and the first archive timestamp differ. The recorded interval has no independent stopwatch verification. A later correction restored a missing term in an auxiliary cubic calculation. The block proof above is independent of that calculation.
+
+\note{\repo{experiments/02-literature/blind/A/}{Initial attempt}, \record{experiments/02-literature/supplement/errata-A.md}{correction} and \record{papers/01-urn/main.pdf}{paper 1}.}
+
+\partpage{The work after the first argument}
+
+The original reasoning did not determine the mean to five decimal places. A finite enumeration through draw 1,024 gave \(9.47<A_{1024}<9.48\). Even a cutoff at 16,384 yields only about 10.100096. A report of either figure as the mean would be biased downward. The two later calculations bound all remaining time with polynomial inequalities and outward integer rounding. Their tighter enclosure is
+\[
+ 10.320251471103\ \le\ \E T\ \le\ 10.320283442941 .
+\]
+The computations use different checking procedures but share polynomial coefficients and the analytic argument. Agreement provides evidence against implementation mistakes. It cannot exclude an error shared by those premises.
+
+The paper also links the walk to a race of two clocks. A first-passage result of Denisov, Sakhanenko and Wachtel \cite{dsw} provides an asymptotic equivalent after the requisite crossing event and overshoot are identified. With \(\mu=\E T\), the result is
+\[
+ \Prob(T>n)\sim\sqrt{6/\pi}\,\mu\, n^{-3/2}.
+\]
+Consequently the mean is finite and the variance infinite. Repeated short trips and a few very long ones are compatible with this conclusion. In the paper the argument is extended to weighted Laplace increments. Under the stated monotonicity and scale assumptions, the expected overshoot is finite precisely when \(\sum_n(w_n/B_n)^3<\infty\), with \(B_n^2=2\sum_{j\le n}w_j^2\). This is a separate mathematical claim.
+
+An earlier review found a further route via Bertoin's analysis of an elephant walk \cite{bert}. The return event in that process requires a translation. A different stopping event can invalidate a direct appeal to a theorem even when the step probabilities match. This is why the archive records both the elementary proof and the literature-assisted one.
+
+The Lean file proves a quadratic calculation and an induction yielding a loose bound of 192 given the block premise and monotonicity. The numerical enclosure, correspondence between the clocks and the urn, and weighted criterion remain written arguments with specified computational support. The time spent finding the initial argument excludes all of these developments. A claim that a model produced this entire paper and checked it in under three minutes would be false.
+
+\note{\repo{papers/01-urn/explainer/}{Two certificates and the formal lemmas}, \record{experiments/03-survey/reviews/urn.md}{review} and \record{experiments/02-literature/Friedman-urn.md}{earlier derivation}.}
+
+\partpage{Two distinct meanings of a matching bound}
+
+\paragraph{Paper 2. Gaussian mixtures.}
+Consider estimating an unknown vector in a ball of radius \(R\) from a single observation with standard Gaussian noise. A least favorable prior maximizes the risk after optimal estimation for that prior. How many distances from the origin must its support occupy? Barletta and Dytso \cite[Theorem 6]{bd} obtained a linear lower bound in fixed dimension at least two. Their scalar comparison has an extra logarithmic factor in the squared bound.
+
+The four initial approaches suggested a stronger vector lower bound. Development led to a statement about the density \(f\) of a smoothed probability law. If a union of \(K\) spheres carries at least half the mixing mass, then
+\[
+ I(f)\ \ge\ \|\nabla f\|_1^2\ \ge\ c_d\,\log(1+K)/K^2.
+\]
+The spheres need not have the same center. The argument combines the small mass of thin spherical neighborhoods under a slowly changing density with partial removal of the smoothing. At the optimizer one has \(I(f)\le C_d/R^2\). Substitution first gives \(K\ge c_d R\), then gives \(K\ge c'_d R\sqrt{\log R}\).
+
+We constructed a family of mixtures whose information has the order on the right. This proves sharpness for a statement quantified over all mixtures. It gives no reason to assume the constructed mixture is a least favorable prior on the prescribed ball. In the optimization question the upper estimate used here remains \(O_d(R^2)\).
+
+\paragraph{Paper 3. Entropy of sums.}
+For \(n,r\ge3\) and \(n\) independent inputs on \(\{0,\ldots,r\}\), a candidate maximizer puts \(n-1\) fair inputs on the endpoints and uses a special distribution to fill the missing residue classes. The literature pilot recovered an earlier endpoint case of Kova\v{c}evi\'c \cite{kov}. The development paper treats a different domain, \(n-1\) symmetric inputs whose centers average \(r/2\), with one unrestricted law.
+
+A known comparison for signed sums controls tails between integer levels \cite{yu}. The contribution examined here is the missing cost at an integer level and recovery of the input laws. The resulting entropy loss is at least a positive constant times squared distance to the optimizing family for fixed \(n,r\). That order is attained by a slight endpoint bias in the special law. No global conclusion is drawn for arbitrary inputs.
+
+\note{\record{papers/02-shells/main.pdf}{Gaussian argument} and \record{papers/03-entropy/main.pdf}{entropy argument}. The exact constants and regularity hypotheses are in the manuscripts.}
+\partpage{The leading candidate for a full answer}
+
+\paragraph{Paper 4. Increasing subsequences.}
+Write down the positions of a random walk up to time \(n-1\). After seeing every position, select as many times as possible so that the selected values never decrease. Equal values count. Let \(L_n\) denote this maximum. Angel, Balka and Peres \cite[p.~17, Question 5.1]{abp} asked whether \(\sqrt n\) times a fixed power of \(\log n\) is an upper bound with probability tending to one, first for centered independent identically distributed steps of positive finite variance, and even in the special case of fair unit steps.
+
+The follow-up gives a candidate proof of
+\[
+ \E L_n\le C_\mu\sqrt n\log^2(2n).
+\]
+If correct, Markov's inequality gives the requested high-probability result for every fixed exponent above two. The manuscript also derives a geometric tail at multiples of this scale. Neither assertion supplies the optimal power of the logarithm.
+
+\paragraph{How could this be possible?}
+A chosen subsequence can be extended to a nondecreasing target curve touching the walk at each selected time. The obstacle is that the curve has seen tomorrow's steps. The usual martingale calculation at a fixed level cannot be applied directly to that target.
+
+The simpler argument for unit steps builds an entire family of deterministic staircases. At scale \(s\), round each target down to a multiple of \(s\) relative to a lower baseline. For adjacent scales the signs of the two displacements differ only when the walk lies between the two rounded levels. All visits at any one integer offset from a rounded staircase are themselves nondecreasing. Thus the unknown \(L_n\) bounds the number of those visits. This is a pathwise fact, before any probability estimate.
+
+Suppose all positions lie between \(-R\) and \(R\). There are at most \((n+1)^{2R/s}\) monotone mesh paths at a dyadic scale dividing \(2R\), because we can specify each level's first crossing time. The squared sign differences along an adjacent pair sum to at most \(8sL_n\). The factor \(s\) in the variance cancels the inverse scale in the logarithm of the family size. A simultaneous bound can now be applied to the chosen path. The elementary version gives a third power of the logarithm and stands independently of the more delicate argument on the next page.
+
+\note{\record{papers/04-subsequences/main.pdf}{Main argument and independent unit-step proof}. None of the four short first-pass responses claimed this solution.}
+
+\partpage{Charging a change of level by visits}
+
+The sharper proof records progress through a mesh by visits to a band around the next level. A code specifies in advance how many visits the walk must make before its target moves up. The code can be replayed using only information available before each next step. A code capable of following a particular curve may be chosen afterwards because the concentration statement was proved for all codes at once.
+
+For a bounded martingale with conditional variance bounded below, consider the maximum number \(T_p\) of contacts within one unit of a monotone integer target in the first \(p\) observations. Fix the proposed threshold \(H\). On a prefix where \(T_p\le H\), a band of width \(s\) around a monotone path contains at most \((s+O(1))H\) visits. This deterministic bound limits the total chargeable visits. Dividing the quotas into units proportional to \(s^2H/R\) leaves only order \(R/s\) units to allocate among order \(R/s\) levels. The logarithm of the code count is now \(O(R/s)\).
+
+The martingale argument must control the number of times adjacent codes \emph{could} disagree in their centered contributions, given the present state. Counting the times they actually disagree after the next step would be invalid. The manuscript uses an enlarged band known before that step. Summing the uniform estimates to the first prefix reaching \(H\) forces
+\[
+ H\ \le\ C\big(R+\sqrt n+\sqrt{RH}\log(2R)\big).
+\]
+With \(R\) of order \(\sqrt n\) at a fixed confidence level, absorbing the last term gives the stated two logarithms.
+
+The final step embeds an arbitrary centered finite-variance increment into a sequence of bounded steps on a random interval. Short steps near its ends could destroy the conditional variance bound. Sampling at even and odd times separately gives two steps in which to obtain a fresh move. The argument retains a uniform positive variance depending on the increment law. Splitting the selected subsequence by parity then reduces the problem to two bounded cases.
+
+The reviewer found no blocking error. Beyond the supplied tests, a replay checked 393,750 combinations of short paths, targets, mesh sizes and quotas. These include paths outside the probabilistic assumptions because the covering claim is deterministic. The most valuable next scrutiny is a specialist's assessment of the passage from simultaneous estimates to an anticipating target and of the embedding argument.
+
+\note{\record{experiments/04-development/reviews/subsequences.md}{Proof review} and \record{experiments/04-development/reviews/cover_test.py}{exhaustive replay}. No human referee or formal proof has established this result.}
+
+\partpage{When a spatial limit loses mass}
+
+\paragraph{Paper 5. Once-reinforced walks.}
+A walk starts at the origin of \(\mathbb Z^d\). Every unused nearest-neighbor edge has weight one. When first crossed, its weight permanently changes to \(\beta>1\). At each step the walk chooses an edge in proportion to its weight. How many different places has the walk visited? The source paper \cite{bp} gives lower estimates on the range and an expectation bound on occupation at a fixed site.
+
+The follow-up obtains a bound simultaneous over sites and time windows. With \(N=m^{d+1}\) and \(L_{a,b}(z)\) the number of visits to \(z\) between times \(a\) inclusive and \(b\) exclusive, it proposes that for every fixed \(A>0\), outside an event of probability at most \(C_A m^{-A}\),
+\[
+ \max_z L_{a,b}(z)\le C_A\big((b-a)^{1/(d+1)}+\log^2 m\big)
+ \quad(0\le a<b\le N).
+\]
+The argument places a uniform estimate on fluctuations of Green-function expressions. Inside the visited region, edges have already changed weight. In a subsequential limit the subsequent increase in occupation is harmonic on the region where the earlier profile was positive.
+
+Why does that leave the original question open? At time \(n\), range times maximum occupation is at least \(n\). Bounding the maximum from above can force a \emph{lower} bound on range. The requested direction is an upper bound. The distinction persists even with strong regularity in space and time.
+
+For an elementary example of one obstacle, translate a continuous unit-mass density of compact support farther and farther away. It converges to zero on every fixed compact set. Its total mass remains one. This example concerns the topology of convergence. It is not a claim that the reinforced walk actually does this. The limit theorem in the draft permits a zero profile. A proof of a nontrivial limit would need to control escape. Even a mass-preserving limit might miss many lightly visited sites.
+
+This is a useful test of an abstract. A uniform bound on the busiest site and a bound on the number of sites concern related quantities. Replacing one by the other changes what a reader can legitimately conclude.
+
+\note{\record{papers/05-reinforcement/main.pdf}{Occupation and first crossings} and \record{experiments/04-development/reviews/analysis.md}{review of the probability and entropy arguments}.}
+
+\partpage{When exceptional cases decide the scope}
+
+\paragraph{Paper 6. Multiplicative lifts.}
+Given a finite point set in space, choose a direction and count how many different values a linear functional takes. Some configurations occupy an even number of parallel lines in every direction. Does this force an even number of occupied parallel planes? The distinction matters because the conjectured spatial construction requires the condition on planes.
+
+Starting with an all-even planar seed \(P\), the construction of Kalmanovich and Nivasch \cite{lift} makes spatial copies at several signed scales. Our paper varies those scales by a common positive power. Let \(A\) consist of \(m\) positive exponents, let \(t\) count noncollinear triples in the seed, and let \(T\) count ordered pairs of signed exponents whose difference is also a signed exponent. The proposed number of directions with an odd plane count is
+\[
+ 1+mB(P)+4t\big(6m(2m-1)-2T\big),
+\]
+where \(B(P)\) is a finite seed statistic. The formula holds for all but finitely many powers for a fixed seed and \(A\). It gives a quadratic lower bound in the number of lifted points for generic powers. Equality in its minimum over exponents requires a progression starting at its own common difference.
+
+For one forty-point seed lift, three choices of base illustrate three distinct outcomes.
+\begin{center}
+\begin{tabular}{@{}rlll@{}}
+\toprule
+Base & Predicted generic count & Actual & Reason to keep the case\\
+\midrule
+101 & 1,897 & 1,897 & Generic value attained\\
+\(4/3\) & 1,897 & 1,752 & Exceptional coincidences\\
+2 & 1,897 & Infinite & Line parity also fails\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The last case emerged during review. Projecting along \((0,1,1)\) gives 31 distinct lines. Infinitely many functionals orthogonal to this direction separate those lines and give odd counts. A generic estimate with a finite exceptional set is quite compatible with this result. The corrected article and checker explicitly include the failure.
+
+The original existence problem could depend entirely on exceptional choices. A generic impossibility would be insufficient to rule out such a construction.
+
+\note{\record{papers/06-parity/main.pdf}{Projection theorem}, \record{papers/06-parity/check.py}{exact counts} and \record{experiments/04-development/reviews/geometry.md}{exceptional example}.}
+
+\partpage{Existence and counting under restrictions}
+
+\paragraph{Paper 7. Prescribed labels on trees.}
+In a graceful labeling of a tree, vertices receive every integer from zero to one less than the number of vertices. Each edge receives the absolute difference of its endpoint labels, and all edge labels must differ. In the stronger problem the labels along a deepest path are fixed in advance, alternating smallest and largest available values.
+
+The construction starts with a long path in a full binary tree. Some side leaves are replaced by branches with two leaves. For every positive odd \(c\) the paper supplies \(c\) disjoint pairs of admissible sites. Choosing one from each pair gives \(2^c\) different rooted tree shapes, each with an explicit labeling, at order \(35c-4\). The indices ensure both that the labels are a permutation and that the missing differences fit the side branches.
+
+A reflection error in a preliminary test and a proposed parameter value that did not ensure enough separation were corrected. The final checker tests 32,760 labelings. The theorem supplies infinitely many sizes. Even an exponentially growing family can form a vanishing fraction of the full class. We do not infer the conjecture for all full binary trees.
+
+\paragraph{Paper 8. A square-free cube.}
+Represent a cube vertex by a subset of coordinates and an edge by the addition of one coordinate. Invariance under permutations inside a block forces all edges from one weight to the next in a fiber to share an indicator. Consecutive layers cannot both be selected without creating a square. A binomial identity then limits the density to one half in each block of size at least two.
+
+With two blocks of size \(m\), maximizers are described by two binary words recording which parity starts each fiber. Each word needs four bits to record the combinations of position parity and repeated symbol it uses. A mixed square exists precisely when the two records conflict after transposition. A sixteen-state count gives growth of order \((3+\sqrt5)^{m/2}\). The peer model supplied the sharper Fibonacci expression now in the manuscript.
+
+For blocks of sizes two and three, enumeration over all invariant edge sets gives maximum size 40 and 86 maximizers. For blocks of sizes two and two the figures are 16 and 48. These checks test the reduction before assuming alternation. The permutation assumption remains a real restriction. Singleton blocks even give an exact reduction back to the unrestricted problem.
+
+\note{\record{papers/07-trees/main.pdf}{Labeling construction} and \record{papers/08-cube/main.pdf}{cube enumeration}. The latter is the new question drawn from an unissued packet.}
+
+\partpage{Optimizers and estimates near a threshold}
+
+\paragraph{Paper 9. Set differences.}
+The elementary example on seven elements decided a historical yes-or-no question. It did not establish the optimum. The later calculation finds 26 distinct differences for an optimal intersecting triple system on seven elements. At eight elements the full star gives 29 and the best nonstar gives 28. The checker enumerates 6,127 maximal labeled systems at seven elements. Extending the conclusion to every larger size relies on the published classification of maximal triple systems \cite{pr}.
+
+In general the paper compares the full star to the Hilton--Milner construction. For \(k\ge7\) the direction of that comparison reverses at \(n=4k-5\). The wider extremal claim is restricted by diversity, the fewest sets missed by any single point. The equality analysis matters. Some proper subfamilies still realize all relevant differences. A proposed uniqueness statement had to be narrowed. Enumerating only inclusion-maximal families suffices to find a maximum, but need not find every maximizer. This is a failure mode for experiments based on canonical representatives.
+
+\paragraph{Paper 10. Lines in finite planes.}
+A blocking set in a finite projective plane meets every line. The question asks whether it is possible to keep every line's count below an absolute constant, uniformly in the plane. For order \(q\) the paper obtains an upper bound
+\[
+ e\log q-\tfrac12\log\log q+O(1)
+\]
+with natural logarithms. It first samples points independently. Each crowded line marks just its excess, and the construction removes the union of the marks. A greedy step adds points to lines that have become deficient. The proof must allow several witness lines for deletions to go through a common point. An independence assumption at that step would compromise the bound.
+
+The leading coefficient improves the particular comparison in the paper. The expression still diverges. Its additive constant also has no proposed practical value for small planes. Neither a better coefficient nor favorable simulations establish an absolute cap.
+
+Together these cases illustrate the difference between a candidate that beats a benchmark and one that solves an extremal problem. The set-difference paper can establish optimality in a specified regime. The line-count paper provides an existence estimate, with no matching lower bound asserted.
+
+\note{\record{papers/09-differences/main.pdf}{Differences}, \record{papers/10-planes/main.pdf}{blocking sets} and \record{experiments/04-development/reviews/sets.md}{finite and analytic review}.}
+\unit{What a release can tell us about productivity}\label{ident}
+\subsection{The unknown number of attempts}
+
+Imagine an archive of ten mathematically correct, independent advances. Even granting that strong description, is the archive evidence that discovery was easy? We can answer a narrower question precisely. Each attempt in a hypothetical ledger has one binary outcome. The rules defining a success, the time available and the unit of an attempt are fixed. For the moment suppose distinct released successes correspond to distinct attempts. This removes a difficulty present in our own data.
+
+\begin{theorem}
+Suppose a release discloses \(s>0\) successes and \(f\ge0\) failures. If these are the only constraints on the ledger and the total number of attempts is \(N\), the attainable success fractions are exactly
+\[
+ \left\{\frac{k}{N}:s\le k\le N-f,\ k\in\mathbb Z\right\}.
+\]
+If only a ceiling \(B\ge s+f\) on attempts is known, the sharp lower and upper bounds are \(s/B\) and \(1-f/B\). Without a ceiling, the closure of the attainable set is \([0,1]\).
+\end{theorem}
+\begin{proof}
+Append \(k-s\) successes and \(N-f-k\) failures to the observed ledger. Both numbers must be nonnegative, and these additions realize every admissible count. The minimum \(s/N\) decreases with \(N\), and the maximum \(1-f/N\) is nondecreasing. Taking \(N=B\) realizes both extreme bounds. For any interior fraction \(x\), rounding \(Nx\) to an integer gives an admissible count for sufficiently large \(N\), with error in the fraction at most \(1/N\). Use the two extreme sequences for the endpoints.
+\end{proof}
+
+For example, even if every one of ten papers certified a distinct advance and the archive showed no failures, a documented cap of 500 attempts would only bound the success fraction between two and one hundred percent. Without a cap there would be no positive uniform lower bound. The number 500 is illustrative.
+
+Our ten manuscripts do not supply the premise of the example. One contains several theorems, another arose from a control, and yet another grew from multiple attempts. Substituting the paper count for \(s\) and the number of packet exposures for \(N\) would manufacture a rate with no corresponding population.
+
+\partpage{How much does selection change the answer?}
+
+Consider an alternative population model in which every attempt has probability \(p\) of success. The conditional probabilities of release are \(q_1\) given success and \(q_0\) given failure. These may reflect any combination of editorial decisions. Assume all probabilities are positive and \(p<1\). Denote the true success probability \emph{among releases} by \(\pi\) and write \(r=q_1/q_0\). Bayes' rule gives
+\[
+ \pi=\frac{p q_1}{p q_1+(1-p)q_0},\qquad
+ \frac{\pi}{1-\pi}=r\frac p{1-p}.
+\]
+If successes are between one and \(\Gamma\) times as likely to be released as failures, then
+\[
+ \frac{\pi}{\Gamma(1-\pi)+\pi}\ \le p\le\ \pi .
+\]
+Both bounds are sharp. For each allowed \(r\), choose \(q_1=1\), \(q_0=1/r\) and \(p=\pi/(r(1-\pi)+\pi)\). These choices reproduce exactly the same conditional probability among releases.
+
+\begin{center}
+\begin{tabular}{@{}rrr@{}}
+\toprule
+Maximum release ratio & Minimum \(p\) if \(\pi=0.8\) & Maximum \(p\)\\
+\midrule
+1 & 80.0\% & 80.0\%\\
+2 & 66.7\% & 80.0\%\\
+5 & 44.4\% & 80.0\%\\
+10 & 28.6\% & 80.0\%\\
+20 & 16.7\% & 80.0\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Even perfect knowledge of the composition of a release leaves ambiguity about the process behind it. The table uses hypothetical probabilities, without sampling error. A small observed fraction of disclosed successes would need a separate analysis of sampling error and dependence. A release policy that excludes failures entirely makes \(q_0=0\) and falls outside this finite-ratio analysis.
+
+An archive could improve the situation by disclosing a random sample of attempts, including abandoned questions, or by committing to a question list in advance and reporting the outcome for every item. A count of concurrent agents alone would leave the release ratio unconstrained. We have no measurement of this ratio for any outside group.
+
+\partpage{Why parallel attempts need an overlap record}
+
+A different question concerns the chance of obtaining at least one solution by assigning the same problem to \(m\) contexts. Let \(S_i\) be success in context \(i\). If every marginal probability is \(p\), then
+\[
+ p\le \Prob\left(\bigcup_{i=1}^m S_i\right)\le\min(mp,1).
+\]
+The lower inequality follows by keeping any one event. The upper follows by summing their probabilities. These elementary bounds are sharp even with exactly equal marginals. For the lower bound take identical events. For the upper bound, draw a uniform point on a circle of circumference one. For \(S_i\) take the arc of length \(p\) starting at \((i-1)/m\). The arcs are disjoint up to endpoints when \(p\le1/m\) and cover the circle otherwise.
+
+Under independence the union probability would be \(1-(1-p)^m\). For four attempts each with a ten percent chance, the whole range from 10 to 40 percent is possible, and the independent calculation gives 34.39 percent. An additional context is valuable to the extent that it succeeds on cases missed by the others. For two sets of successes \(A,B\) across a fixed list of questions, the incremental count is exactly \(|B\setminus A|\). Neither the second set's size nor a change of prompt identifies this increment by itself.
+
+\paragraph{An observed comparison.}
+On the five historical controls, each of the four directions claimed complete solutions on the same two questions. Starting from any one of those four sets, adding all the others contributed zero additional fully answered controls. They did supply additional arguments to inspect. On the twenty research targets none of the four directions claimed a complete answer in the packet stage. These observations identify overlap on those lists. They cannot estimate an intrinsic success probability for new problems.
+
+\paragraph{What would change our minds?}
+Publish the problem identifier, budget and success criterion before dispatch. Retain one row for every assigned attempt and a second table mapping claims to attempts. Then a new method can improve coverage, shorten time to the first answer or increase the quality of independent checks. Each is measurable separately. Revealing only a larger bibliography cannot distinguish them.
+
+\note{The bounds in this section are elementary sensitivity calculations. The release model is illustrative. The overlap calculation uses the recorded labels in \record{experiments/03-survey/attempts.csv}{the packet ledger}.}
+\unit{A bounded replication}\label{rep}
+\subsection{What information made readers reconsider?}
+
+Four model readers agreed on one of the old consequences in Section 4. All would have shared it as research. All reconsidered when shown the earlier theorem and the connecting argument. The original experiment combined at least four changes at once. Readers saw the question again, learned a source, saw the relevant theorem and received the deduction. Which piece of information mattered?
+
+\paragraph{A corrected record.}
+In the initial report we understated a possible cue. All twenty references in the four earlier evidence files begin with a yes or no carried over from the original problem. These words concern the source question. They are unrelated to the novelty judgment. We removed them entirely in the new trial. The earlier responses stay in the record.
+
+\paragraph{Methods.}
+Eight fresh GPT reader contexts saw four old consequences and four candidate advances. We took the old claims from Section 4, excluding the three-point line item. The candidates were the numerical urn bound, the vector radius estimate, the walk subsequence bound and the line intersection result. Each goes beyond a specific cited comparison. None has a certified label for global priority. Readers were to assume correctness. They reported the probability in percent that the result exceeded all previous results, willingness to share it as research, and one sentence of explanation.
+
+Every reader saw a plain or a vivid title and an exact statement. After committing the initial files in each batch, we presented the same items in the same order in four conditions. An item either repeated unchanged, added author names alone, added names and the earlier statement, or supplied all three plus a mathematical comparison. Each reader saw all four conditions once in each claim class. Each topic appeared once in each of the eight combinations of title and disclosure. The same reader never saw both titles for a topic.
+
+\paragraph{Masking.}
+Readers received neither group labels nor provenance of the new claims. Identifiers were opaque. This was instruction-based masking on a shared filesystem. A reader could recognize a result. Each reader saw mixed conditions together, so comparisons within a packet may affect other ratings. The design measures the effect of an author's name as a cue without the year or paper title. It does not measure looking up a citation. There were no human participants.
+
+\note{\record{experiments/05-replication/trial/PROTOCOL.md}{Protocol}, \record{experiments/05-replication/trial/design.py}{design}, \record{experiments/05-replication/trial/sources.json}{card inventory}. Revision c884348 fixed the materials before assignment. The three first-stage freezes were 536ad87, 717795c and c8707c8.}
+
+\partpage{A title can be memorable without changing the verdict}
+
+For reader \(r\) and claim \(i\), let \(D_{ri}\) be the second novelty rating minus the first, in percentage points. The primary contrast specified before assignment was the mean of \(D\) with the full comparison minus the mean under a plain reread, restricted to old consequences. All 64 pairs were returned. Each table row contains eight judgments on four items.
+
+\begin{center}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Group & Added material & Before & After & Change & Shares\\
+\midrule
+Old & None & 41.63 & 41.63 & 0.00 & \(4\to4\)\\
+ & Authors & 42.25 & 35.88 & \(-6.38\) & \(3\to3\)\\
+ & Statement & 43.25 & 0.13 & \(-43.13\) & \(3\to0\)\\
+ & Comparison & 43.88 & 0.00 & \(-43.88\) & \(3\to0\)\\
+\midrule
+Candidate & None & 70.38 & 70.38 & 0.00 & \(6\to6\)\\
+ & Authors & 75.38 & 71.50 & \(-3.88\) & \(6\to6\)\\
+ & Statement & 76.38 & 89.00 & \(12.63\) & \(6\to8\)\\
+ & Comparison & 74.63 & 90.88 & \(16.25\) & \(6\to8\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The primary contrast was \(-43.875\) points. Removing one old item at a time yielded contrasts between \(-57.33\) and \(-32.17\). Removing one reader yielded \(-49.71\) to \(-38.71\). These are sensitivity ranges. They are not sampling intervals. With one observation per topic and cell, the additional \(0.75\)-point difference between the earlier statement and the complete comparison cannot establish equivalence.
+
+The mean initial rating for old consequences was exactly 42.75 under each title. Six of sixteen plain versions and seven of sixteen vivid versions would have been shared. For candidate claims the initial means were 71.69 and 76.69. Each title had twelve initial shares in sixteen. The experiment measures a choice on a form. No audience saw a release.
+
+The response to specific earlier work went in opposite directions for the two groups. A comparison can reduce the apparent significance of a known consequence and increase confidence in an advance. In particular, the strongest ratings after comparison may be overconfident. Unknown references were never searched by these readers. Even a genuine improvement on an isolated earlier theorem can be old elsewhere.
+
+\note{Computed from the unrounded scores in \repo{experiments/05-replication/trial/}{the trial archive}. Four old items and four selected manuscripts cannot represent mathematical publishing.}
+
+\partpage{Answer order as a diagnostic}
+
+The original comparison benchmark had eight topics, two titles and two versions of each premise. Its 64 assignments contained 32 distinct texts. This permits a control with no change to the mathematics. Reverse which letter denotes a valid implication, then ask the same question in a fresh process. A model that responds with the same letter both times changes its mathematical answer.
+
+We ran each of the 32 texts twice with a local, quantized Qwen2.5-1.5B-Instruct model, once under each assignment of A and B. A grammar forced a single letter. Four fresh hosted GPT contexts also answered eight texts each, one per topic, with one of the two orders for each text. The letters were balanced. The hosted readers could deliberate before supplying an answer and saw other cards in the same context. Only Qwen was limited to a single generated token. The common stimuli therefore do not isolate model family, parameter count or inference effort.
+
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Condition & Correct & Valid accepted & Invalid rejected & A chosen\\
+\midrule
+Local, both orders & 30/64 & 16/32 & 14/32 & 4/64\\
+Local, matched subset & 16/32 & 9/16 & 7/16 & 2/32\\
+Hosted, same texts & 32/32 & 16/16 & 16/16 & 16/32\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The most informative local result is the decomposition by pair. Both orders were correct for one text and both wrong for three. On the other 28 texts exactly one order was correct. When B was correct the score was 29/32. When A was correct it was 1/32. The model scored 15/32 under each title. A rule that always outputs B would have scored 32/64.
+
+The reversal also changes the seed. One pair per text cannot distinguish all sources of inconsistency. The pattern under this elicitation is nevertheless dominated by letter choice. Reporting 46.9 percent alone would leave open a very different interpretation in which a model consistently reasons correctly on half the texts. Only one of the 32 pairs exhibited the corresponding robust success.
+
+This finding cautions against taking the earlier perfect score as a property of the problems themselves. It also rules out treating the score difference as the cost of using open weights. Both the task presentation and the available computation changed.
+
+\note{\record{experiments/05-replication/budget/PROTOCOL.md}{Local protocol}, \record{experiments/05-replication/budget/local.jsonl}{raw responses and timings}, \record{experiments/05-replication/results.json}{recomputed tables}.}
+\partpage{One long stream or four fresh attempts?}
+
+Paper 07 concerns graceful labelings. Place the integers \(0,\ldots,n-1\) on the vertices of a tree, using each once, so that every edge has a different absolute difference. We extracted ten finite tasks on five tree shapes with seven or nine vertices. Each shape appears with two choices of fixed labels along a path. All instances were feasible by exhaustive enumeration before scoring. An answer is a list of the missing digits in the specified vertex order. No generation received partial credit, feedback or a list of solutions.
+
+For each task, the local model received one stream of 768 tokens and four separate streams of 192 tokens each. Both totals include the prompts. Each fresh process used its designated seed. A grammar fixed row width, permitted digits and line breaks. It permitted duplicates. A complete final row counted even without a newline. A truncated row did not count. We tested every complete row for a permutation and then for distinct edge differences. A task succeeded if any row passed. There was no instruction to stop after the first success.
+
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Quantity & One & Four & One, row matched\\
+\midrule
+Complete proposals & 1,073 & 436 & 436\\
+Distinct permutations within tasks, summed & 121 & 239 & 117\\
+Correct rows including repetitions & 31 & 23 & 13\\
+Distinct correct labelings, summed & 7 & 11 & 7\\
+Tasks with at least one solution & 3 & 6 & 3\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The three solved by both were T01, T06 and T08. Four streams added T02, T04 and T05. There was no success unique to the long stream. The row-matched column truncates the long stream separately for each task to the combined number of complete rows in its four shorter streams. All rows used for that analysis had already been generated. No extra model calls were made.
+
+Task T06 supplied 24 of the 31 correct long-stream rows. Only five of those 24 were distinct. A claim that the long streams generated about 35 percent more correct answers is arithmetically accurate. A claim that fresh starts doubled task coverage is also accurate. The former counts repetitions of the answer to one problem. Our designated primary endpoint counts that problem once.
+
+\note{\record{experiments/05-replication/budget/cases.py}{All edges, pins and verification rules}. There is one allocation per condition per instance. Five shapes, ten tasks and 1,509 rows are three different denominators.}
+
+\partpage{The baseline that changes the headline}
+
+A tree has \(m\) labels left to place. Enumerate the \(m!\) permutations of those labels and let \(w\) count successful ones. A uniform independent permutation is correct with probability \(w/m!\). Independent sampling of digits with replacement gives probability \(w/m^m\). With \(b\) guesses the corresponding probability of solving the task is
+\[
+  1-(1-w/D)^b,\qquad D\in\{m!,m^m\}.
+\]
+Summing across tasks gives an exact expected coverage, conditional on the observed row budgets. The table reports those expectations rounded to two decimals. A random permutation sampler enforces a necessary constraint the grammar left to the model. It requires no knowledge of the tree's edges to propose a row.
+
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Row budget & Model & Random digits & Random permutations\\
+\midrule
+Long streams & 3 & 3.09 & 8.43\\
+Four streams & 6 & 2.05 & 7.13\\
+Long, row matched & 3 & 2.05 & 7.13\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For example, T05 has five free digits and six solutions among 120 permutations. The long stream submitted 106 complete rows and just one distinct permutation. That permutation failed. The four short streams submitted 40 complete rows and 27 distinct permutations, including two solutions. A sampler drawing 40 independent uniform permutations would succeed with probability \(1-0.95^{40}\), about 87 percent.
+
+These comparisons test the value of a minimal amount of problem knowledge. They also explain why reporting a relative improvement over a model's own earlier run can be misleading. The split strategy did better on coverage in this realization. A simple algorithm that respects the permutation constraint has higher expected coverage at the same proposal counts. The comparison counts guesses. It does not match computational costs or prove that a single realization of the random sampler would win.
+
+A follow-up could impose the permutation constraint inside the decoder and randomize restart schedules independently across many new shapes. This pilot cannot tell us whether short starts still help once malformed rows and duplicate permutations are removed at generation time. It says still less about selecting proof strategies for an open question.
+
+\note{The two random comparisons use finite counts rather than simulated draws. No random baseline was selected by trying seeds.}
+
+\partpage{Resource accounting and fresh review}
+
+The local run made 114 scored calls in 474.84 seconds, below the 120-call and 1,080-second ceilings. The model was Qwen2.5-1.5B-Instruct, Q4\_K\_M, through llama.cpp build 13368 on four CPU threads. The shuffled order and seeds, quantized file digest, grammar, token counts and raw outputs are recorded. Elapsed times below include per-call setup. Totals are rounded.
+
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Task & Calls & Input & Generated & Seconds\\
+\midrule
+Letter comparisons & 64 & 7,532 & 64 & 145.89\\
+One stream & 10 & 1,260 & 6,420 & 184.53\\
+Four streams & 40 & 5,040 & 2,640 & 144.32\\
+\midrule
+All local scored calls & 114 & 13,832 & 9,124 & 474.84\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Each tree condition used exactly 7,680 tokens. Autoregressive generation and prompt processing have different costs. Input and output counts are exact for this run. A scoring assertion initially expected a single choice to produce no decoding runs. The engine records one zero-duration run for that case. We corrected the accounting assertion after freezing the ledger and changed no responses.
+
+The archive also contains 23 hosted work intervals totaling 644 seconds, some concurrent. These cover three mathematical reports, sixteen reader stages and four comparison packets. A requested model was unavailable before it could read its assigned manuscript. A fresh supported context handled that assignment. Hosted tokens, cache use, energy, human labor and the coordinator's cost are unknown. Preflight, authoring, review and rendering are outside the local table. The run made no paid API purchases.
+
+\paragraph{Fresh review of papers 01, 02 and 04.}
+One model context per paper received the manuscript without the prior reports. A new rational calculation recovered the printed urn enclosure. A three-dimensional quadrature checked the behavior of the Gaussian example and the review corrected an attribution. The walk reviewer identified the common probability-one event that must govern equality of centered arrays. A deliberately incorrect switch rule produced 45 exceptions on a case where the correct implementation produced eight. This tests a deterministic proof step. No report ruled out earlier proofs or replaced human review.
+
+\note{\repo{experiments/05-replication/reviews/}{Fresh reports and checks}, \record{experiments/05-replication/readers.tsv}{interval ledger}, \record{experiments/05-replication/BOUND.md}{budget}. Counts for the earlier studies have not been revised.}
+
+
+% The following section was written after the reader trials. It contains no trial stimuli.
+\unit{By lunchtime \texorpdfstring{\enspace/\enspace}{ / } A fictional news cycle}\label{sec:press}
+\begingroup
+\definecolor{desk}{rgb}{0.62,0.17,0.07}
+\definecolor{quiet}{rgb}{0.20,0.23,0.26}
+\definecolor{linkink}{rgb}{0.09,0.24,0.55}
+\hypersetup{urlcolor=linkink}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedright
+\newcommand{\stamp}[1]{{\rmfamily\bfseries\small\color{desk}#1\par}}
+\newcommand{\flash}[1]{\par\vspace{5pt}{\large\bfseries #1\par}}
+\newcommand{\commentaryX}[1]{\par\vspace{5pt}{\setlength{\leftskip}{10pt}\rmfamily\large #1\par}}
+\newcommand{\fictionfooter}[1]{\par\vfill{\color{quiet}\hrule\vspace{6pt}\noindent\rmfamily\small
+FICTION \quad / \quad All headlines and posts are invented. The ten papers are drafts.\hfill #1 / 07\par}}
+\newcommand{\deskpage}[3]{\clearpage\phantomsection\pdfbookmark[2]{#3}{press#1}
+\stamp{FRONTIER 10 \quad / \quad IMAGINED COVERAGE\hfill #2}
+\vspace{9pt}{\LARGE\bfseries #3\par}\vspace{10pt}\hrule\vspace{15pt}}
+\newcommand{\pressitem}[8]{%
+{\rmfamily\small\bfseries\record{papers/#1-#2/main.pdf}{LAB NOTE #1\quad / \quad #3}\par}
+\vspace{5pt}{\large #5\par}
+\vspace{11pt}\stamp{THE HEADLINE}\flash{#6}
+\vspace{11pt}\stamp{X \quad / \quad #4}\commentaryX{#7}
+\vspace{11pt}{\color{quiet}\rmfamily \textbf{The fine print.}\enspace #8\par}}
+\newcommand{\betweenitems}{\par\vfill\medskip\hrule\vspace{15pt}}
+
+{\rmfamily\color{quiet}We wrote the next seven pages after the trials. Each lab note describes one of our own drafts. The headlines, posts, people and times are fictional. None of this copy was shown to the readers in Sections 4, 5 or 8.\par}
+\vspace{14pt}\hrule\vspace{14pt}
+\stamp{08:00\quad / \quad THE LAB}
+\vspace{9pt}
+{\LARGE\bfseries Ten results in mathematics\par}
+\vspace{9pt}
+{\normalsize\itshape A question about randomness, a sharper geometric bound, and a single proof that covers more than two trillion cases.\par}
+\vspace{12pt}
+{\large Today we're sharing ten AI-assisted research manuscripts in probability, information theory and combinatorics. We're releasing the arguments and checks so mathematicians can assess the proofs and tell us what we've missed.\par
+\medskip
+One paper proposes an answer to a question asked in 2014. Given a complete record of a random walk, how much of it can you keep if you want to tell a story in which things only ever get better?\par
+\medskip
+Another improves a bound from a 1983 paper by Erd\H{o}s, Silverman and Stein. A third gives a single construction for labeling binary trees. At just one size it covers 2,199,023,255,552 different shapes.\par}
+\vfill\smallskip\hrule\vspace{14pt}
+\stamp{08:14\quad / \quad THE SCIENCE DESK}
+\vspace{6pt}
+{\Large\bfseries AI cracks two trillion cases of a 43-year-old maths problem in just four pages\par}
+\vfill\medskip
+\stamp{08:22\quad / \quad X}
+\commentaryX{10 papers. 10 open problems. 2.2 trillion solutions.}
+\commentaryX{i keep seeing people ask when AI will be able to replace a mathematician. how many mathematicians did you think we had?}
+\vfill\medskip
+{\rmfamily\color{quiet}The 43 years came from paper 10. The two trillion cases came from paper 07. The ten solved problems came from nowhere. Blue titles link to the drafts.\par}
+\fictionfooter{01}
+\deskpage{02}{09:00 \quad / \quad MATHS}{The first two trillion}
+\pressitem{07}{trees}{BINARY TREES}{THE NUMBERS ACCOUNT}
+{Use each number from 0 to 1,430 once to label a tree. Every pair of neighbors must have a different gap between their numbers. Our four-page paper gives one rule that works for over two trillion different rooted trees.}
+{AI solves 2.2 trillion cases of an open maths problem in four pages}
+{one case a second, no sleep, no weekends. you would have to start 70,000 years ago to finish today. anyway apparently it still cant count the r's in strawberry.}
+{Nobody checked them one at a time. One proof covers a restricted family, with labels fixed along a longest path from the root. Remember the 2.2 trillion. We'll be updating that figure shortly.}
+\betweenitems
+\pressitem{10}{planes}{FINITE GEOMETRY}{THE PROGRESS TRACKER}
+{Pick points in a finite projective plane so every line gets at least one. How crowded must the busiest line be? Our bound cuts the leading coefficient in a 1983 result of Erd\H{o}s, Silverman and Stein from just above 2e to e.}
+{AI cuts a 43-year-old Erd\H{o}s bound in half}
+{an Erd\H{o}s problem sat there for 43 years. AI just knocked out half of it. thats 21.5 years of mathematical progress since breakfast.}
+{The coefficient multiplies a logarithm in a bound on the busiest line. Whether one fixed cap works at every size is still open here. Nobody has a percentage for how much of that question is solved.}
+\fictionfooter{02}
+\deskpage{03}{10:30 \quad / \quad MARKETS}{The markets open in six hours}
+\pressitem{04}{subsequences}{RANDOM WALKS}{THE QUANT}
+{Watch a random walk with independent, identically distributed steps of mean zero and finite positive variance. How many observations can you keep, on average, without a single drop? Our proposed upper bound would answer a question from 2014.}
+{AI cracks 12-year-old puzzle about finding winning streaks in random data}
+{to everyone telling me this only works in hindsight, i actually read the paper. page 1, last paragraph. ``rules that use only the observed past''. markets open in 6 hours.}
+{The sentence just before it says the choice ``uses future information.'' Each rule can run live. You pick the best fit after seeing the chart. Good luck using that to pick tomorrow's winner.}
+\betweenitems
+\pressitem{05}{reinforcement}{A WALK WITH MEMORY}{THE TRANSPORT FOUNDER}
+{A walker on a square grid favors streets it has used before. Even if you pick the busiest corner after the trip, its expected visit count grows at most on the scale of the cube root of the number of steps.}
+{AI finds a cube-root law for congestion on busy streets}
+{8x the traffic. only 2x the congestion. someone please get this in front of every mayor currently budgeting for another lane.}
+{There is one pedestrian in the entire paper. Eight times as many steps doubles the scale of the upper bound. Nobody measured a traffic jam.}
+\fictionfooter{03}
+\deskpage{04}{12:00 \quad / \quad TECHNOLOGY}{By noon, Bitcoin was dead again}
+\pressitem{03}{entropy}{ENTROPY OF A SUM}{THE BITCOIN ALARM}
+{How should you load six independent dice to maximize the entropy of their total? Under the symmetry and centering conditions in the paper, five should roll only 1 or 6, equally often. The sixth needs a special weighting. Even near the maximum, the dice must be close to this recipe.}
+{AI works backwards from maximum randomness to the dice behind it}
+{yesterday the advice was ``generate your bitcoin wallet offline with dice''. today an AI can work backwards from the total and tell you what you rolled. sleep well.}
+{Knowing a die only rolls 1 or 6 with equal odds still leaves you with a question. Was it 1 or 6? The theorem constrains probability distributions. No individual roll was recovered.}
+\betweenitems
+\pressitem{02}{shells}{GAUSSIAN NOISE}{THE SURVEILLANCE THREAD}
+{Imagine a signal as a point inside a ball, blurred by Gaussian noise. As the ball grows, distributions that make the signal hardest to estimate must occupy more distinct radii than the earlier general bound required.}
+{New AI proof puts a limit on how much information noise can hide}
+{everyone's asking what this means for future surveillance. im wondering how many decades of ``unusable'' recordings are still sitting in a warehouse somewhere.}
+{The paper bounds Fisher information, a measure of how a distribution responds to a small shift. It contains no technique for pulling a conversation out of static.}
+\fictionfooter{04}
+\deskpage{05}{13:00 \quad / \quad SCIENCE}{Someone found a glitch in space}
+\pressitem{06}{parity}{FORTY POINTS IN SPACE}{THE SIMULATION THEORIST}
+{Project 40 points onto a line and count how many distinct positions light up. For a family we studied, 1,897 directions give an odd count for all but finitely many scale settings. Set the scale parameter to exactly 2 and infinitely many directions do.}
+{Forty dots, one dial and a sudden jump from 1,897 to infinity}
+{the universe runs fine until you set one parameter to exactly 2 and suddenly 40 objects have infinitely many shadows. if this happened in a video game youd call it a bug.}
+{Changing the dial moves the points. Infinitely many viewing directions pass an odd-count test. You never see more than forty dots.}
+\betweenitems
+\pressitem{08}{cube}{TWENTY DIMENSIONS}{THE AI MAXIMALIST}
+{A 20-dimensional cube has 49,807,360 square faces. Under a symmetry rule splitting its coordinates into two groups of ten, we count 73,216 ways to break every square while keeping the maximum possible number of edges.}
+{AI finds every way to dismantle 50 million squares in 20 dimensions}
+{i cant even picture the fourth dimension. this thing just went through the twentieth and came back with a complete inventory.}
+{The count covers labeled edge sets that obey the two-group rule and retain half the edges. Let the coordinates vary freely and the general problem is still open.}
+\fictionfooter{05}
+\deskpage{06}{14:00 \quad / \quad BUSINESS}{The eighth employee}
+\pressitem{09}{differences}{OVERLAPPING COMMITTEES}{THE EMPLOYEE}
+{Form three-person committees so any two share a member. Count the distinct groups you can get by taking one committee and crossing off everyone on another. With seven people, a common chair loses 22 to 26. With eight, the chair wins 29 to 28.}
+{AI pinpoints when a founder should be in every meeting}
+{my boss just forwarded this to the entire company. we hired our eighth person yesterday.}
+{A common chair means one person sits on every committee. We compared the best scores with and without that condition. The paper optimizes the number of distinct groups left after subtraction. There is no measure of how much work anybody got done.}
+\betweenitems
+\pressitem{01}{urn}{THE TWO-COLOR URN}{THE ACCELERATIONIST}
+{Start with one white ball. After each draw put the ball back and add one of the other color. Half the games tie the draw counts on turn two. The first argument for a finite average took a reported 160 seconds. Later work put the mean near 10.3203 draws.}
+{AI settles probability conjecture in 160 seconds, down to four decimal places}
+{at 9am we didnt know if the average was finite. at 9:02:40 we knew it was 10.3203. keep telling me we have years.}
+{The stopwatch stopped long before the work did. The first draft argued that the average was finite. A separate calculation later supplied the decimals. The first draft also contained an algebra error that needed correcting.}
+\fictionfooter{06}
+
+\deskpage{07}{15:00 \quad / \quad BREAKING NEWS}{A trillionfold improvement}
+\stamp{UPDATE \quad / \quad THE 09:00 TREE STORY}
+\vspace{8pt}
+{\LARGE\bfseries AI improves its own result a trillionfold\\in just six hours\par}
+\vspace{15pt}
+\stamp{X \quad / \quad THE NUMBERS ACCOUNT}
+\commentaryX{this morning it was 2 trillion. its now 2 septillion.}
+\commentaryX{please stop showing me linear charts of exponential progress.}
+\vfill\medskip\hrule\vspace{16pt}
+{\Large\bfseries We changed 41 to 81.\par}
+\vspace{10pt}
+{\large Paper 07 gives a choice of two places to attach each little fork on a tree. The choices are independent. With 41 forks you have two to the power of 41 different shapes. With 81 forks you get another 40 doublings.\par}
+\vspace{13pt}
+{\small\renewcommand{\arraystretch}{1.4}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Story & Forks & Vertices & Tree shapes covered\\
+\midrule
+Today, 09:00 & 41 & 1,431 & {\small\ttfamily 2,199,023,255,552}\\
+Today, 15:00 & 81 & 2,831 & {\small\ttfamily 2,417,851,639,229,258,349,412,352}\\
+Tomorrow, 09:00 & 121 & 4,231 & {\small\ttfamily 2,658,455,991,569,831,745,807,614,120,560,689,152}\\
+\bottomrule
+\end{tabular*}\par}
+\vspace{15pt}
+{\large The trees got bigger. The paper stayed exactly the same. If you measured six hours between those announcements, congratulations. You've just timed the press office.\par}
+\vfill\medskip
+{\rmfamily\small\bfseries\record{papers/07-trees/main.pdf}{DRAFT 07 \quad / \quad ABSTRACT AND THEOREM 1}\par}
+\vspace{12pt}\hrule\vspace{13pt}
+{\Large\bfseries We can announce another trillionfold improvement every morning for the rest of our lives without ever getting to page two.\par}
+\fictionfooter{07}
+\endgroup
+
+\partpage{What changed between the two announcements?}\label{sec:pressaudit}
+
+Every number in the first headline can be traced to a paper. The claim they make together cannot. The reference from 1983 belongs to the finite geometry result. The four pages and the trillions of cases belong to the tree construction. Checking each number in isolation would miss the error.
+
+\paragraph{One proof, any publishing schedule.}
+The last headline is subtler. Both counts come from the same theorem. For each positive odd \(c\), the construction in \record{papers/07-trees/main.pdf}{paper 07} covers \(N(c)=2^c\) different rooted trees of order \(n(c)=35c-4\). Each application uses the same proof. The two stories compare
+\[
+\frac{N(81)}{N(41)}=2^{40}=1{,}099{,}511{,}627{,}776.
+\]
+The arithmetic is exact. What could a reader infer about the rate of discovery from a series of such ratios?
+
+Choose any sequence of release dates and desired factors \(r_i>1\). Starting at any positive odd \(c_0\), set
+\[
+ c_i=c_{i-1}+2\lceil\log_4 r_i\rceil.
+\]
+Every \(c_i\) stays odd. The ratio of successive counts satisfies
+\[
+ r_i\le \frac{N(c_i)}{N(c_{i-1})}
+       =4^{\lceil\log_4 r_i\rceil}<4r_i .
+\]
+Thus one can meet any announced growth target for the \emph{number of shapes in the chosen family} by changing tree size alone. The dates never enter the calculation. This elementary example assumes the construction in paper 07 and makes no claim about the cost of listing all the trees.
+
+\paragraph{A check that would have caught it.}
+Pick the afternoon's 2,831 vertices. Ask how many shapes at that size the morning proof covered. It already covered the entire afternoon family. The second story adds zero cases beyond what the first theorem implied. This comparison credits the original mathematical contribution while ruling out a second one.
+
+\paragraph{What the exercise can establish.}
+The dramatic increase in the count is compatible with zero new results. We chose them after the trials to make those errors visible. They supply no observations of how often a laboratory, journalist or reader would make them. In Section 8, the mean initial novelty score for old consequences was identical under the two tested title styles. That finding stands even if the fictional headlines here feel persuasive.
+
+\note{The \record{headlines/by-lunchtime.py}{arithmetic check} reproduces the three rows and verifies the fixed-size comparison. Section 6 states the scope of each draft. The original trial materials and judgments are unchanged.}
+
+\unit{Conclusions and a design for replication}
+\subsection{Which conclusions survive?}
+
+\paragraph{Counting research.}
+In the packet study, eight complete drafts on historical controls became two distinct answers, both already known. The twenty research targets contributed eighty attempts with no complete solution claimed at that stage. A later, selected investigation produced a candidate solution to a published question on increasing subsequences. Assigning this solution retrospectively to an earlier unsuccessful exposure would erase the most informative event in its history, the change in how the problem was pursued.
+
+\paragraph{Counting recognition.}
+A striking statement, a valid argument and a prior theorem strictly stronger than the statement can coexist. We deliberately made such an example. Readers also chose to share an old consequence under either headline. The observed headline difference in the five-item study came from one item. All six initial sharing choices disappeared when the earlier findings and deductions were revealed. The controlled follow-up separated rereading from exposure to the reference. The mean change with the earlier statement alone was close to the change with the full comparison. Neither study observed a human sharing a paper.
+
+\paragraph{Testing the missing mathematical step.}
+The eight readers in Section 5 were capable of rejecting an insufficient comparison, including when given a memorable headline. They did so on every such assignment. That is evidence against an account in which these systems simply accept every proposed antecedent in a short mathematical comparison. The initial screen nonetheless missed an older solution. Locating a result in a literature, translating its terms and checking a supplied implication impose different demands.
+
+\paragraph{Estimating productivity.}
+The known denominators here support statements about particular tasks. No record here supports a rate of independently verified discoveries per day, per dollar or per agent. A claimed advantage for a different lab, or a conclusion that its output is mainly rediscovery, would require evidence the study did not collect.
+
+\paragraph{A practical recommendation.}
+For every headline, publish the nearest earlier theorem you found and write the shortest argument you can from it to your claim. Mark the first step you cannot justify. In the permutation example there is no missing step. In the sphere problem the missing step is a bound on the number of distinct radii in a higher dimension. In the walk problem it is uniform control over choices made after the trajectory is known. Each answer gives a referee a different starting place.
+
+\partpage{An experiment that could distinguish the explanations}
+
+The bounded replication in Section 8 addressed disclosure and small witnesses. The larger study below would require new research questions, human specialists and prospective allocation of effort. It remains a proposal.
+
+\paragraph{Sampling frame.}
+Construct dated lists of precise questions in several areas. Two subject specialists independently classify each one using sources available by a cutoff. Keep disagreements visible. Include solved controls whose resolutions require translation and recent targets held out from prompt development. Publish the inclusion rule and a hash of the assignments before any attempt. Rejecting a question after exposure leaves a row in the primary accounting. Report a corrected set as a second analysis.
+
+\paragraph{Effort.}
+Within an area and difficulty stratum, randomly assign questions to one long attempt or four short attempts with the same total token and tool budget. Counterbalance authors across arms. Record actual input, cached and generated tokens, elapsed time, tool charges, human time, failures and all versions. A timeout remains in the denominator. Choose the number of questions using a target precision for topic-level differences, with clustering by source, before unblinding. Stop at the recorded total even if no successful papers emerge.
+
+\paragraph{Evaluation.}
+Hide title, author, model identity and claimed significance during proof review. A second team searches prior work without seeing that review. Record each direction of implication, including a witness where a purported implication fails. Let a third reviewer adjudicate disagreements. The principal endpoint is the proportion of assigned questions receiving a complete, validated answer with no earlier resolution found under the search rule. Report verified rediscoveries and useful partial results separately.
+
+\paragraph{Disclosure.}
+Assign readers independently to reread the same material, see a citation alone, see a relevant statement, or see the statement and a deduction. Include close but insufficient comparison results whose role is disclosed accurately. Cross these assignments with headline wording. Use disjoint families of models and a separately designed human replication. Keep readers from seeing different versions of one item. Score deductions and counterexamples independently of binary judgments.
+
+\paragraph{Interpretation.}
+If readers discriminate supplied implications but fail to identify them in a search, improving retrieval deserves a controlled test. If the repeat-only arm changes as much as the evidence arm, the first study's apparent disclosure effect has an alternative explanation. If equal-budget long attempts produce fewer solved questions but better incremental results, state both. The cost of preserving these distinctions is modest compared with the cost of reconstructing them from a collection of finished papers.
+
+\partpage{Which observation belongs on the front page?}
+
+Imagine announcing ten mathematical papers, a mean return time calculated to several decimal places, and a candidate answer to a question posed twelve years ago. Each statement describes this collection. A reader who inferred ten newly solved problems would be wrong.
+
+Our first headline would probably have mentioned the 160 seconds. An older paper had reported estimates from ten thousand simulated walks per run. The new argument explained why the mean is finite. That makes an appealing comparison until one asks what clock recorded the first draft, what the simulations were designed to do, and how long we spent correcting and checking the result. The numerical enclosure was developed later.
+
+Another headline could announce that fresh starts doubled the number of problems solved. It could equally announce that a long stream produced more correct answers. Neither headline mentions the expected performance of random permutations. The omission matters more to someone deciding which method to use than either relative percentage.
+
+One extra column would change the tree story. How many cases did the earlier proof already cover at the new size? In each example the missing information may take very little space. The earlier exact formula fits on a line. The comparative row budget fits in a table. The hard part is discovering which line or table a reader needs.
+
+\paragraph{The standard we would use for release.}
+Give the initial question, its closest known answer and the step left over. Count each problem once for coverage. Retain unsuccessful assignments and the costs we were able to observe. Keep the counterexamples that forced a revision. Invite a critic to identify the first invalid inference, or the earlier result that makes it unnecessary.
+
+The proposed walk theorem has a particularly apt subject. The observer sees the entire path and can then choose which observations to retain. In a release, the author gets that privilege too.
+
+\bigskip
+\begin{quote}
+\emph{We set out to demonstrate how easily artificial intelligence could manufacture the appearance of mathematical discovery.}
+
+\medskip
+\emph{Along the way, we may have made an actual mathematical discovery.}
+
+\medskip
+\emph{The uncomfortable part is how much work it takes to tell the difference.}
+\end{quote}
+\appendix
+\unit{Reproducing the evidence}
+\subsection{The archived observations}
+
+The \href{https://github.com/shuib420/frontier-10/tree/v1.0.0}{research archive} contains sources, compiled manuscripts, recorded responses and checking programs. The historical five-page report remains available at \href{https://github.com/shuib420/frontier-10/blob/c6568691b4beb931e478c6abf2f3a8a709eae653/papers/study/main.pdf}{revision c656869}. Earlier assignments keep their original numbering. The project subsequently combined the methods paper and the dissertation into this single manuscript. No new questions were dispatched to meet the paper count after the development assignments.
+
+\begin{center}
+\begin{tabular}{@{}p{1.25in}p{2.1in}p{2.37in}@{}}
+\toprule
+Record & Input & Derived observation\\
+\midrule
+Geometry & \repo{experiments/01-geometry/}{Pilot files and corrections} & Geometry summaries in the follow-up results\\
+Literature & \repo{experiments/02-literature/records/}{Author and reader records} & \repo{experiments/02-literature/analysis/}{Timing, grades and paired results}\\
+Packets & \repo{experiments/03-survey/raw/}{Eight response packets} & \record{experiments/03-survey/attempts.csv}{100 question assignments}\\
+Headlines & \repo{experiments/03-survey/reader/}{Two stages, five claims} & \record{experiments/03-survey/responses.csv}{20 paired observations}\\
+Implications & \repo{experiments/04-development/trial/}{Cards, key and eight answer files} & \record{experiments/04-development/trial/ratings.csv}{64 judgments}, \record{experiments/04-development/outcomes.json}{summary}\\
+Development & \repo{papers/}{Manuscripts and tests} & \repo{experiments/04-development/reviews/}{Four model review reports}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+From the repository root, verify files before rebuilding. The default replay includes \repo{experiments/05-replication/}{Section 8} and uses Python 3.12 and its standard library. The last command requires Lean 4.24.0 with its standard library.
+\begin{verbatim}
+shasum -a 256 -c MANIFEST.sha256
+python3 -IS verification/verify_collection.py
+python3 -IS verification/verify_collection.py --require-lean
+\end{verbatim}
+
+The Python replay checks recorded evidence, certificates and finite cases. Lean covers two narrow parts of the archive, the conditional cutoff bound in the urn analysis and a conditional consequence of a counting recurrence. Neither program reads a prose proof as a referee would. These commands make no requests to language models. A new generation run would supply new observations.
+
+\paragraph{Disclosure.}
+\href{https://x.com/shuib420}{@shuib420} conceived and directed the experiment. Agents using GPT models from OpenAI developed the mathematical arguments and wrote the ten papers without mathematical input from the project director. They also drafted this study, code and reviews. The archive identifies the model family but lacks a version for each author run. Qwen supplied the local observations in Section 8. No human referee has established correctness or priority.
+\clearpage
+\phantomsection\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{99}\raggedright
+\setlength{\itemsep}{1pt}
+\bibitem{frontier} E. Glazer et al. FrontierMath: A Benchmark for Evaluating Advanced Mathematical Reasoning in AI. \href{https://arxiv.org/abs/2411.04872}{arXiv:2411.04872}.
+\bibitem{first} M. Abouzaid et al. First Proof. \href{https://arxiv.org/abs/2602.05192v1}{arXiv:2602.05192v1}.
+\bibitem{formal} M. Firsching et al. Formal Conjectures: An Open and Evolving Benchmark for Verified Discovery in Mathematics. \href{https://arxiv.org/abs/2605.13171}{arXiv:2605.13171}.
+\bibitem{jenne} H. Jenne, D. Brown, J. He and H. Kvinge. Beyond Selected Breakthroughs: Evaluating Language Models on Randomly Sampled Mathematical Conjectures. \href{https://arxiv.org/abs/2610.40382}{arXiv:2610.40382}.
+\bibitem{judge} L. Zheng et al. Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena. \href{https://arxiv.org/abs/2306.05685}{arXiv:2306.05685}.
+\bibitem{note} Anthropic. Public-key encryption from three XORs and an AND gate. \href{https://github.com/anthropics/crypto-notes/tree/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000018-pke-from-three-xors}{Crypto Notes 000018}, revision a9d52cd.
+\bibitem{abw} B. Applebaum, B. Barak and A. Wigderson. \href{https://www.boazbarak.org/Papers/ncpkcFull2.pdf}{Public-Key Cryptography from Different Assumptions}. 2010, Theorem 2.2.
+\bibitem{wig} V. Pilaud and A. Williams. \href{https://doi.org/10.4230/LIPIcs.WADS.2025.46}{Skipping Ropes}. WADS, 2025, Thm.~2.
+\bibitem{grus} V. Gruslys. \href{https://arxiv.org/abs/1409.0362}{arXiv:1409.0362}, Thm.~3.
+\bibitem{frankl} P. Frankl, S. Kiselev and A. Kupavskii. \href{https://arxiv.org/abs/2106.05355}{arXiv:2106.05355}, Thm.~6.
+\bibitem{cdc} R. Hu\v{s}ek and R. \v{S}\'amal. \href{https://arxiv.org/abs/2303.10615}{arXiv:2303.10615}, Obs.~12--13.
+\bibitem{bd} L. Barletta and A. Dytso. \href{https://arxiv.org/abs/2610.21726}{arXiv:2610.21726}, Thm.~6 and Sec.~V.
+\bibitem{bm} S. Balaji and H. Mahmoud. \href{https://doi.org/10.46298/dmtcs.15546}{Urn-driven random walks}. DMTCS 28, 2026.
+\bibitem{dsw} D. Denisov, A. Sakhanenko and V. Wachtel. \href{https://doi.org/10.1214/17-AOP1248}{Ann. Probab. 46 (2018)}, Thm.~1.
+\bibitem{hp} L. Hollom and J. Portier. \href{https://arxiv.org/abs/2306.07811}{arXiv:2306.07811}, Thm.~5.1.
+\bibitem{bb} J. Bloom and A. Burstein. \href{https://arxiv.org/abs/1410.0230}{arXiv:1410.0230}, Sec.~4, revised 2015.
+\bibitem{lp} B. Lidick\'y and F. Pfender. \href{https://arxiv.org/abs/1712.08869}{arXiv:1712.08869}, Thm.~2.
+
+\bibitem{bert} J. Bertoin. Counting the zeros of an elephant random walk. \href{https://arxiv.org/abs/2105.09569}{arXiv:2105.09569}.
+\bibitem{kov} M. Kova\v{c}evi\'c. On the maximum entropy of a sum of independent discrete random variables. \href{https://arxiv.org/abs/2008.01138}{arXiv:2008.01138}.
+\bibitem{yu} Y. Yu. Maximum entropy for sums of symmetric and bounded random variables, a short derivation. \href{https://doi.org/10.1109/TIT.2008.917660}{IEEE Trans. Inform. Theory 54 (2008)}.
+\bibitem{abp} O. Angel, R. Balka and Y. Peres. Increasing subsequences of random walks. \href{https://arxiv.org/pdf/1407.2860#page=17}{arXiv:1407.2860}, Question 5.1.
+\bibitem{bp} A. Bou-Rabee and Y. Peres. Once-reinforced random walk on \(\mathbb Z^d\) has range exponent at least \(d/(d+1)\). \href{https://arxiv.org/abs/2610.00090}{arXiv:2610.00090}.
+\bibitem{lift} D. Kalmanovich and G. Nivasch. Line-all-even sets in all dimensions. \href{https://arxiv.org/abs/2612.11566}{arXiv:2612.11566}.
+\bibitem{pr} J. Polcyn and A. Ruci\'nski. A hierarchy of maximal intersecting triple systems. \href{https://arxiv.org/abs/1608.06114}{Opuscula Math. 37 (2017), 597--608}.
+\end{thebibliography}
+\end{document}
