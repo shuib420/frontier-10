@@ -1,8 +1,16 @@
 # Frontier 10
 
+An experiment by [@shuib420](https://x.com/shuib420) · [How the papers were written](#who-did-what)
+
 **How many mathematical discoveries survive a check against prior work?**
 
-Four model sessions found the same promising bound in statistics. Four also found graph formulas already on page five of the paper that asked the question. We kept both histories.
+We gave language models 20 research questions and 5 problems with published solutions. In 100 first attempts, all eight claims of a complete answer concerned the same two solved problems. After further work, one of the other questions yielded a candidate proof. We invite independent checks of both the argument and the search for earlier results.
+
+**[Read the full 104-page collection](Frontier-10-Reader.pdf)** · [Download the PDF](https://github.com/shuib420/frontier-10/raw/refs/heads/main/Frontier-10-Reader.pdf)
+
+For a concrete example, [one of our drafts](scale/illustration/) puts an upper bound on a count that earlier authors had already worked out exactly. Lean checks the step from a recurrence to the bound. It cannot tell us who got there first. On pages 46–47 of the collection, two fictional announcements get a trillionfold increase from the same theorem by changing the size of the trees.
+
+**For reviewers.** Our [random-walk draft](papers/subsequences/main.pdf) addresses [Question 5.1, page 17](https://arxiv.org/pdf/1407.2860#page=17). If you spot a gap, please point to the first inference that fails. If an earlier result settles it, a reference and the step connecting the two would help us correct the record. [Review questions](replication/specialist-review.md) · [Open an issue](https://github.com/shuib420/frontier-10/issues/new)
 
 [Read the 52-page study](papers/study/main.pdf) · [Start with the random walk](papers/subsequences/main.pdf) · [Try the old-result test](scale/illustration/) · [Read the motivating comparison](docs/claim-comparison.md)
 
@@ -12,7 +20,7 @@ Four model sessions found the same promising bound in statistics. Four also foun
 
 The [study](papers/study/main.pdf) ([TeX](papers/study/main.tex)) integrates the methods, results, corrections and conclusions. Section 4 tests whether a true consequence of older work can sound new. Section 5 tests how readers handle an insufficient citation. Section 6 follows the ten papers. Section 7 explains what a list of successes can tell us about research productivity when attempts go unreported. Section 8 adds a controlled disclosure trial, a comparison across two model families, a fixed-token experiment and a record of resources. Section 9 follows all ten papers through a fictional day of coverage. Section 10 separates conclusions from the proposed larger study.
 
-The ten research papers total 52 pages. All eleven manuscripts are private drafts for review. GPT-family model sessions generated the documents and checks. A local Qwen model completed 114 scored calls in the replication. Human authorship, independent mathematical review and priority remain open. No journal or preprint submission has been made.
+The ten research papers total 52 pages. All eleven manuscripts are research drafts for independent review. No discovery or priority claim has been independently confirmed. No journal or preprint submission has been made.
 
 | # | Paper | What the draft contributes | Source |
 |---|---|---|---|
@@ -28,6 +36,12 @@ The ten research papers total 52 pages. All eleven manuscripts are private draft
 | 10 | [Blocking sets in finite planes](papers/planes/main.pdf) | Improves a logarithmic upper bound for the largest line count. An absolute bound remains open. | [TeX](papers/planes/main.tex) |
 
 The [development record](followup/README.md) links each manuscript to its original assignment, associated checks and outstanding review question. The [five-page preliminary report](https://github.com/shuib420/frontier-10/blob/c6568691b4beb931e478c6abf2f3a8a709eae653/papers/study/main.pdf) remains available by revision.
+
+## Who did what
+
+[@shuib420](https://x.com/shuib420) conceived and directed Frontier 10, set the research questions for the experiment and chose its scope. Agents using **GPT models from OpenAI** developed the mathematical arguments and wrote all ten individual papers. The project director supplied no mathematical steps or proofs. GPT agents also drafted the study, analysis code and review reports.
+
+The records identify the author model family. They do not establish an exact model version for each manuscript. A [reviewer label](replication/reviews/urn.md) only identifies a review session. [Qwen2.5-1.5B-Instruct](replication/README.md) ran the 114 scored local replication calls. It did not write the papers. The lab names identify the model providers. This is an independent project.
 
 ## What the study found
 
@@ -71,3 +85,5 @@ python3 -IS tools/verify_collection.py
 The replay runs local scripts with the Python standard library. No API key, network or model call is required. It rechecks the archive, reconstructs tables, reruns finite examples and reports the status of optional Lean checks. For a strict run with Lean 4.24.0 and its standard library use `python3 -IS tools/verify_collection.py --require-lean`.
 
 Formal coverage is limited to [two parts of the urn bound](notes/000001-urn/lean/Cutoff.lean) and [a permutation bound conditional on a recurrence](scale/illustration/Six.lean). The Gaussian paper has an analytic proof. Its earlier finite diagnostics do not establish the proof. Every manuscript is independently buildable from its own main.tex, for example with `tectonic papers/study/main.tex`. Rebuilt PDF bytes can vary by environment.
+
+To assemble a new copy of the combined reader from the eleven PDFs, run `python3 tools/build_reader.py /tmp/Frontier-10-copy.pdf` with pypdf, pypdfium2, Pillow and reportlab installed. Choose an unused output filename. The script checks the chapter links and compares each page against its source.

@@ -22,7 +22,7 @@
 \setcounter{tocdepth}{1}
 \setlength{\parskip}{4.5pt}
 \renewcommand{\arraystretch}{1.18}
-\hypersetup{pdftitle={What survives a check against prior work?},pdfsubject={Mathematical research and model evaluation}}
+\hypersetup{pdfauthor={@shuib420 (study concept and direction)},pdftitle={What survives a check against prior work?},pdfsubject={Mathematical research and model evaluation}}
 \begin{document}
 
 \hypersetup{pageanchor=false}
@@ -33,7 +33,9 @@
 \noindent{\huge\bfseries What survives a check\\[6pt] against prior work?\par}
 \vspace{16pt}
 \noindent{\large Mathematical discovery, rediscovery and the evaluation\\[2pt] of model-generated research\par}
-\vspace{35pt}
+\vspace{13pt}
+\noindent{\large An experiment by \href{https://x.com/shuib420}{@shuib420}\par}
+\vspace{18pt}
 \noindent{\bfseries Abstract}\par\medskip
 \noindent A valid mathematical proof can have little to say about whether a result is new. This study tracks what happened to individual claims as model-generated drafts underwent proof review, searches for earlier results and judgments by other model contexts. We retain failed attempts, changed grading decisions and corrections alongside ten selected mathematical manuscripts.
 
@@ -45,14 +47,14 @@ In a controlled follow-up, seeing the earlier statement lowered mean novelty rat
 
 \vfill
 \hrule\vspace{8pt}
-\noindent{\small Dissertation manuscript for independent review. Generated with GPT-family models under the direction of the Frontier 10 project. Human authorship pending.\par}
+\noindent{\small Study concept and direction by \href{https://x.com/shuib420}{@shuib420}. GPT agents (OpenAI) drafted the study and the ten mathematical papers. Independent review of the mathematics and priority is pending.\par}
 \end{titlepage}
 \pagenumbering{arabic}
 \hypersetup{pageanchor=true}
 \tableofcontents
 \vspace{20pt}
 \subsection*{Reading the mathematical papers}
-Numbers below refer to the collection. Archived problem identifiers belong to the earlier experiments. Links lead to the private repository.
+Numbers below refer to the collection. Archived problem identifiers belong to the earlier experiments. The repository includes the supporting records.
 \begin{center}
 \begin{tabular}{@{}rlrl@{}}
 01 & \record{papers/urn/main.pdf}{Urn return times}& 06 & \record{papers/parity/main.pdf}{Odd projections}\\
@@ -198,7 +200,7 @@ If \(H\) ensures \(H_0\), a prior theorem gives \(C_0\). Recovering \(C\) can th
 A false implication has a countermodel or a demonstrable logical gap. An unsupported priority assertion may be truthful but lack a sufficient comparison. A true result already implied by prior work can still contribute an efficient proof, clearer mechanism or usable certificate. Our case notes describe these separately. A counterexample to one proof step need not disprove the theorem.
 
 \paragraph{Who reviewed what.}
-All model authors, readers and reviewers in this study are from the GPT family. Fresh contexts were instructed to consult particular files. They had a shared working directory, without a hard information barrier. Model outputs are clustered by packet, model and prompt. The researchers in the underlying publications did not referee these manuscripts. The automated checks establish byte identity and particular finite statements or conditional lemmas. They cannot certify priority. No reader in these experiments was a human.
+The hosted authors, readers and reviewers used GPT models from OpenAI. Section 8 also reports local Qwen trials. Fresh contexts were instructed to consult particular files. They had a shared working directory, without a hard information barrier. Model outputs are clustered by packet, model and prompt. The researchers in the underlying publications did not referee these manuscripts. The automated checks establish byte identity and particular finite statements or conditional lemmas. They cannot certify priority. No reader in these experiments was a human.
 
 \paragraph{Data integrity.}
 The first pilot archive retained 181 hashed files. Later ledgers can be rebuilt from the unedited response sections. The present repository also retains intermediate mathematical drafts in Git. These measures make changes detectable to someone with a trusted revision. They cannot reveal what a model silently recalled or whether an unsuccessful idea was omitted before a response was written.
@@ -1169,7 +1171,7 @@ The proposed walk theorem has a particularly apt subject. The observer sees the 
 \unit{Reproducing the evidence}
 \subsection{The archived observations}
 
-The \href{https://github.com/shuib420/frontier-10}{private research archive} contains sources, compiled manuscripts, recorded responses and checking programs. The historical five-page report remains available at \href{https://github.com/shuib420/frontier-10/blob/c6568691b4beb931e478c6abf2f3a8a709eae653/papers/study/main.pdf}{revision c656869}. Earlier assignments keep their original numbering. The project subsequently combined the methods paper and the dissertation into this single manuscript. No new questions were dispatched to meet the paper count after the development assignments.
+The \href{https://github.com/shuib420/frontier-10}{research archive} contains sources, compiled manuscripts, recorded responses and checking programs. The historical five-page report remains available at \href{https://github.com/shuib420/frontier-10/blob/c6568691b4beb931e478c6abf2f3a8a709eae653/papers/study/main.pdf}{revision c656869}. Earlier assignments keep their original numbering. The project subsequently combined the methods paper and the dissertation into this single manuscript. No new questions were dispatched to meet the paper count after the development assignments.
 
 \begin{center}
 \begin{tabular}{@{}p{1.25in}p{2.1in}p{2.37in}@{}}
@@ -1196,7 +1198,7 @@ python3 -IS tools/verify_collection.py --require-lean
 The Python replay checks recorded evidence, certificates and finite cases. Lean covers two narrow parts of the archive, the conditional cutoff bound in the urn analysis and a conditional consequence of a counting recurrence. Neither program reads a prose proof as a referee would. These commands make no requests to language models. A new generation run would supply new observations.
 
 \paragraph{Disclosure.}
-GPT-family model sessions generated the mathematical drafts, reader responses, review reports, analysis code and this synthesis under user direction. Model reviews may share blind spots. Qwen supplied the local observations in Section 8. There is no independent human certification of novelty or correctness. Authorship and publication decisions remain open. The repository links require access to the private project.
+\href{https://x.com/shuib420}{@shuib420} conceived and directed the experiment. Agents using GPT models from OpenAI developed the mathematical arguments and wrote the ten papers without mathematical input from the project director. They also drafted this study, code and reviews. The archive identifies the model family but lacks a version for each author run. Qwen supplied the local observations in Section 8. No human referee has established correctness or priority.
 \clearpage
 \phantomsection\addcontentsline{toc}{section}{References}
 \begin{thebibliography}{99}\raggedright
